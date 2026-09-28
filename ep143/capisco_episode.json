@@ -1,0 +1,1319 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "l-italiano-vero",
+  "showTitle": "L'italiano vero",
+  "episodeId": "143",
+  "title": "L'edicola italiana con Giovanni Pedroni",
+  "audioOriginal": "ep143.mp3",
+  "audioClean": "ep143_clean.ogg",
+  "durationOriginal": 1845.55,
+  "durationClean": 1779.174,
+  "adSkip": {
+    "start": 849.8,
+    "end": 916.1
+  },
+  "cardMaxSeconds": 40,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:56–5:00",
+      "cleanStart": 56.43,
+      "cleanEnd": 300.29,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: “Non potrò mai diventare direttore generale delle Poste o delle Ferrovie, ma non potrò mai far carriera nel Giornale della Sera, anche perché finirei in galera! Pa-pa- ra-pa-pa-pam.”1 Ciao a tutti gli italiani veri e benvenuti a Paolo e Luca. Ciao! Come state?\nPaolo: Ciao, Massimo, grazie! Bellissimo il tuo incipit, veramente inossidabili, sempre, vero, Luca?",
+          "en": "Cubo: “I'll never be able to become general manager of the Post Office or the Railways, but I'll never be able to make a career at the Evening Newspaper either—I'd end up in jail! Pa-pa-ra-pa-pa-pam.” Hello to all you true Italians, and welcome to Paolo and Luca. Hi! How are you?\nPaolo: Hi Massimo, thanks! Beautiful opening—truly timeless, as always, right Luca?",
+          "cleanStart": 56.43,
+          "cleanEnd": 93.89,
+          "originalStart": 56.43,
+          "originalEnd": 93.89,
+          "turnIds": [
+            "t0",
+            "t1"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p2",
+          "speaker": "Luca / Cubo / Paolo",
+          "speakers": [
+            "Luca",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Luca: Sì, sì! Ciao, Massimo, ciao, Paolo, speriamo magari un giorno ci finirà in galera, chissà? Chissà se continuerà a cantare anche lì?!\nCubo: Ah sì? Eh, be’, certo! Potrai deliziare tutti gli altri galeotti... si chiamano così.\nPaolo: Esatto!\nCubo: E qua nella canzone dice, \"Non potrò mai far carriera nel Giornale della sera\", qua si prende un po' una licenza poetica, forse...\nPaolo: Eh, sì!\nCubo: ... Bennato voleva dire il «Corriere della Sera», secondo voi potrei far carriera in un giornale? Secondo me no, però?!",
+          "en": "Luca: Yes, yes! Hi Massimo, hi Paolo—maybe one day he'll end up in jail, who knows? Who knows if he'll keep singing in there too?!\nCubo: Oh yeah? Well, of course! You could delight all the other inmates… that's what they're called.\nPaolo: Exactly!\nCubo: And in the song it says, “I'll never be able to make a career at the Evening Newspaper”—he's taking a bit of poetic license there, maybe…\nPaolo: Yeah, right!\nCubo: …Bennato meant Corriere della Sera—do you think I could make a career at a newspaper? I don't think so, though?!",
+          "cleanStart": 93.89,
+          "cleanEnd": 123.148,
+          "originalStart": 93.89,
+          "originalEnd": 123.148,
+          "turnIds": [
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p3",
+          "speaker": "Paolo / Cubo / Luca",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Luca"
+          ],
+          "it": "Paolo: Al giorno d'oggi definiamo che cosa vuol dire fare carriera, magari potresti anche finire veramente a fare l'influencer di un giornale, magari, chissà.\nCubo: Influencer, ah, mi ci vedo bene! E, hai voglia, no, però ormai quasi tutti i giornali hanno anche un podcast; però io parlerei più del posto dove si vendono i giornali, cari ragazzi, del rapporto che avete, se ce l'avete, con questo fantastico posto.\nLuca: Ma vuoi far carriera lì, quello è un lavoro tosto, Massimo, non...\nCubo: Dici che è un lavoro tosto?\nLuca: ...non è per tutti.\nCubo: Ma?\nLuca: Secondo me sì.",
+          "en": "Paolo: These days we'd have to define what “making a career” means—maybe you could even end up as a newspaper's influencer, who knows.\nCubo: Influencer—ha, I can picture myself! Yeah, right—but almost every paper has a podcast now. Still, I'd rather talk about where newspapers are sold, guys—about the relationship you have, if you have one, with this fantastic place.\nLuca: So you want to make a career there—that's a tough job, Massimo, it's not…\nCubo: You think it's a tough job?\nLuca: …it's not for everyone.\nCubo: But…?\nLuca: I think so, yes.",
+          "cleanStart": 123.148,
+          "cleanEnd": 156.948,
+          "originalStart": 123.148,
+          "originalEnd": 156.948,
+          "turnIds": [
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13",
+            "t14"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p4",
+          "speaker": "Cubo / Paolo / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Cubo: Dici? Vediamo, allora, dai, chiediamolo a Giovanni Pedroni, titolare dell'Edicola 6 di Via Statuto a Bergamo, praticamente nel mio quartiere, Santa Lucia.\nPaolo: Grandissimo!\nCubo: Ciao, Giovanni, Benvenuto!\nGiovanni: Ciao a tutti, ciao Luca, ciao, Paolo e ciao, Massimo, sono obbligato a salutarlo nonostante la canzone.\nCubo: Ah, ok. No, perché quando vado lì in edicola non canto mai, Paolo!\nGiovanni: No, esatto. Ho ascoltato i vostri discorsi, no, sull'«Eco di Bergamo» puoi finirci!\nCubo: Ah, sì, Perché, perché? Raccontaci un po', cosa c'ha questo «L'Eco di Bergamo»?\nGiovanni: Dovresti saperlo come puoi finirci.\nCubo: Ah, ok.",
+          "en": "Cubo: You think so? Let's see—come on, let's ask Giovanni Pedroni, owner of Edicola 6 on Via Statuto in Bergamo, basically in my neighborhood, Santa Lucia.\nPaolo: Awesome!\nCubo: Hi Giovanni, welcome!\nGiovanni: Hi everyone, hi Luca, hi Paolo, and hi Massimo—I'm obliged to say hello to him despite the song.\nCubo: Ah, okay. No, because when I go to the newsstand I never sing, Paolo!\nGiovanni: No, exactly. I listened to your chatter—no, you can end up in L'Eco di Bergamo!\nCubo: Oh yeah? Why, why? Tell us a bit—what's special about L'Eco di Bergamo?\nGiovanni: You should know how you can end up in it.\nCubo: Ah, okay.",
+          "cleanStart": 156.948,
+          "cleanEnd": 195.589,
+          "originalStart": 156.948,
+          "originalEnd": 195.589,
+          "turnIds": [
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19",
+            "t20",
+            "t21",
+            "t22",
+            "t23"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p5",
+          "speaker": "Giovanni / Cubo / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Giovanni: Perché, sì. Però il giorno che tu vai sull'«Eco» non ci sei più, quindi non lo saprai mai!\nCubo: Ah, accidenti!\nPaolo: Porca miseria, acciderba.\nCubo: C'era la barzelletta che di quello che andava sempre in edicola, ragazzi la dico subito, è che...\nPaolo: Vai!\nCubo: …e poi… e poi a vedere, appunto, se era sul giornale e l'edicolante un giorno fa: \"Oggi che è sul giornale non è neanche venuto!\".\nGiovanni: Non è venuto! Bravissimo! Ecco, bravo, bravo, esatto.\nCubo: E di solito le dico alla fine le barzellette. Allora, caro Giovanni...\nGiovanni: Eccoci.",
+          "en": "Giovanni: Because, yes. But the day you make it into L'Eco, you're not around anymore—so you'll never know!\nCubo: Oh, damn!\nPaolo: Oh for crying out loud—good grief.\nCubo: There was that joke about the guy who always went to the newsstand—guys, I'll tell it right away—it's that…\nPaolo: Go ahead!\nCubo: …and then… and then checking whether he was in the paper, and one day the newsagent says: “Today, the day he's in the paper, he didn't even show up!”\nGiovanni: He didn't show up! Brilliant! There you go—exactly, exactly.\nCubo: And usually I save the jokes for the end. So, dear Giovanni…\nGiovanni: Here we are.",
+          "cleanStart": 195.589,
+          "cleanEnd": 230.407,
+          "originalStart": 195.589,
+          "originalEnd": 230.407,
+          "turnIds": [
+            "t24",
+            "t25",
+            "t26",
+            "t27",
+            "t28",
+            "t29",
+            "t30",
+            "t31",
+            "t32"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p6",
+          "speaker": "Cubo / Giovanni / Paolo",
+          "speakers": [
+            "Cubo",
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Cubo: ... la prima domanda che ti faccio è come sei diventato titolare, giusto? Si dice così di...\nGiovanni: Sì!\nCubo: ... un'edicola?\nGiovanni: Allora, son diventato titolare di un'edicola, diciamo, per aiutare mia mamma. Si era messa in testa che voleva un'edicola e io ho comprato un'edicola per aiutare mia mamma a lavorare, perché io son sempre stato il titolare, però la mamma era con me all'inizio.\nPaolo: Ecco, ma avevate esperienza prima di...\nGiovanni: Zero, zero, zero esperienza.",
+          "en": "Cubo: …the first question I have for you is how you became the owner—that's the right word, isn't it—of…\nGiovanni: Yes!\nCubo: …a newsstand?\nGiovanni: Well, I became the owner of a newsstand, let's say, to help my mom. She'd gotten it into her head that she wanted a newsstand, and I bought one to help her work—because I've always been the owner, but Mom was with me at the beginning.\nPaolo: Right—but did you have experience before…\nGiovanni: Zero, zero, zero experience.",
+          "cleanStart": 230.407,
+          "cleanEnd": 267.68,
+          "originalStart": 230.407,
+          "originalEnd": 267.68,
+          "turnIds": [
+            "t33",
+            "t34",
+            "t35",
+            "t36",
+            "t37",
+            "t38"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p7",
+          "speaker": "Paolo / Giovanni",
+          "speakers": [
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Paolo: Zero esperienza, quindi proprio dal nulla?\nGiovanni: Allora, mia mamma ha sempre fatto la commerciante...\nPaolo: Certo.\nGiovanni: ... quindi aveva sempre avuto il bar, e in quel periodo c'era molto movimento nelle edicole, era l'attività più venduta in quel periodo, quindi parliamo di 25-2 anni fa.\nPaolo: Ho capito, ma era molto richiesta, quindi?\nGiovanni: Esatto! Sì perché si faceva cinque/10dieci anni poi si vendeva e subentrava un altro perché comunque era pesante, è pesante come lavoro.",
+          "en": "Paolo: Zero experience—so really from scratch?\nGiovanni: Well, my mom had always been a shopkeeper…\nPaolo: Of course.\nGiovanni: …so she'd always run a café, and at that time there was a lot of activity around newsstands—it was the most sold business then—so we're talking about 25–26 years ago.\nPaolo: I see—so it was in high demand, then?\nGiovanni: Exactly! Yes, because you'd do five or ten years, then sell and someone else would take over—because it was hard work,",
+          "cleanStart": 267.68,
+          "cleanEnd": 300.971,
+          "originalStart": 267.68,
+          "originalEnd": 300.971,
+          "turnIds": [
+            "t39",
+            "t40",
+            "t41",
+            "t42",
+            "t43",
+            "t44"
+          ],
+          "turnCount": 6
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "5:00–10:00",
+      "cleanStart": 300.29,
+      "cleanEnd": 600.34,
+      "phrases": [
+        {
+          "id": "p8",
+          "speaker": "Giovanni / Paolo / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Giovanni: A un certo punto non c'è più stata richiesta, stiamo parlando di 10-1 anni fa e quindi tutti sono rimasti vincolati all'edicola. Non per niente l'età media degli edicolanti è molto, molto alta...\nPaolo: Ho capito.\nGiovanni: ... quindi non c'è, non c'è un cambio generazionale, io sono uno dei pochi giovani, da ragazzo… che ho iniziato da ragazzo.\nPaolo: Certo.\nCubo: E, ma allora dicci un po' quanti anni hai, Giovanni? Non si chiede l'età, però.\nGiovanni: No, no, 5 anni, quest'anno ho fatto i 5...\nCubo: 5! Ah, ok!",
+          "en": "Giovanni: and it still is. At some point demand dried up—we're talking 10–15 years ago—and so everyone stayed stuck with their newsstand. No wonder the average age of newsagents is very, very high…\nPaolo: I see.\nGiovanni: …so there's no generational turnover—I'm one of the few young ones who started as a kid.\nPaolo: Of course.\nCubo: So tell us how old you are, Giovanni? You're not supposed to ask someone's age, though.\nGiovanni: No, no—fifty this year, I turned fifty…\nCubo: Fifty! Ah, okay!",
+          "cleanStart": 300.971,
+          "cleanEnd": 334.258,
+          "originalStart": 300.971,
+          "originalEnd": 334.258,
+          "turnIds": [
+            "t44",
+            "t45",
+            "t46",
+            "t47",
+            "t48",
+            "t49",
+            "t50"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p9",
+          "speaker": "Giovanni / Paolo / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Giovanni: ... e ho iniziato a 21-2 anni perché all'inizio era in gestione l'edicola, poi il proprietario è morto e quindi ce l'hanno venduta.\nPaolo: Ho capito. E tu che esperienza avevi, Giovanni, invece?\nGiovanni: Mi vergogno a dirlo perché sono un ragioniere, quindi voi sapete...\nCubo: No, come ti vergogni, sei un umile ragioniere come me, Giovanni.\nGiovanni: Esatto, esatto, quindi siamo due ragionieri...\nCubo: Ok.",
+          "en": "Giovanni: …and I started at 21–22, because at first the newsstand was under management, then the owner died and so they sold it to us.\nPaolo: I see. And what experience did you have, Giovanni?\nGiovanni: I'm embarrassed to say it because I'm an accountant—so you know…\nCubo: No, why be embarrassed—you're a humble accountant like me, Giovanni.\nGiovanni: Exactly, exactly—so we're two accountants…\nCubo: Okay.",
+          "cleanStart": 334.258,
+          "cleanEnd": 360.076,
+          "originalStart": 334.258,
+          "originalEnd": 360.076,
+          "turnIds": [
+            "t51",
+            "t52",
+            "t53",
+            "t54",
+            "t55",
+            "t56"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p10",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: E niente quindi ho iniziato Economia e commercio, però io nel frattempo ho sempre lavoricchiato, il primo lavoro che ho voluto fare era stato andare in fabbrica, perché volevo provare cosa fosse la fabbrica ed è stato veramente pesante. Quindi ho detto, da qui in poi potrei trovare sempre di meglio e poi invece no, perché ho trovato l'edicola e quindi ho capito che…\nPaolo: Certo, certo, ti sei… dalla padella alla brace!\nGiovanni: Esatto, esatto, esatto!",
+          "en": "Giovanni: And so I started Economics and Business, but in the meantime I'd always been doing odd jobs—the first job I wanted was factory work, because I wanted to see what a factory was like, and it was really tough. So I said, from here on I can only find better—and then no, because I found the newsstand and realized that…\nPaolo: Sure, sure—you went… from the frying pan into the fire!\nGiovanni: Exactly, exactly, exactly!",
+          "cleanStart": 360.076,
+          "cleanEnd": 392.25,
+          "originalStart": 360.076,
+          "originalEnd": 392.25,
+          "turnIds": [
+            "t57",
+            "t58",
+            "t59"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p11",
+          "speaker": "Paolo / Giovanni / Cubo",
+          "speakers": [
+            "Paolo",
+            "Giovanni",
+            "Cubo"
+          ],
+          "it": "Paolo: Come si suole dire, allora! Tu credevi che la fabbrica fosse dura, la vita di fabbrica, finché non hai incontrato la… con l'idea della tua mamma la… un'altra...\nGiovanni: Ringrazio ancora mia madre.\nPaolo: E va bene! Comunque...\nCubo: La sua mamma, Paolo, la sua mamma Amelia, perché io...\nPaolo: Amelia.\nCubo: ... soprattutto mio papà, era cliente...\nGiovanni: Affezionato.",
+          "en": "Paolo: As they say! You thought the factory was hard, factory life, until you ran into… with your mom's idea… another…\nGiovanni: I still thank my mother.\nPaolo: All right! Anyway…\nCubo: His mom, Paolo—his mom Amelia—because I…\nPaolo: Amelia.\nCubo: …especially my dad was a customer…\nGiovanni: A loyal one.",
+          "cleanStart": 392.25,
+          "cleanEnd": 414.72,
+          "originalStart": 392.25,
+          "originalEnd": 414.72,
+          "turnIds": [
+            "t60",
+            "t61",
+            "t62",
+            "t63",
+            "t64",
+            "t65",
+            "t66"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p12",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "... ok, anche quando c'era Amelia. Mio papà comprava sempre ogni mattina… lo… glielo recapitava il portinaio del palazzo, la «Gazzetta dello Sport» e il «Corriere della Sera», ogni mattina alle 7 sullo zerbino c'erano questi due giornali. Mio papà poi li leggeva, li sfogliavo anch'io, mio papà era lì seduto, si leggeva… si sfogliava il suo giornale, poi questi giornali li ridava al portinaio, lo chiamavamo noi, che poi lui li leggeva al pomeriggio, quindi faceva proprio il giro, anche un po' del palazzo. E invece voglio chiedere a Luca: ma tu, Luca, vai in edicola?",
+          "en": "…okay, even when Amelia was there. Every morning my dad would buy… the building's doorman would deliver Gazzetta dello Sport and Corriere della Sera—every morning at 7 those two papers were on the doormat. Dad would read them, I'd leaf through them too—Dad would sit there reading… leafing through his paper, then he'd give them back to the doorman—that's what we called him—who would read them in the afternoon, so they did a little circuit around the building. And I want to ask Luca: Luca, do you go to the newsstand?",
+          "cleanStart": 414.72,
+          "cleanEnd": 444.128,
+          "originalStart": 414.72,
+          "originalEnd": 444.128,
+          "turnIds": [
+            "t67"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p13",
+          "speaker": "Luca / Giovanni / Cubo",
+          "speakers": [
+            "Luca",
+            "Giovanni",
+            "Cubo"
+          ],
+          "it": "Luca: Allora io ci andavo, ci andavo molto spesso fintanto che ho fatto gli album Panini dei calciatori e quindi era un… un appuntamento fisso, sì, anche perché era proprio all'uscita di scuola, cioè, esci da scuola, attraversi la strada e c'è l'edicola dopo due metri e quindi tutti ci riversavamo lì e compravamo i pacchetti per poi sperare di finire l'album, che era sempre un'impresa, insomma.\nGiovanni: Entro l'anno entro… entro l'anno.\nCubo: Esatto! Mamma mia, Giovanni, Paolo, quando compravo dieci pacchetti di figurine, cioè ero...\nGiovanni:",
+          "en": "Luca: Well, I used to go a lot when I was collecting the Panini football sticker albums—so it was a… a fixed appointment, yes, also because it was right outside school: you leave school, cross the street, and the newsstand is two meters away—so we'd all pour in and buy packs hoping to finish the album, which was always a mission.\nGiovanni: Within the year… within the year.\nCubo: Exactly! Oh my God, Giovanni, Paolo—when I bought ten packs of stickers, I was…\nGiovanni: That was the",
+          "cleanStart": 444.128,
+          "cleanEnd": 479.457,
+          "originalStart": 444.128,
+          "originalEnd": 479.457,
+          "turnIds": [
+            "t68",
+            "t69",
+            "t70",
+            "t71",
+            "t72",
+            "t73"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p14",
+          "speaker": "Cubo / Giovanni / Paolo",
+          "speakers": [
+            "Cubo",
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Era il top! Cubo: ... mamma mia! Dieci pacchetti! Giovanni: Per noi era il top!\nCubo: Ogni pacchetto aveva uno scudetto.\nGiovanni: Esatto! Ma ancora adesso, credo.\nCubo: Sì? Ah, ok, quindi ci sono ancora gli album delle figurine, Giovanni?\nGiovanni: Assolutamente sì.\nCubo: Ok!\nGiovanni: Sì, sì! Il classico album c'è ancora, sì...\nPaolo: Bellissimo!\nGiovanni: ... ce ne sono troppi adesso...\nCubo: Ah, ok!\nPaolo: Addirittura.\nGiovanni: Però quello che va un pochino di più è quello dei calciatori, «Amici Cucciolotti»2 per le femmine.\nCubo: Ah ok, «Amici Cucciolotti» cosa sono? Cosa sono, degli album con?\nGiovanni: Sugli animali!\nCubo: Ah!\nGiovanni: Sugli animali.\nCubo: Ah, sugli animali!\nGiovanni: Esatto.\nCubo: Perfetto!\nGiovanni: Quindi...\nCubo: Anche quello è stagionale, quindi ogni anno?",
+          "en": "top! Cubo: …oh my God! Ten packs! Giovanni: For us that was the top!\nCubo: Every pack had a team badge.\nGiovanni: Exactly! And they still do, I believe.\nCubo: Really? Ah, okay—so sticker albums still exist, Giovanni?\nGiovanni: Absolutely yes.\nCubo: Okay!\nGiovanni: Yes, yes! The classic album is still around, yes…\nPaolo: Beautiful!\nGiovanni: …there are too many of them now…\nCubo: Ah, okay!\nPaolo: Even more so.\nGiovanni: But the one that does a bit better is the football players' album—and Amici Cucciolotti for the girls.\nCubo: Ah okay—what are Amici Cucciolotti? Albums with…?\nGiovanni: About animals!\nCubo: Ah!\nGiovanni: About animals.\nCubo: Ah, about animals!\nGiovanni: Exactly.\nCubo: Perfect!\nGiovanni: So…\nCubo: That's seasonal too—so every year?",
+          "cleanStart": 479.457,
+          "cleanEnd": 518.7,
+          "originalStart": 479.457,
+          "originalEnd": 518.7,
+          "turnIds": [
+            "t74",
+            "t75",
+            "t76",
+            "t77",
+            "t78",
+            "t79",
+            "t80",
+            "t81",
+            "t82",
+            "t83",
+            "t84",
+            "t85",
+            "t86",
+            "t87",
+            "t88",
+            "t89",
+            "t90",
+            "t91",
+            "t92",
+            "t93"
+          ],
+          "turnCount": 20
+        },
+        {
+          "id": "p15",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Ogni anno, esatto! Da qualche anno a questa parte c'è questo album, che regalano fuori da scuola, ovviamente, marketing!\nPaolo: Ovviamente! Eh be’, sì, è sempre stato così, no? Te li regalano a scuola con qualche pacchettino. Senti, Giovanni, ma quindi è tanti anni che hai intrapreso questa… non so se chiamarla avventura, però dalle tue parole mi sembra che tu sia entusiasta comunque della tua scelta, alla fine, nonostante tutto.\nGiovanni: Ma, ehm...sss… io volevo fare tutt'altro, solo per quello.\nPaolo: Ho capito!",
+          "en": "Giovanni: Every year, exactly! For a few years now there's been this album they give away outside schools—obviously, marketing!\nPaolo: Obviously! Well yes, it's always been like that, right? They give them out at school with a few little packs. Listen, Giovanni—so you've been at this for many years… I don't know if I'd call it an adventure, but from what you say you seem enthusiastic about your choice in the end, despite everything.\nGiovanni: Well, um… I wanted to do something completely different—that's the only thing.\nPaolo: I see!",
+          "cleanStart": 518.7,
+          "cleanEnd": 558.33,
+          "originalStart": 518.7,
+          "originalEnd": 558.33,
+          "turnIds": [
+            "t94",
+            "t95",
+            "t96",
+            "t97"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p16",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Ho capito.\nGiovanni: Poi l'ho sempre fatto e a un certo punto della mia vita ho detto, qui o cambio mentalità o soccombo, perché stare in mezzo alla gente è veramente difficile. E allora ho iniziato a divertirmi anch'io coi clienti.\nPaolo: Bene!",
+          "en": "I see.\nGiovanni: Then I kept doing it, and at a certain point in my life I said, either I change my mindset or I go under—because being among people is really hard. So I started having fun with the customers too.\nPaolo: Good!",
+          "cleanStart": 558.33,
+          "cleanEnd": 571.546,
+          "originalStart": 558.33,
+          "originalEnd": 571.546,
+          "turnIds": [
+            "t98",
+            "t99"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p17",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Quindi, più ti diverti coi clienti e più ti passa; quindi fai la battuta, cioè ovviamente con chi si può fare la battuta, perché l'“intelligenza”, tra virgolette, di noi edicolanti è, o commercianti, perché noi alla fine siamo dei commercianti, è capire con chi si può scherzare, con chi si può fare la battuta, con chi non si può dire niente e… e quindi è così, un po' di psicologia!\nPaolo: Ok!\nGiovanni: Siamo",
+          "en": "Giovanni: So the more fun you have with customers, the easier it gets; you make a joke—obviously with people you can joke with—because the “intelligence,” in quotes, of us newsagents—or shopkeepers, because at the end of the day we are shopkeepers—is figuring out who you can kid around with, who you can joke with, who you can't say anything to… and so that's how it is—a bit of psychology!\nPaolo: Okay!",
+          "cleanStart": 571.546,
+          "cleanEnd": 601.911,
+          "originalStart": 571.546,
+          "originalEnd": 601.911,
+          "turnIds": [
+            "t100",
+            "t101",
+            "t102"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "10:00–14:59",
+      "cleanStart": 600.34,
+      "cleanEnd": 899.42,
+      "phrases": [
+        {
+          "id": "p18",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Siamo anche psicologi.\nPaolo: Ma certo.\nGiovanni: Poi da noi puoi trovare qualsiasi persona, dal ricco al povero, dal giovane all'anziano, quindi devi saper parlare con chiunque, alla fine.\nPaolo: Certo, certo.\nGiovanni: Questa è la difficoltà.",
+          "en": "Giovanni: We're psychologists too.\nPaolo: Of course.\nGiovanni: And with us you can meet anyone—from rich to poor, from young to old—so you have to know how to talk to everyone, in the end.\nPaolo: Sure, sure.\nGiovanni: That's the hard part.",
+          "cleanStart": 601.911,
+          "cleanEnd": 617.0,
+          "originalStart": 601.911,
+          "originalEnd": 617.0,
+          "turnIds": [
+            "t102",
+            "t103",
+            "t104",
+            "t105",
+            "t106"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p19",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "Però devo dire una cosa, che tu hai preso, appunto, questa attività, intrapreso, anzi, questa attività in un momento appunto di espansione di questa attività stessa, no, però sei testimone, nello stesso tempo, anche di tutti quelli che sono le evoluzioni che tutti noi abbiamo davanti, no, della nostra società.",
+          "en": "But I have to say—you took on this business, you started it, at a time when the business itself was expanding, right—but at the same time you're also a witness to all the changes our society is going through.",
+          "cleanStart": 617.0,
+          "cleanEnd": 638.64,
+          "originalStart": 617.0,
+          "originalEnd": 638.64,
+          "turnIds": [
+            "t107"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p20",
+          "speaker": "Giovanni",
+          "speakers": [
+            "Giovanni"
+          ],
+          "it": "Esatto! Noi, io sono partito con la vendita di giornali e quotidiani e riviste, ho una fotografia di un amico che era seduto accanto a me in edicola e ed era completamente piena di giornali e riviste. Adesso è completamente vuota con un sacco di terminali, però siam partiti con l'anno in cui è arrivato l'euro, e quando è arrivato l'euro noi abbiamo iniziato a",
+          "en": "Exactly! We—I started selling newspapers, dailies and magazines. I have a photo of a friend sitting next to me at the newsstand and it was completely full of papers and magazines. Now it's completely empty with lots of terminals—but we started the year the euro arrived, and when the euro arrived we",
+          "cleanStart": 638.64,
+          "cleanEnd": 675.46,
+          "originalStart": 638.64,
+          "originalEnd": 675.46,
+          "turnIds": [
+            "t108"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p21",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "vendere enciclopedie, ma… ma tante enciclopedie, proprio, ma tante.\nMa come mai questa coincidenza? Diciamo così.",
+          "en": "started selling encyclopedias—tons of encyclopedias, really, tons.\nBut why that coincidence? Let's say.",
+          "cleanStart": 675.46,
+          "cleanEnd": 683.528,
+          "originalStart": 675.46,
+          "originalEnd": 683.528,
+          "turnIds": [
+            "t109"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p22",
+          "speaker": "Giovanni",
+          "speakers": [
+            "Giovanni"
+          ],
+          "it": "Perché costavano 10€ e la gente non si rendeva conto che erano 2.000 lire e quindi facevano enciclopedie su enciclopedie, dopodiché è cambiato e, stavo raccontando a Massimo, che la mia indole economica mi ha portato a cambiare il mondo dell'edicola. Quindi ho iniziato a inserire, appena ho potuto, le caramelle, che l'edicola non poteva vendere. Poi abbiamo inserito i gratta e",
+          "en": "Because they cost €10 and people didn't realize that was 20,000 lire—so they bought encyclopedia after encyclopedia. After that things changed, and—as I was telling Massimo—my economic instinct led me to change the newsstand world. So as soon as I could I started adding candy, which newsstands weren't allowed to sell. Then we added scratch cards,",
+          "cleanStart": 683.528,
+          "cleanEnd": 719.187,
+          "originalStart": 683.528,
+          "originalEnd": 719.187,
+          "turnIds": [
+            "t110"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p23",
+          "speaker": "Cubo / Giovanni / Paolo",
+          "speakers": [
+            "Cubo",
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "vinci, che ai tempi erano gratuiti, adesso si… si pagano...\nCubo: Ah, erano gratuiti?\nGiovanni: No, era gratuito il servizio.\nCubo: Ah, ok!\nGiovanni: Adesso paghi. Dopodiché, arrivati… non so, abbiamo inserito fax, fotocopie, il trasferimento di denaro all'estero, puoi venire anche a prelevare da noi.\nCubo: Addirittura, una banca, Paolo!\nPaolo: Eh, sì!\nCubo: È come noi.\nPaolo: Praticamente sono servizi bancari questi.\nGiovanni: Esatto.\nPaolo: Eh, Max siamo in Europa, l'Europa ha voluto disintermediare, va bene!",
+          "en": "which at the time were free—now you… you pay…\nCubo: Oh, they were free?\nGiovanni: No—the service was free.\nCubo: Ah, okay!\nGiovanni: Now you pay. After that… I don't know—we added fax, photocopies, money transfers abroad—you can even withdraw cash from us.\nCubo: Even a bank, Paolo!\nPaolo: Yeah, right!\nCubo: It's like us.\nPaolo: These are basically banking services.\nGiovanni: Exactly.\nPaolo: Hey Max, we're in Europe—Europe wanted to cut out the middleman, fine!",
+          "cleanStart": 719.187,
+          "cleanEnd": 752.44,
+          "originalStart": 719.187,
+          "originalEnd": 752.44,
+          "turnIds": [
+            "t111",
+            "t112",
+            "t113",
+            "t114",
+            "t115",
+            "t116",
+            "t117",
+            "t118",
+            "t119",
+            "t120"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p24",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Però è cambiato proprio completamente in questi anni, quindi è stato uno stimolo per me, perché nonostante non volessi fare questo lavoro è stato uno stimolo portare avanti e adesso siamo arrivati alla logistica.\nPaolo: Cioè, la logistica, dimmi un po' bene che cosa vuol dire logistica?\nGiovanni: Perché noi abbiamo, abbiamo iniziato con Amazon...\nPaolo: Eccolo!\nGiovanni: ... e la DHL a ricevere… a ricevere i pacchi.\nPaolo: Perfetto.\nGiovanni: Abbiamo iniziato così, adesso li abbiamo quasi tutti, abbiamo UPS, Bartolini, GLS, TNT, e...",
+          "en": "Giovanni: But it's completely changed over these years, so it's been a stimulus for me—even though I didn't want this job, it's been stimulating to keep going, and now we've gotten into logistics.\nPaolo: Logistics—tell me properly what logistics means?\nGiovanni: Because we started with Amazon…\nPaolo: There it is!\nGiovanni: …and DHL receiving… receiving packages.\nPaolo: Perfect.\nGiovanni: That's how we started—now we have almost all of them: UPS, Bartolini, GLS, TNT, and…",
+          "cleanStart": 752.44,
+          "cleanEnd": 786.199,
+          "originalStart": 752.44,
+          "originalEnd": 786.199,
+          "turnIds": [
+            "t121",
+            "t122",
+            "t123",
+            "t124",
+            "t125",
+            "t126",
+            "t127"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p25",
+          "speaker": "Paolo / Giovanni",
+          "speakers": [
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Paolo: Quindi tutti i vettori che, insomma, che trasportano pacchi in tutto il mondo, insomma...\nGiovanni: Esatto, esatto!\nPaolo: ... quindi ricevete pacchi che partono e ricevete pacchi che vengono consegnati.\nGiovanni: Esatto, esatto.\nPaolo: Sia in entrata, che in uscita, allora, diciamo così.\nGiovanni: Che in uscita. Esatto, esatto.\nPaolo: Ho capito.\nGiovanni: Noi, che è una piccola edicoletta, abbiamo sui 1000-15 pacchi al mese tra entrata e uscita.",
+          "en": "Paolo: So all the carriers that, you know, move packages around the world…\nGiovanni: Exactly, exactly!\nPaolo: …so you receive packages that are going out and packages that are being delivered.\nGiovanni: Exactly, exactly.\nPaolo: Both incoming and outgoing, let's say.\nGiovanni: And outgoing. Exactly, exactly.\nPaolo: I see.\nGiovanni: We—a little newsstand—handle about 1,000–1,500 packages a month between in and out.",
+          "cleanStart": 786.199,
+          "cleanEnd": 813.7,
+          "originalStart": 786.199,
+          "originalEnd": 813.7,
+          "turnIds": [
+            "t128",
+            "t129",
+            "t130",
+            "t131",
+            "t132",
+            "t133",
+            "t134",
+            "t135"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p26",
+          "speaker": "Luca / Giovanni / Cubo / Paolo",
+          "speakers": [
+            "Luca",
+            "Giovanni",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Luca: Ma quindi, all'interno di tutti questi discorsi della logistica, dei pacchi, ma c'è qualcuno che va a prendere o riconsegna più pacchi di quelli che… che prende Massimo? Perché io so che è sempre lì da te a dare fastidio.\nGiovanni: Sì! Sì ma non per i pacchi, eh, lui dà fastidio.\nCubo: Porto indietro qualche pacco Amazon, Giovanni.\nGiovanni: Lui dà fastidio ma non per i pacchi proprio dà fastidio. Poi, poi...\nPaolo: Esatto.\nLuca: Rompe altre scatole, diciamo.\nGiovanni: Esatto, esatto.\nCubo: Paolo, devo dire che Giovanni è… è simpatico, lo… lo… lo assumiamo.\nPaolo: Sì, sì, fagli una proposta, fagli una proposta, fagli subito una proposta, alla fine.",
+          "en": "Luca: So among all this talk of logistics and packages—is there anyone who picks up or returns more packages than… than Massimo? Because I know he's always there bothering you.\nGiovanni: Yes! Yes, but not for packages—he bothers you, period.\nCubo: I do bring back the occasional Amazon package, Giovanni.\nGiovanni: He bothers you, but not about packages—he just bothers you. And then… then…\nPaolo: Exactly.\nLuca: He nags about other things, let's say.\nGiovanni: Exactly, exactly.\nCubo: Paolo, I have to say Giovanni is… is funny—we… we… we should hire him.\nPaolo: Yes, yes—make him an offer, make him an offer, make him an offer right away, in the end.",
+          "cleanStart": 813.7,
+          "cleanEnd": 849.941,
+          "originalStart": 813.7,
+          "originalEnd": 849.941,
+          "turnIds": [
+            "t136",
+            "t137",
+            "t138",
+            "t139",
+            "t140",
+            "t141",
+            "t142",
+            "t143",
+            "t144"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p27",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Una proposta di lavoro. E tra l'altro, riceviamo dei soldi dai nostri sostenitori, i nostri patron, quindi la parte di Paolo possiamo dividerla.\nPaolo: Sì!\nCubo: Ok, di solito dividiamo in due, io e Paolo, ok? La parte di Paolo…\nPaolo: No, io, no, Giovanni, io non vedo mai un tubo di niente, quindi.\nCubo: Eh, no perché, perché li investiamo, li investiamo.\nPaolo: Eh certo.\nCubo: E quindi ne approfitto per salutare un nostro nuovo patron, o meglio, non è un nuovo patron, ma bensì un patron che è tornato, pensa che aveva registrato con noi, Paolo, nel 20, a fine 20.\nPaolo: Mamma mia.",
+          "en": "Cubo: A job offer. And by the way, we get money from our supporters, our patrons—so we can split Paolo's share.\nPaolo: Yes!\nCubo: Okay, usually we split it in two, me and Paolo, okay? Paolo's share…\nPaolo: No—Giovanni, I never see a dime of anything, so…\nCubo: Well, no—because we invest it, we invest it.\nPaolo: Of course.\nCubo: And so I'll take the chance to greet a new patron of ours—or rather, not a new patron, but a patron who's come back: imagine, he'd recorded with us, Paolo, in 2020, at the end of 2020.\nPaolo: Oh my God.",
+          "cleanStart": 849.941,
+          "cleanEnd": 884.0,
+          "originalStart": 849.941,
+          "originalEnd": 883.79,
+          "turnIds": [
+            "t145",
+            "t146",
+            "t147",
+            "t148",
+            "t149",
+            "t150",
+            "t151",
+            "t152"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p28",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Ok! È il nostro Doug da San Francisco, che torna con un cappuccino, bentornato Doug! Mamma mia, sono passati...\nPaolo: Bentornato, Doug! Grazie per il cappuccino.\nCubo: E va bene, quindi, tornando alla domanda di Luca, c'è qualcuno che restituisce più",
+          "en": "Cubo: Okay! It's our Doug from San Francisco, who's back with a cappuccino—welcome back, Doug! Oh my—so much time has passed…\nPaolo: Welcome back, Doug! Thanks for the cappuccino.\nCubo: All right—so, going back to Luca's question: is there anyone who returns more",
+          "cleanStart": 884.0,
+          "cleanEnd": 899.77,
+          "originalStart": 949.3,
+          "originalEnd": 965.72,
+          "turnIds": [
+            "t153",
+            "t154",
+            "t155"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "14:59–20:00",
+      "cleanStart": 899.42,
+      "cleanEnd": 1200.18,
+      "phrases": [
+        {
+          "id": "p29",
+          "speaker": "Cubo / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Giovanni"
+          ],
+          "it": "Cubo: pacchi Amazon di me?\nGiovanni: Sì, sì, sì, sì, sì! No, no, no, no...\nCubo: Ah! Meno male, dai, mi sento già un po' meno in colpa.\nGiovanni: Ci sono, ci sono persone che arrivano con 14-\nCubo: Comunque trovo davvero comodo, adesso, oltre a rendere, si può anche davvero spedire, quindi io ogni tanto stampo l'etichetta online e la consegno a Giovanni che, devo dire, adesso non perché è nostro ospite, nonostante non compri molto o quasi nulla, è sempre sorridente anche, quindi non lo so se si è allenato a esserlo, secondo me ce l'ha un po'… ce l'ha un po' dentro.\nGiovanni: No, è una paresi, una paresi, capito? È una paresi, no perché non riesco più…",
+          "en": "Cubo: Amazon packages than me?\nGiovanni: Yes, yes, yes, yes, yes! No, no, no, no…\nCubo: Ah! Thank goodness—I already feel a bit less guilty.\nGiovanni: There are people who show up with 14—\nCubo: Anyway I find it really convenient now—besides returns, you can actually ship too, so every now and then I print the label online and hand it to Giovanni who—I have to say, not just because he's our guest—even though I hardly buy anything, or almost nothing, he's always smiling, so I don't know if he's trained himself to be, but I think he's got it… he's got it in him a bit.\nGiovanni: No, it's facial paralysis, paralysis, you know? It's paralysis—because I can't…",
+          "cleanStart": 899.77,
+          "cleanEnd": 937.904,
+          "originalStart": 965.72,
+          "originalEnd": 1003.84,
+          "turnIds": [
+            "t155",
+            "t156",
+            "t157",
+            "t158",
+            "t159",
+            "t160"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p30",
+          "speaker": "Cubo / Giovanni / Paolo / Luca",
+          "speakers": [
+            "Cubo",
+            "Giovanni",
+            "Paolo",
+            "Luca"
+          ],
+          "it": "Cubo: E poi Luca e Paolo è anche onesto, perché spesso faccio consegnare il vino lì, delle bottiglie di vino e devo dire che sono sempre intatte, non se le beve.\nGiovanni: Sì, esatto.\nCubo: Ma ci guadagni sui pacchi da restituire, Giovanni?\nGiovanni: Wow!\nPaolo: Eh, be’ certo!\nGiovanni: Una marea, guarda, è un divertimento.\nCubo: No, no, davvero, hai una piccola commissione o è fatto solo per attirare…\nGiovanni: Sì, eh!\nCubo: …clienti che poi comprano qualcos'altro?\nPaolo: Eh be’.\nGiovanni: Allora...\nPaolo: Ci mancherebbe.\nGiovanni: Entrambi, entrambi.\nCubo: Ah, ok!\nGiovanni: Tipo Amazon è quello che paga di meno.\nPaolo: Ma va?3\nLuca: Non avevamo dubbi.\nPaolo: Incredibile.\nGiovanni: Esatto, esatto.\nPaolo: Non lo sapevo!\nGiovanni: È quello che fa arrivare più pacchi alla fine, che parte dai 2 ai 4 centesimi a pacco, più o meno.\nPaolo: Ho capito.",
+          "en": "Cubo: And then Luca and Paolo—he's also honest, because I often have wine delivered there, bottles of wine, and I have to say they're always intact—he doesn't drink them.\nGiovanni: Yes, exactly.\nCubo: But do you make money on return packages, Giovanni?\nGiovanni: Wow!\nPaolo: Well, of course!\nGiovanni: A ton—look, it's a laugh.\nCubo: No, no, seriously—do you get a small commission, or is it just to attract…\nGiovanni: Yes, well!\nCubo: …customers who then buy something else?\nPaolo: Well then.\nGiovanni: So…\nPaolo: Obviously.\nGiovanni: Both, both.\nCubo: Ah, okay!\nGiovanni: Like Amazon—that's the one that pays the least.\nPaolo: No way?\nLuca: We had no doubts.\nPaolo: Incredible.\nGiovanni: Exactly, exactly.\nPaolo: I didn't know that!\nGiovanni: It's the one that brings the most packages in the end—from about 2 to 4 cents a package, more or less.\nPaolo: I see.",
+          "cleanStart": 937.904,
+          "cleanEnd": 974.19,
+          "originalStart": 1003.84,
+          "originalEnd": 1040.28,
+          "turnIds": [
+            "t161",
+            "t162",
+            "t163",
+            "t164",
+            "t165",
+            "t166",
+            "t167",
+            "t168",
+            "t169",
+            "t170",
+            "t171",
+            "t172",
+            "t173",
+            "t174",
+            "t175",
+            "t176",
+            "t177",
+            "t178",
+            "t179",
+            "t180",
+            "t181",
+            "t182"
+          ],
+          "turnCount": 22
+        },
+        {
+          "id": "p31",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Poi c'è chi paga un pochino di più, pochino di meno, però poi lo fai per portare gente in edicola.\nPaolo: Certo.",
+          "en": "Giovanni: Then some pay a bit more, a bit less—but you do it to bring people into the newsstand.\nPaolo: Of course.",
+          "cleanStart": 974.19,
+          "cleanEnd": 982.0,
+          "originalStart": 1040.28,
+          "originalEnd": 1047.75,
+          "turnIds": [
+            "t183",
+            "t184"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p32",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Alla fine sono sempre 15 persone che vengono in edicola. E quindi, Giovanni, tornando a una domanda che ci ha fatto la nostra ascoltatrice Dominique, che ci dice a Parigi che ci sono le \"kiosque à journaux\" e dice che sono principalmente nelle grandi città le edicole, diciamo così, mentre nelle… dice che ormai non si comprano più nelle edicole vere e proprie, ma più che altro nei tabac-presse, quindi un po' come all'aeroporto, mi vien da pensare da noi che vendono un po' di tutto e di più. Ma ci chiede anche la giornata tipo: a che ora ti svegli e a che ora apri l'edicola e ancora la chiudi? E quanti giorni?",
+          "en": "In the end that's still 1,500 people coming to the newsstand. So Giovanni, going back to a question from our listener Dominique in Paris—she says there are kiosque à journaux and that newsstands are mainly in big cities, while elsewhere… she says people don't really buy at proper newsstands anymore, but more at tabac-presse places—a bit like at the airport here, I imagine, that sell a bit of everything. But she also asks about a typical day: what time do you wake up, when do you open and close the newsstand? And how",
+          "cleanStart": 982.0,
+          "cleanEnd": 1020.92,
+          "originalStart": 1047.75,
+          "originalEnd": 1086.47,
+          "turnIds": [
+            "t185"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p33",
+          "speaker": "Cubo / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Giovanni"
+          ],
+          "it": "Cubo: 2 ore su 2? Sette giorni su sette?\nGiovanni: Esatto, esatto! Noi… noi facciamo 30-3 giorni fissi, solo quando non escono i quotidiani chiudiamo, quindi a Natale, Santo Stefano, il primo dell'anno e poi vabbè, ci prendiamo le ferie ad agosto, di solito 2 o 3 settimane. Però noi siamo aperti tutta settimana e la domenica che facciamo solo mezza giornata. E allora io e il mio collega ci alterniamo.\nCubo: Ah, ok! Ma vi alternate la domenica o vi alternate durante la giornata?\nGiovanni: La domenica!\nCubo: Ah! La domenica, una domenica a testa?",
+          "en": "Cubo: many days—24/7? Seven days a week?\nGiovanni: Exactly, exactly! We… we do 363 fixed days—we only close when the papers don't come out: Christmas, Boxing Day, New Year's Day, and then well, we take vacation in August, usually two or three weeks. But we're open all week, and on Sunday we only do half a day. So my colleague and I take turns.\nCubo: Ah, okay! Do you take turns on Sundays or during the day?\nGiovanni: On Sundays!\nCubo: Ah! Sundays—one Sunday each?",
+          "cleanStart": 1020.92,
+          "cleanEnd": 1059.613,
+          "originalStart": 1086.47,
+          "originalEnd": 1125.71,
+          "turnIds": [
+            "t185",
+            "t186",
+            "t187",
+            "t188",
+            "t189"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p34",
+          "speaker": "Giovanni / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Cubo"
+          ],
+          "it": "Giovanni: Esatto, perché praticamente noi al mattino siamo in due.\nCubo: Ah!\nGiovanni: Poi dall'una e mezza alle sette continuo io da solo, perché in teoria il pomeriggio è un po' più tranquillo, perché al mattino arrivano… dobbiamo sistemare, arriva un sacco di gente, poi arrivano tutti i pacchi da sistemare, quindi c'è da lavorare, c'è da lavorare. Quindi tutto quello che dicono sulle edicole non è vero, c'è un sacco di lavoro, se uno vuole. Quindi le edicole chiudono, ma non perché non ci sia lavoro, però non ci sono più cambi generazionali, in senso i giovani non vogliono più fare",
+          "en": "Giovanni: Exactly, because basically in the morning there are two of us.\nCubo: Ah!\nGiovanni: Then from 1:30 to 7 I continue alone, because in theory the afternoon is a bit quieter—in the morning people arrive… we have to set up, loads of people come, then all the packages to organize, so there's work to do, there's work. So everything they say about newsstands isn't true—there's tons of work if you want it. Newsstands close, but not because there's no work—there's no generational change: young people don't want this",
+          "cleanStart": 1059.613,
+          "cleanEnd": 1098.906,
+          "originalStart": 1125.71,
+          "originalEnd": 1163.97,
+          "turnIds": [
+            "t190",
+            "t191",
+            "t192"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p35",
+          "speaker": "Giovanni / Paolo / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Giovanni: questo lavoro. Forse noi abbiamo una mentalità diversa, io arrivo da genitori che hanno sempre lavorato nel commercio e quindi mi sono...\nPaolo: Sei abituato, diciamo così.\nGiovanni: Esatto! Però per me non… non esiste il sabato e la domenica liberi, capito?\nPaolo: Esatto.\nCubo: Quindi ci si può campare giusto? Con un'edicola si può guadagnare.\nGiovanni: Sì, sì, sì, sì, sì sì.\nCubo: Ah, ok!\nGiovanni: Quello è l'ultimo dei problemi.\nCubo: Ah, perfetto! Bene, mi fa piacere. Ma per curiosità, quanto costa un quotidiano?\nGiovanni: Un quotidiano adesso medio costa, fai, circa 2€.\nCubo: Ok!",
+          "en": "Giovanni: job anymore. Maybe we have a different mindset—I come from parents who always worked in retail, so I…\nPaolo: You're used to it, let's say.\nGiovanni: Exactly! But for me free Saturdays and Sundays don't… don't exist, you know?\nPaolo: Exactly.\nCubo: So you can make a living, right? You can earn money with a newsstand.\nGiovanni: Yes, yes, yes, yes, yes yes.\nCubo: Ah, okay!\nGiovanni: That's the least of the problems.\nCubo: Ah, perfect! Good, I'm glad. Just out of curiosity—how much does a daily paper cost?\nGiovanni: A average daily now costs, say, about €2.\nCubo: Okay!",
+          "cleanStart": 1098.906,
+          "cleanEnd": 1132.225,
+          "originalStart": 1163.97,
+          "originalEnd": 1197.27,
+          "turnIds": [
+            "t192",
+            "t193",
+            "t194",
+            "t195",
+            "t196",
+            "t197",
+            "t198",
+            "t199",
+            "t200",
+            "t201",
+            "t202"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p36",
+          "speaker": "Giovanni / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Cubo"
+          ],
+          "it": "Giovanni: «L'Eco di Bergamo», che è il quotidiano locale della città, costa 1,7. Però noi andiamo sui nazionali, quindi il «Corriere» costa 1 e 5, ma la maggior parte dei giorni è 2,5, perché ha l'inserto.\nCubo: Ah, ok!\nGiovanni: «La Repubblica» costa 1,90/2,9 e gli altri costano ancora 1,5, tipo «Il Giornale», «Libero», non so, adesso mi viene in mente, l’«Avvenire».\nCubo: Ok! E quanto guadagni su ogni giornale o in generale, quanto si guadagna?",
+          "en": "Giovanni: L'Eco di Bergamo, the local city paper, costs €1.70. But with the nationals—Corriere costs €1.50, but most days it's €2.50 because of the insert.\nCubo: Ah, okay!\nGiovanni: La Repubblica costs €1.90/€2.90, and the others still cost €1.50—like Il Giornale, Libero, Avvenire comes to mind.\nCubo: Okay! And how much do you make on each paper—or in general, how much do you earn?",
+          "cleanStart": 1132.225,
+          "cleanEnd": 1166.286,
+          "originalStart": 1197.27,
+          "originalEnd": 1232.16,
+          "turnIds": [
+            "t203",
+            "t204",
+            "t205",
+            "t206"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p37",
+          "speaker": "Giovanni / Cubo / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Giovanni: Noi abbiamo sempre tutto fisso, quindi sui quotidiani abbiamo sempre il 19%, invece sul… sui giochi, quindi Gratta e Vinci, piuttosto che i Superenalotto, abbiamo sempre l'8%, ma quello è fisso...\nCubo: Ah, ok!\nGiovanni: ... quello è fisso da legge. Quindi basta che uno vada a cercare su Google quanto si guadagna e sono fissi da… dallo Stato, quindi l'8% e sulle ricariche per esempio è lo 0,5%.\nPaolo: Il guadagno, come",
+          "en": "Giovanni: We always have fixed rates—on dailies it's always 19%; on games—scratch cards, SuperEnalotto and so on—it's always 8%, and that's fixed…\nCubo: Ah, okay!\nGiovanni: …that's fixed by law. So anyone can Google how much you earn—they're set by the State: 8%, and on phone top-ups for example it's 0.5%.\nPaolo: The earnings,",
+          "cleanStart": 1166.286,
+          "cleanEnd": 1200.7,
+          "originalStart": 1232.16,
+          "originalEnd": 1266.48,
+          "turnIds": [
+            "t207",
+            "t208",
+            "t209",
+            "t210"
+          ],
+          "turnCount": 4
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "20:00–24:58",
+      "cleanStart": 1200.18,
+      "cleanEnd": 1498.33,
+      "phrases": [
+        {
+          "id": "p38",
+          "speaker": "Paolo / Giovanni",
+          "speakers": [
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Paolo: dicevi tu, c'è per carità...\nGiovanni: Sì, sì, sì.\nPaolo: L'impegno c'è, ma….\nGiovanni: Eh, sì!\nPaolo: …è comunque richiesto un… un coinvolgimento giornaliero, settimanale, mensile, annuale davvero importante, rilevante, ecco! Quello che mi interessava anche, Giovanni, sapere è che, visto che sei così vulcanico anche nelle… nella ricerca, ma vi confrontate anche come categoria, vi sentite, vedete o meno? Perché anche farsi venire delle idee buone non è sempre molto agile, come si suole dire.",
+          "en": "Paolo: as you said—sure, there are…\nGiovanni: Yes, yes, yes.\nPaolo: The effort is there, but…\nGiovanni: Oh, yes!\nPaolo: …it still requires a really significant daily, weekly, monthly, yearly involvement. What I also wanted to know, Giovanni—since you're so inventive in… in seeking things out—do you also compare notes as a group, do you talk, do you meet or not? Because coming up with good ideas isn't always easy, as they say.",
+          "cleanStart": 1200.7,
+          "cleanEnd": 1239.049,
+          "originalStart": 1266.48,
+          "originalEnd": 1304.6,
+          "turnIds": [
+            "t210",
+            "t211",
+            "t212",
+            "t213",
+            "t214"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p39",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: Allora, purtroppo Bergamo è una città molto, molto chiusa.\nPaolo: Sì!\nGiovanni: Quindi, non si può fare questo discorso.\nPaolo: Ah, ho capito.\nGiovanni: Perché si fa a Milano, a Milano c'è il sindacato, lo S.N.A.G., che è nato a Milano e con loro si può lavorare bene perché ti danno mille idee e mille proposte.\nPaolo: Eh, insomma!",
+          "en": "Giovanni: Well, unfortunately Bergamo is a very, very closed city.\nPaolo: Yes!\nGiovanni: So you can't have that kind of conversation.\nPaolo: Ah, I see.\nGiovanni: Because in Milan they do—in Milan there's the union, S.N.A.G., which started in Milan, and with them you can work well because they give you a thousand ideas and a thousand proposals.\nPaolo: Well then!",
+          "cleanStart": 1239.049,
+          "cleanEnd": 1262.544,
+          "originalStart": 1304.6,
+          "originalEnd": 1328.03,
+          "turnIds": [
+            "t215",
+            "t216",
+            "t217",
+            "t218",
+            "t219",
+            "t220"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p40",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: E invece qui ognuno fa quello che… che vuole. Io ho proposto a tanti miei colleghi i miei servizi, ma è tutta gente che è più… più anziana di me quindi non ha voglia. Invece a Milano si fanno questi ragionamenti, quindi ogni tanto qualcuno mette non so, mi raccontavano, mazze da golf.\nPaolo: Ma dai?!",
+          "en": "Giovanni: But here everyone does what… what they want. I've offered my services to lots of colleagues, but they're all older than me so they don't feel like it. In Milan they think that way—every now and then someone puts out, I don't know, they told me golf clubs.\nPaolo: No way?!",
+          "cleanStart": 1262.544,
+          "cleanEnd": 1287.491,
+          "originalStart": 1328.03,
+          "originalEnd": 1353.56,
+          "turnIds": [
+            "t221",
+            "t222"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p41",
+          "speaker": "Giovanni / Paolo / Cubo",
+          "speakers": [
+            "Giovanni",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Giovanni: C'è stato un periodo che loro vendevano mazze da golf per fare pubblicità, o no. E però discorso a Milano è un altro mondo...\nPaolo: Un po' diverso.\nGiovanni: ... per noi. Esatto.\nPaolo: Ho capito, va bene. Noi ce ne freghiamo, Giovanni, apprezziamo invece la tua vitalità e la tua imprenditorialità, quindi datti da fare, fregatene.\nCubo: Eh, esatto!\nPaolo: Come si suol dire.\nGiovanni: Da buon ragioniere.\nCubo: Esatto!\nPaolo: Assolutamente!\nCubo: Accogli Massimo quando porta i pacchi e… Ascolta, ma io volevo sapere se… allora, no, chiedevo a Paolo, io Paolo…\nPaolo: Sì.",
+          "en": "Giovanni: There was a time they sold golf clubs for advertising, or whatever. But talking about Milan is another world…\nPaolo: A bit different.\nGiovanni: …for us. Exactly.\nPaolo: I see, all right. We couldn't care less, Giovanni—we appreciate your energy and entrepreneurial spirit, so go for it, don't worry about them.\nCubo: Yeah, exactly!\nPaolo: As they say.\nGiovanni: Like a good accountant.\nCubo: Exactly!\nPaolo: Absolutely!\nCubo: Welcome Massimo when he brings packages and… Listen, I wanted to know if… well, no—I was asking Paolo—I, Paolo…\nPaolo: Yes.",
+          "cleanStart": 1287.491,
+          "cleanEnd": 1321.466,
+          "originalStart": 1353.56,
+          "originalEnd": 1387.06,
+          "turnIds": [
+            "t223",
+            "t224",
+            "t225",
+            "t226",
+            "t227",
+            "t228",
+            "t229",
+            "t230",
+            "t231",
+            "t232",
+            "t233"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p42",
+          "speaker": "Cubo / Paolo / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Cubo: ... l'ho conosciuto che aveva sempre sulla scrivania «Internazionale», Paolo lo compri ancora «Internazionale»4 o… o hai abbandonato, l'hai abbandonato.\nPaolo: Allora sono stato abbonato per secoli a «Internazionale» e a «Limes», anche.\nGiovanni: Ahi, ahi, ahia!\nPaolo: Visto che Giovanni sicuramente.\nGiovanni: Ahia, già l'abbonamento vuol dire ahia, per noi è...\nCubo: Vuol dire che, Giovanni, non andava in edicola, giusto.\nGiovanni: Che salt.. che saltavano l'edicola, saltavano le edicole, gli abbonamenti servono a quello.\nCubo: E mi hai fatto venire in mente una… una domanda, Giovanni, ma io posso fare l'abbonamento al «Corriere» e venire a ritirarlo in edicola? Funziona così, o…?\nGiovanni: Adesso coi quotidiani si può!\nCubo: Sì, ok!",
+          "en": "Cubo: …I met him when he always had Internazionale on his desk—Paolo, do you still buy Internazionale, or… or have you given it up, have you dropped it?\nPaolo: Well, I was subscribed for centuries to Internazionale and to Limes too.\nGiovanni: Ouch, ouch, ouch!\nPaolo: Since Giovanni surely…\nGiovanni: Ouch—a subscription already means ouch for us, it's…\nCubo: It means Giovanni, he wasn't going to the newsstand, right.\nGiovanni: That they skip… they skip the newsstand—subscriptions are for that.\nCubo: And that made me think of a… a question, Giovanni—can I subscribe to Corriere and come pick it up at the newsstand? Does it work that way, or…?\nGiovanni: Now with the dailies you can!\nCubo: Yes, okay!",
+          "cleanStart": 1321.466,
+          "cleanEnd": 1359.306,
+          "originalStart": 1387.06,
+          "originalEnd": 1423.1,
+          "turnIds": [
+            "t234",
+            "t235",
+            "t236",
+            "t237",
+            "t238",
+            "t239",
+            "t240",
+            "t241",
+            "t242",
+            "t243"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p43",
+          "speaker": "Giovanni / Cubo / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Giovanni: Coi quotidiani si può e noi… adesso hanno iniziato col «Corriere della Sera», con «L'Eco», con «Il Sole» e «La Gazzetta», con quelli.\nCubo: Perfetto! Quindi cosa ti mostra il cliente per dire che è abbonato.\nGiovanni: No, viene… a noi esce la lista degli abbonati, poi pian pianino impari a conoscerli. A parte la prima volta che si presenta e quindi ci fa vedere il documento o comunque l'attestato che è abbonato, poi andiamo in automatico.\nPaolo: Qualche altra curiosità, Massimo, io vorrei chiedere a",
+          "en": "Giovanni: With the dailies you can, and we… they've started with Corriere della Sera, L'Eco, Il Sole, and Gazzetta—with those.\nCubo: Perfect! So what does the customer show you to prove they're subscribed?\nGiovanni: No—we get a list of subscribers, then little by little you get to know them. Except the first time they introduce themselves and show us their ID or the proof they're subscribed—then we go on automatic.\nPaolo: Any other curiosities, Massimo—I'd like to ask",
+          "cleanStart": 1359.306,
+          "cleanEnd": 1389.06,
+          "originalStart": 1423.1,
+          "originalEnd": 1454.82,
+          "turnIds": [
+            "t244",
+            "t245",
+            "t246",
+            "t247",
+            "t248"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p44",
+          "speaker": "Paolo / Giovanni / Cubo",
+          "speakers": [
+            "Paolo",
+            "Giovanni",
+            "Cubo"
+          ],
+          "it": "Giovanni, per esempio, qual è il quotidiano più venduto? Giovanni: Adesso è il «Corriere della Sera», a pari dell'«Eco di Bergamo».\nPaolo: E «L'Eco di Bergamo».\nGiovanni: Diciamo che sono a pari più o meno.\nPaolo: Certo.\nGiovanni: Prima «L'Eco di Bergamo» vendeva tre volte, tre volte, dico tre volte «Il Corriere».\nCubo: A me piacciono i numeri, anche a Paolo, ma quindi quante copie del «Corriere» in un giorno? 1, 1, 10?\nGiovanni: No, no, no, da noi arriviamo 4, 5, 6, dipende poi...\nPaolo: Eh, non sono poche!\nGiovanni: ... sì, sì! Poi anche nei weekend si",
+          "en": "Giovanni, for example, what's the best-selling daily? Giovanni: Right now it's Corriere della Sera, tied with L'Eco di Bergamo.\nPaolo: And L'Eco di Bergamo.\nGiovanni: Let's say they're more or less even.\nPaolo: Of course.\nGiovanni: Before, L'Eco di Bergamo sold three times—three times, I say three times—as much as Corriere.\nCubo: I like numbers—Paolo does too—so how many copies of Corriere in a day? One, one, ten?\nGiovanni: No, no, no—at ours we get to 40, 50, 60, it depends then…\nPaolo: Hey, that's not few!\nGiovanni: …yes, yes! And",
+          "cleanStart": 1389.06,
+          "cleanEnd": 1422.304,
+          "originalStart": 1454.82,
+          "originalEnd": 1488.02,
+          "turnIds": [
+            "t249",
+            "t250",
+            "t251",
+            "t252",
+            "t253",
+            "t254",
+            "t255",
+            "t256",
+            "t257"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p45",
+          "speaker": "Luca / Giovanni",
+          "speakers": [
+            "Luca",
+            "Giovanni"
+          ],
+          "it": "arriva anche a un pochino di più, perché il sabato e la domenica, con gli inserti, si lavora un po' di più. Paolo: Ho capito.\nLuca: Paolo ha chiesto dei quotidiani, invece, oltre ai quotidiani, per esempio la parte dei settimanali di enigmistica, che io penso soprattutto d'estate vadano forti, che fetta hanno, insomma, delle tue vendite?\nGiovanni: Diciamo che «La Settimana Enigmistica»4 è il settimanale più venduto, quindi arriviamo a 100-1 copie a settimana e quindi rimane il più venduto. Poi ci sono mille alternative",
+          "en": "on weekends it goes a bit higher too, because Saturday and Sunday, with the inserts, we work a bit more. Paolo: I see.\nLuca: Paolo asked about dailies—but besides dailies, for example the weekly puzzle magazines, which I think do well especially in summer—what share of your sales do they have?\nGiovanni: Let's say La Settimana Enigmistica is the best-selling weekly—we get to 100–110 copies a week, so it remains the top seller. Then there are a",
+          "cleanStart": 1422.304,
+          "cleanEnd": 1459.487,
+          "originalStart": 1488.02,
+          "originalEnd": 1524.63,
+          "turnIds": [
+            "t258",
+            "t259"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p46",
+          "speaker": "Luca / Giovanni",
+          "speakers": [
+            "Luca",
+            "Giovanni"
+          ],
+          "it": "alla «Settimana Enigmistica», però sono mensili e ce ne sono veramente una marea, credo una… una cinquantina, se non di più.\nLuca: Ma senti, Giovanni, alla luce di tutti i nuovi servizi che hai detto che si sono andati sviluppando, evolvendo durante il… il… la storia della tua edicola e delle edicole in generale, hai detto che è una gamma di clienti che va dal bambino al… al signore più anziano, ma, ehm, tu hai un cliente abitudinario tipo, oppure, se c'è stato, hai visto un'evoluzione nel tipo di clienti durante la storia della tua edicola?\nGiovanni: Ehm, allora, i",
+          "en": "thousand alternatives to Settimana Enigmistica, but they're monthlies and there are tons of them—I think fifty or more.\nLuca: Listen, Giovanni—in light of all the new services you said have developed and evolved over the… the… history of your newsstand and newsstands in general—you said your customers range from kids to the oldest gentlemen—but do you have a typical regular customer, or if there was one, have you seen the type of customer evolve over the history of your newsstand?\nGiovanni: Um, well—the regular",
+          "cleanStart": 1459.487,
+          "cleanEnd": 1498.82,
+          "originalStart": 1524.63,
+          "originalEnd": 1564.63,
+          "turnIds": [
+            "t260",
+            "t261"
+          ],
+          "turnCount": 2
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "24:58–28:48",
+      "cleanStart": 1498.33,
+      "cleanEnd": 1728.0,
+      "phrases": [
+        {
+          "id": "p47",
+          "speaker": "Giovanni",
+          "speakers": [
+            "Giovanni"
+          ],
+          "it": "clienti abitudinari sono quelli che comprano il quotidiano, ovviamente, perché quelli sono fissi, quindi il cliente viene tutti i giorni apposta a prendere il quotidiano. Eh, la cosa che mi fa piacere è che vedo anche tanti ragazzi che vengono in edicola, ovviamente non a comprare il giornale, purtroppo, non a comprare libri, purtroppo, ma vengono a",
+          "en": "customers are the ones who buy the daily, obviously, because those are fixed: the customer comes every day on purpose to get the paper. And what makes me happy is I also see lots of young people coming to the newsstand—obviously not to buy the paper, sadly, not to buy books, sadly—but they come to drop",
+          "cleanStart": 1498.82,
+          "cleanEnd": 1525.384,
+          "originalStart": 1564.63,
+          "originalEnd": 1590.68,
+          "turnIds": [
+            "t261"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p48",
+          "speaker": "Giovanni / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Paolo"
+          ],
+          "it": "Giovanni: portare pacchi perché con Vinted, che penso che voi conosciate… è un'applicazione dove si vende o si compra roba usata o nuova e quindi lì ci puoi… sbizzarrire. Però vedere questi ragazzi che vendono e quindi venire in edicola per me è un successo, anche se per solo consegnare pacchi, perché comunque scoprono l'edicola, che sono stati da bambini… l'hanno... venivano in edicola per le figurine, vederli coi pacchi e magari un giorno compreranno anche...\nPaolo: Anche il giornale.",
+          "en": "Giovanni: off packages because of Vinted, which I think you know… it's an app where you sell or buy used or new stuff, so you can go wild there. But seeing these kids selling and coming to the newsstand is a success for me, even if only to drop off packages—because they discover the newsstand they knew as kids… they… they used to come for stickers—seeing them with packages, and maybe one day they'll also buy…\nPaolo: The newspaper",
+          "cleanStart": 1525.384,
+          "cleanEnd": 1561.54,
+          "originalStart": 1590.68,
+          "originalEnd": 1627.29,
+          "turnIds": [
+            "t261",
+            "t262",
+            "t263",
+            "t264",
+            "t265"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p49",
+          "speaker": "Cubo / Paolo / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Giovanni"
+          ],
+          "it": "Giovanni: ... il libro, esatto! Paolo: Un libro. Giovanni: Esatto.\nCubo: A proposito di bambini che vengono in edicola, mi ha ricordato una cosa, Paolo, quand'ero bambino che andavo in edicola, guardavo c'era una sezione con i giornaletti.\nPaolo: Ah, be’!\nGiovanni: Non da noi, non da noi.\nCubo: Giornaletti pornografici, no, non da voi?\nGiovanni: Da noi no, non da noi!\nCubo: Ci sono ancora, no, non li vendi quindi, Giovanni?\nGiovanni: Allora, noi non li abbiamo mai avuti, infatti i miei amici mi hanno sempre insultato.\nCubo: Eh, be’! Hanno fatto bene!",
+          "en": "too. Giovanni: …a book, exactly! Paolo: A book. Giovanni: Exactly.\nCubo: Speaking of kids coming to the newsstand—that reminded me of something, Paolo: when I was a kid and went to the newsstand, I'd look and there was a section with little magazines.\nPaolo: Ah, well!\nGiovanni: Not at ours, not at ours.\nCubo: Pornographic magazines—no, not at yours?\nGiovanni: Not at ours—not at ours!\nCubo: They still exist, right—so you don't sell them, Giovanni?\nGiovanni: Well, we've never had them—in fact my friends have always given me a hard time.\nCubo: Well then! They were right!",
+          "cleanStart": 1561.54,
+          "cleanEnd": 1590.759,
+          "originalStart": 1627.29,
+          "originalEnd": 1656.48,
+          "turnIds": [
+            "t266",
+            "t267",
+            "t268",
+            "t269",
+            "t270",
+            "t271",
+            "t272",
+            "t273"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p50",
+          "speaker": "Giovanni / Luca / Cubo / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Luca",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Giovanni: Dicendo “abbiamo un amico edicolante senza porno, è triste”, ma perché da noi gira troppa gente, ok? Quindi loro vogliono un po' di intimità e quindi noi non li abbiamo mai venduti.\nLuca: Secondo me adesso Massimo non torna più.\nGiovanni: Esatto, esatto.\nCubo: No, ma adesso, ho me... ho messo la… la testa a posto. Devi sapere che Paolo non è mai venuto alla tua edicola, lo porteremo la prima volta che viene a Bergamo, però è stata lì sua figlia, giusto, Giovanni, che… che rivista ha chiesto?\nGiovanni: È venuta, esatto.\nCubo: Eh, bravo!\nGiovanni: È venuta, guarda, l'ho anche portata.\nCubo: Raccontaci che… che rivista è? Perché...",
+          "en": "Giovanni: Saying “we have a newsagent friend with no porn—it's sad”—but because too many people come through ours, okay? So they want a bit of privacy, and so we've never sold them.\nLuca: I think Massimo isn't coming back now.\nGiovanni: Exactly, exactly.\nCubo: No, but now I've… I've got my head on straight. You should know Paolo has never been to your newsstand—we'll bring him the first time he comes to Bergamo—but his daughter was there, right Giovanni—what magazine did she ask for?\nGiovanni: She came, exactly.\nCubo: Hey, good!\nGiovanni: She came—look, I even brought it.\nCubo: Tell us what… what magazine is it? Because…\nGiovanni: White",
+          "cleanStart": 1590.759,
+          "cleanEnd": 1623.397,
+          "originalStart": 1656.48,
+          "originalEnd": 1689.17,
+          "turnIds": [
+            "t274",
+            "t275",
+            "t276",
+            "t277",
+            "t278",
+            "t279",
+            "t280",
+            "t281",
+            "t282",
+            "t283",
+            "t284",
+            "t285",
+            "t286",
+            "t287",
+            "t288"
+          ],
+          "turnCount": 15
+        },
+        {
+          "id": "p51",
+          "speaker": "Giovanni / Cubo / Paolo",
+          "speakers": [
+            "Giovanni",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Giovanni: «White Sposa»4. Cubo: Ok! Giovanni: «White Sposa». Paolo: Vergogna. Cubo: E cosa, e cosa ha detto? Giovanni: Ha detto che si sposerà a breve... Paolo: Certo!\nGiovanni: ... si sposerà a breve con...\nCubo: E quindi cosa c'è in questa rivista?\nGiovanni: Sono solo abiti da sposa.\nCubo: Da sposa, ah, vedi, Paolo!\nGiovanni: Mi ha detto “mi sposerò a breve con un… un amico di mio papà” ha detto.\nCubo: Ah, ok! Benissimo.\nPaolo: Mamma mia.\nCubo: Grandissimo. Eh, allora, cioè, Giovanni fantastico, Paolo, Luca...\nPaolo: Certo!\nCubo: ... è stato fantastico! Quindi secondo me la barzelletta, visto che è stato così ironico, ce",
+          "en": "Sposa. Cubo: Okay! Giovanni: White Sposa. Paolo: Shame. Cubo: And what, and what did she say? Giovanni: She said she'll get married soon… Paolo: Of course!\nGiovanni: …she'll get married soon to…\nCubo: So what's in this magazine?\nGiovanni: It's just wedding dresses.\nCubo: Wedding dresses—ah, see, Paolo!\nGiovanni: She told me “I'll marry soon a… a friend of my dad's,” she said.\nCubo: Ah, okay! Perfect.\nPaolo: Oh my God.\nCubo: Brilliant. Well then—Giovanni, fantastic—Paolo, Luca…\nPaolo: Of course!\nCubo: …it's been fantastic! So I think the joke—since he's been so witty—he has one. Do you",
+          "cleanStart": 1623.397,
+          "cleanEnd": 1659.405,
+          "originalStart": 1689.17,
+          "originalEnd": 1724.93,
+          "turnIds": [
+            "t289",
+            "t290",
+            "t291",
+            "t292",
+            "t293",
+            "t294",
+            "t295",
+            "t296",
+            "t297",
+            "t298",
+            "t299",
+            "t300",
+            "t301"
+          ],
+          "turnCount": 13
+        },
+        {
+          "id": "p52",
+          "speaker": "Giovanni / Cubo / Luca",
+          "speakers": [
+            "Giovanni",
+            "Cubo",
+            "Luca"
+          ],
+          "it": "l'ha lui. Ce l'hai una barzelletta da raccontarci, Giovanni? Paolo: No, davvero! Giovanni: Barzellette, due barzellette classiche sull'edicola che purtroppo... Cubo: Dai!\nGiovanni: ... ripeto. purtroppo me le fanno ancora è: \"È uscito Diabolik?\" e tu rispondi: \"No.\" e loro: \"Circondate l'edicola\"5, così.\nCubo: Ah, mamma mia fantastica! Perché Diabolik, ce lo racconterà Luca chi è.\nGiovanni: Più che barzelletta è una freddura.\nCubo: Ok.\nGiovanni: E la seconda… la seconda era: \"È uscito Topolino?\", \"No!\", \"Allora mando qui il mio gatto\". E questa era la seconda freddura...\nCubo: Ah! Fantastica! Fantastica!\nGiovanni: ... legate all'edicola.\nCubo: E Luca, niente, dai, pensavamo che Giovanni potesse",
+          "en": "have a joke to tell us, Giovanni? Paolo: No, really! Giovanni: Jokes—two classic newsstand jokes that unfortunately… Cubo: Come on!\nGiovanni: …I repeat—unfortunately people still tell me them: “Has Diabolik come out?” and you answer: “No.” and they say: “Surround the newsstand”—like that.\nCubo: Oh my God, fantastic! Because Diabolik—Luca will tell us who that is.\nGiovanni: More than a joke it's a wisecrack.\nCubo: Okay.\nGiovanni: And the second… the second was: “Has Topolino come out?” “No!” “Then I'll send my cat over.” And that was the second wisecrack…\nCubo: Ah! Fantastic! Fantastic!\nGiovanni: …tied to the newsstand.\nCubo: And Luca—well, come on—we thought Giovanni could replace me, but",
+          "cleanStart": 1659.405,
+          "cleanEnd": 1699.174,
+          "originalStart": 1724.93,
+          "originalEnd": 1764.59,
+          "turnIds": [
+            "t302",
+            "t303",
+            "t304",
+            "t305",
+            "t306",
+            "t307",
+            "t308",
+            "t309",
+            "t310",
+            "t311",
+            "t312"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p53",
+          "speaker": "Cubo / Paolo / Luca / Giovanni",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Luca",
+            "Giovanni"
+          ],
+          "it": "sostituirmi, invece le barzellette sono pessime, quindi mi tocca ritornare. Giovanni: Esatto, anche perché è impossibile sostituirti. Cubo: Bravo, Giovanni! Luca: Una bella lotta.\nCubo: Va bene, dai, chiudiamo allora con le barzellette di Giovanni. Grazie mille, Giovanni.\nPaolo: Grazie, Giovanni, davvero.\nCubo: È stato bello!\nLuca: Grazie, Giovanni.\nGiovanni: Grazie a voi per avermi invitato.\nCubo: Dai, allora. Ciao a tutti gli italiani veri e buona lettura.\nPaolo: Ciao, ciao.\nLuca: Ciao a tutti.\nCubo: Ciao, ciao.\nGiovanni: Ciao, ciao.",
+          "en": "the jokes are terrible, so I have to come back. Giovanni: Exactly—also because it's impossible to replace you. Cubo: Good one, Giovanni! Luca: A real battle.\nCubo: All right, come on—let's wrap up then with Giovanni's jokes. Thank you so much, Giovanni.\nPaolo: Thanks, Giovanni, really.\nCubo: It's been great!\nLuca: Thanks, Giovanni.\nGiovanni: Thank you for inviting me.\nCubo: Come on then. Bye to all you true Italians, and happy reading.\nPaolo: Bye, bye.\nLuca: Bye everyone.\nCubo: Bye, bye.\nGiovanni: Bye, bye.",
+          "cleanStart": 1699.174,
+          "cleanEnd": 1736.575,
+          "originalStart": 1764.59,
+          "originalEnd": 1794.3,
+          "turnIds": [
+            "t313",
+            "t314",
+            "t315",
+            "t316",
+            "t317",
+            "t318",
+            "t319",
+            "t320",
+            "t321",
+            "t322"
+          ],
+          "turnCount": 10
+        }
+      ]
+    }
+  ]
+}

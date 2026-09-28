@@ -1,0 +1,1107 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "l-italiano-vero",
+  "showTitle": "L'italiano vero",
+  "episodeId": "138",
+  "title": "Proverbi e parolacce con Vito Tartamella",
+  "audioOriginal": "ep138.mp3",
+  "audioClean": "ep138_clean.m4a",
+  "durationOriginal": 1789.257,
+  "durationClean": 1725.074,
+  "adSkip": {
+    "start": 866.5,
+    "end": 930.7
+  },
+  "cardMaxSeconds": 40.0,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:00–4:58",
+      "cleanStart": 0.0,
+      "cleanEnd": 297.82,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Je so' pazzo, je so' pazzo, si se 'ntosta 'a nervatura metto a tutti 'nfaccia 'o muro...\nPaolo: Mamma mia!",
+          "en": "Cubo: Je so' pazzo, je so' pazzo, si se 'ntosta 'a nervatura metto a tutti 'nfaccia 'o muro...\nPaolo: Mamma mia!",
+          "cleanStart": 0.0,
+          "cleanEnd": 34.55,
+          "originalStart": 0.0,
+          "originalEnd": 34.55,
+          "turnIds": [
+            "t0",
+            "t1"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p2",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: ... je so pazzo. Nella vita voglio vivere almeno un giorno da leone perché io so' pazzo e nun nce scassate 'o cazzo1.\nPaolo: Mamma mia!\nCubo: Ciao a tutti gli italiani veri, ciao, Paolo, benvenuto!\nPaolo: Ciao, Max, ciao a tutti gli italiani veri. Ma, Max, ma cos'è questo linguaggio scurrile2?\nCubo: Paolo, ma, ascolta, ma tu fai sempre un sacco di domande anche quando esco con tua figlia. Eh, no, lo sai che \"chi si fa i cazzi suoi campa cent'anni3\"? Caro Paolo, quindi...\nPaolo: Ma che modo è?",
+          "en": "Cubo: …je so' pazzo. In life I want to live at least one day as a lion because I so' pazzo and nun nce scassate 'o cazzo1.\nPaolo: Mamma mia!\nCubo: Hello to all you true Italians, hi Paolo, welcome!\nPaolo: Hi Max, hello to all you true Italians. But Max, what is this scurrilous2 language?\nCubo: Paolo, but listen—you always ask a ton of questions even when I go out with your daughter. Eh, no—you know that \"chi si fa i cazzi suoi campa cent'anni3\"? Dear Paolo, so…\nPaolo: What kind of talk is that?",
+          "cleanStart": 34.55,
+          "cleanEnd": 69.44,
+          "originalStart": 34.55,
+          "originalEnd": 69.44,
+          "turnIds": [
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p3",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Eh è un modo di dire, e siccome, se me lo avessi detto tu questo qua, io ti avrei detto che chi si fa quelli degli altri ne campa 200, così dicono. E ascolta, a proposito di… di tua figlia, ti devo raccontare una… una bella cosa che mi è successo. Io per San Valentino avevo organizzato con lei una cena fantastica a lume di candela in un ristorante stellato4. Cioè, guarda, non avevo badato a spese, incredibile! E poi sono andato a pagare e la carta era smagnetizzata, incredibile.\nPaolo: E quindi? Ho pagato io?",
+          "en": "Cubo: Eh it's a saying, and since, if you'd said that to me, I would have told you that whoever minds other people's business lives to 200, that's what they say. And listen, speaking of… of your daughter, I have to tell you a… a nice thing that happened to me. For Valentine's Day I'd organized with her a fantastic candlelit dinner at a starred restaurant4. I mean, look, I hadn't spared any expense, incredible! And then I went to pay and the card was demagnetized, incredible.\nPaolo: And so? Did I pay?",
+          "cleanStart": 69.44,
+          "cleanEnd": 105.2,
+          "originalStart": 69.44,
+          "originalEnd": 105.2,
+          "turnIds": [
+            "t8",
+            "t9"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p4",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Eh, più o meno sì, ma sai, come si suol dire, la fortuna è cieca, ma la sfiga5 ci vede benissimo, caro Paolo. Hai visto che quando ci sono le donne di mezzo non bado a spese, eh, cioè o meglio quando c'è tua figlia io non capisco più niente, Paolo, non so se...\nPaolo: Guarda, mi fa... non so… non so che cosa dire, mi trovi… sai, sono un po' imbarazzato, ma cosa ti devo dire? Ma, Max, ma queste cose che tu mi stai dicendo mi fa venire in mente un altro detto.",
+          "en": "Cubo: Eh, more or less yes, but you know, as they say, fortune is blind, but bad luck—la sfiga5—sees perfectly well, dear Paolo. You see that when women are involved I don't spare expense, eh—or rather when it's your daughter I don't understand anything anymore, Paolo, I don't know if…\nPaolo: Look, it makes me… I don't know… I don't know what to say, you find me… you know, I'm a bit embarrassed, but what am I supposed to say? But Max, these things you're telling me bring another saying to mind.",
+          "cleanStart": 105.2,
+          "cleanEnd": 135.77,
+          "originalStart": 105.2,
+          "originalEnd": 135.77,
+          "turnIds": [
+            "t10",
+            "t11"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p5",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: È quello che non si bada… non… si perde la ragione quando… quando si parla di donne, Paolo, me le tiri fuori di bocca, però, tu eh, queste cose qua, e lo si dice: tira di più...\nPaolo: Un pelo...\nCubo: Eh, ok… che un carro di buoi. Però, Paolo, ci pensavo eh, in questi giorni...\nPaolo: Sì.\nCubo: ... che tre proverbi e tre parolacce. Ma… ma c'è un nesso secondo te tra proverbi e parolacce? O sono io che, insomma, penso sempre a quelle cose lì? Dico le parole?\nPaolo: Francamente non saprei...\nCubo: No?\nPaolo: ... francamente non saprei. No!",
+          "en": "Cubo: It's the one about not sparing… not… you lose your reason when… when you talk about women, Paolo—you're pulling them out of my mouth though, you eh, these things, and they say: it pulls more…\nPaolo: A hair…\nCubo: Eh, okay… than a cart of oxen. But Paolo, I was thinking eh, these days…\nPaolo: Yes.\nCubo: …that three proverbs and three swear words. But… but is there a link in your view between proverbs and swear words? Or is it just me who, well, always thinks about those things? I mean the words?\nPaolo: Frankly I wouldn't know…\nCubo: No?\nPaolo: …frankly I wouldn't know. No!",
+          "cleanStart": 135.77,
+          "cleanEnd": 170.14,
+          "originalStart": 135.77,
+          "originalEnd": 170.14,
+          "turnIds": [
+            "t12",
+            "t13",
+            "t14",
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p6",
+          "speaker": "Cubo / Paolo / Vito",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Vito"
+          ],
+          "it": "Cubo: Eh, non sembra un caso. Allora, secondo me, è meglio che ci facciamo aiutare dal nostro ospite mai visto di oggi e quindi diamo il benvenuto a Vito Tartamella. Ciao, Vito, e benvenuto all'Italiano vero.\nPaolo: Ciao, Vito, benvenuto.\nVito: Ciao, grazie a voi dell'invito.",
+          "en": "Cubo: Eh, it doesn't seem like a coincidence. So, I think it's better we get help from our never-before-seen guest today and so let's welcome Vito Tartamella. Hi Vito, and welcome to L'italiano vero.\nPaolo: Hi Vito, welcome.\nVito: Hi, thanks to you for the invitation.",
+          "cleanStart": 170.14,
+          "cleanEnd": 187.35,
+          "originalStart": 170.14,
+          "originalEnd": 187.35,
+          "turnIds": [
+            "t20",
+            "t21",
+            "t22"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p7",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Allora, lo presento: giornalista scientifico, caporedattore di Focus dal 2004, esperto di turpiloquio6, studia quindi le parolacce da vent'anni, autore del primo saggio italiano sul tema che s'intitola Parolacce7, analizza il turpiloquio dal punto di vista linguistico, culturale, sociale e storico. E se vogliamo saperne di più, oltre a comprare il suo libro su Amazon, giusto, Vito, c'è anche un bellissimo blog che è parolacce.org.",
+          "en": "So, I'll introduce him: science journalist, editor-in-chief of Focus since 2004, expert on foul language6—so he's been studying swear words for twenty years—author of the first Italian essay on the topic titled Parolacce7, analyzes foul language from a linguistic, cultural, social and historical point of view. And if we want to know more, besides buying his book on Amazon, right Vito, there's also a beautiful blog which is parolacce.org.",
+          "cleanStart": 187.35,
+          "cleanEnd": 220.82,
+          "originalStart": 187.35,
+          "originalEnd": 220.82,
+          "turnIds": [
+            "t23"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p8",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Sì, che è diciamo, come dicono quelli che parlano bene, lo spin-off8 del libro, in realtà è il… lo strumento attraverso il quale da, appunto, da vent'anni proseguo i miei studi su questo aspetto della cultura che è molto più profondo e interessante di quello che potrebbe apparire così a primo sguardo, ecco.",
+          "en": "Yes, which is let's say, as people who speak well put it, the spin-off8 of the book—actually it's the… the tool through which for, precisely, twenty years I've continued my studies on this aspect of culture that's much deeper and more interesting than it might seem at first glance, there.",
+          "cleanStart": 220.82,
+          "cleanEnd": 245.58,
+          "originalStart": 220.82,
+          "originalEnd": 245.58,
+          "turnIds": [
+            "t24"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p9",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "No, no, infatti, caro Paolo, poi io l'ho detto all'inizio, “je so pazzo” e poi ho detto una parolaccia, io ho scoperto, studiando un po' nel libro, che c'è una connessione un po' tra pazzia e parolacce, quindi, eh, assolutamente il tema devo dire è vastissimo, ehm, cioè arrivi a parlarci di parolacce in tantissimi modi ma anche con… con dati alla mano. Però, prima di addentrarci, adesso chiederemo a te, appunto, se c'è questo nesso tra parolacce e proverbi, allora prima di tutto, allora, Focus volevo dire solo cos'è, una rivista che tutti noi conosciamo e… incredibile, quindi complimenti!",
+          "en": "No, no, in fact, dear Paolo—then I said it at the beginning, “je so' pazzo” and then I said a swear word—I discovered, studying a bit in the book, that there's a bit of a connection between madness and swear words, so, eh, absolutely the topic I must say is vast, um, I mean you end up talking about swear words in so many ways but also with… with data in hand. But before we dig in—now we'll ask you, precisely, if there's this link between swear words and proverbs—first of all, then, Focus I just wanted to say what it is, a magazine we all know and… incredible, so congratulations!",
+          "cleanStart": 245.58,
+          "cleanEnd": 284.82,
+          "originalStart": 245.58,
+          "originalEnd": 284.82,
+          "turnIds": [
+            "t25"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p10",
+          "speaker": "Cubo / Vito",
+          "speakers": [
+            "Cubo",
+            "Vito"
+          ],
+          "it": "Cubo: Poi, il caporedattore cosa fa in una rivista? Visto che tu lo sei; controlla tutti gli articoli che escono?\nVito: Questo è quello che ho fatto, diciamo così, nei primi dieci anni in cui facevo più un",
+          "en": "Cubo: Then, what does the editor-in-chief do at a magazine? Since you are one—does he check all the articles that come out?\nVito: That's what I did, let's say, in the first ten years when I was doing more of an",
+          "cleanStart": 284.82,
+          "cleanEnd": 297.82,
+          "originalStart": 284.82,
+          "originalEnd": 297.82,
+          "turnIds": [
+            "t25",
+            "t26"
+          ],
+          "turnCount": 2
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "4:58–10:02",
+      "cleanStart": 297.82,
+      "cleanEnd": 601.53,
+      "phrases": [
+        {
+          "id": "p11",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Vito: lavoro di… si chiama di editing redazionale che è quello di non solo correggere gli articoli ma in realtà affidarli, assegnarli a una persona, concordare il taglio9 da dare all'articolo stesso, aspettare che arrivi, vedere se va tutto bene, cercare le fotografie e così via; questo l'ho fatto per dieci anni. Negli ultimi dieci invece sono, diciamo così, ritornato al giornalismo in prima persona, nel senso che ogni\nVito: mese scrivo reportage che coprono praticamente tutti i campi delle scienze, ma in particolare su astronomia, ingegneria, ecologia e geologia.",
+          "en": "Vito: …job of… it's called editorial editing, which is not only correcting articles but actually assigning them, giving them to someone, agreeing on the angle9 for the article itself, waiting for it to arrive, seeing if everything's okay, looking for photographs and so on; I did that for ten years. In the last ten instead I've, let's say, gone back to journalism in the first person, in the sense that every\nVito: month I write reportage covering practically all fields of science, but especially astronomy, engineering, ecology and geology.",
+          "cleanStart": 297.82,
+          "cleanEnd": 337.82,
+          "originalStart": 297.82,
+          "originalEnd": 337.82,
+          "turnIds": [
+            "t26",
+            "t26"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p12",
+          "speaker": "Cubo / Vito / Paolo",
+          "speakers": [
+            "Cubo",
+            "Vito",
+            "Paolo"
+          ],
+          "it": "Cubo: Bellissimo, quasi mi dimenticavo, ringraziamo Amedeo, il nostro uomo delle copertine, che ti aveva visto sulla TV nazionale a parlare di parolacce e ci ha dato l'idea di contattarti per fare questo episodio. E, Paolo, allora aiutami, dovevamo fare anche gli auguri a Vito perché ho visto che ha compiuto 40 anni, quindi facciamogli gli auguri e devo dire Vito che non li dimostri...\nVito: Magari!\nCubo: ... Vito, non li dimostri...\nVito: Magari!\nCubo: ... e fammelo dire che non li dimostri.\nVito: Purtroppo sono 40 anni di attività, non di età ma… vabbè, diciamo che...\nPaolo: Ben portati10 allora, comunque, dai!",
+          "en": "Cubo: Beautiful—I almost forgot, let's thank Amedeo, our cover guy, who saw you on national TV talking about swear words and gave us the idea to contact you for this episode. And Paolo, then help me—we also had to wish Vito happy birthday because I saw he turned 40, so let's wish him happy birthday and I must say Vito you don't look it…\nVito: If only!\nCubo: …Vito, you don't look it…\nVito: If only!\nCubo: …and let me say it—you don't look it.\nVito: Unfortunately it's 40 years of work, not of age but… oh well, let's say that…\nPaolo: Well worn then10, anyway, come on!",
+          "cleanStart": 337.82,
+          "cleanEnd": 377.82,
+          "originalStart": 337.82,
+          "originalEnd": 377.82,
+          "turnIds": [
+            "t27",
+            "t28",
+            "t29",
+            "t30",
+            "t31",
+            "t32",
+            "t33"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p13",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "Vito: Va bene, grazie, grazie.\nCubo: Siamo onorati di averti ospite, ospite mai visto davvero. Quindi Vito, entriamo nell'argomento, ma c'è questa connessione tra parolacce e proverbi, proverbi e parolacce? Diccelo un po'.",
+          "en": "Vito: Okay, thanks, thanks.\nCubo: We're honored to have you as a guest—a never-before-seen guest for real. So Vito, let's get into the topic—is there this connection between swear words and proverbs, proverbs and swear words? Tell us a bit.",
+          "cleanStart": 377.82,
+          "cleanEnd": 392.3,
+          "originalStart": 377.82,
+          "originalEnd": 392.3,
+          "turnIds": [
+            "t34",
+            "t35"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p14",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Be’, c'è eccome! Infatti ho deciso di fare un… una nuova puntata del blog, che ho pubblicato proprio in questi giorni, proprio su questo argomento, che però io sto tenendo, diciamo così, in frigorifero da più di dieci anni, perché circa dieci anni fa una professoressa dell'Università di Caxias do Sul in Brasile, professoressa di lettere che si chiama Vitalina Frosi, aveva scritto un interessantissimo libro11, una raccolta dei proverbi degli emigrati italiani in Brasile, proverbi che venivano tuttora tramandati in italiano. E ebbe12 la gentilezza",
+          "en": "Well, there sure is! In fact I decided to do a… a new blog post, which I published just these days, right on this topic, which though I've been keeping, let's say, in the fridge for more than ten years, because about ten years ago a professor at the University of Caxias do Sul in Brazil, a literature professor named Vitalina Frosi, had written a very interesting book11, a collection of the proverbs of Italian emigrants in Brazil, proverbs that were still being passed down in Italian. And she had12 the kindness",
+          "cleanStart": 392.3,
+          "cleanEnd": 431.95,
+          "originalStart": 392.3,
+          "originalEnd": 431.95,
+          "turnIds": [
+            "t36"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p15",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "di chiedermi di\nscrivere una prefazione al suo libro e mi sono accorto, leggendo la sua raccolta di proverbi, che in effetti diversi presentavano delle parolacce al loro interno, il che mi aveva colpito perché il proverbio in qualche modo è un condensato di saggezza morale, no, è un ammonimento che ci mette in guardia su determinati pericoli di alcuni comportamenti. E, insomma, non ci aspetteremmo di per sé che in un qualcosa di morale, in un insegnamento, in una guida morale, ci trovi dentro le parolacce.",
+          "en": "to ask me to\nwrite a preface to her book and I realized, reading her collection of proverbs, that in fact several had swear words inside them, which had struck me because a proverb somehow is a concentrate of moral wisdom, right—it's a warning that puts us on guard about certain dangers of some behaviors. And, well, we wouldn't expect per se that in something moral, in a teaching, in a moral guide, we'd find swear words inside.",
+          "cleanStart": 431.95,
+          "cleanEnd": 468.7,
+          "originalStart": 431.95,
+          "originalEnd": 468.7,
+          "turnIds": [
+            "t36"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p16",
+          "speaker": "Cubo / Vito",
+          "speakers": [
+            "Cubo",
+            "Vito"
+          ],
+          "it": "Cubo: Mi vien da dire, no, il proverbio lo diceva il nonno o il saggio anche un po' di più. Quindi uno dice è una cosa che, come posso dire, appunto, non le contiene così, di primo acchito.\nVito: Be’, ma i nonni le dicono eccome le parolacce!\nCubo: Hai ragione anche questo, è vero anche questo.",
+          "en": "Cubo: It makes me say, no—the proverb was said by the grandfather or the sage a bit more too. So one says it's something that, how can I put it, precisely, doesn't contain them like that, at first glance.\nVito: Well, but grandparents sure do say swear words!\nCubo: You're right about that too, that's true too.",
+          "cleanStart": 468.7,
+          "cleanEnd": 483.46,
+          "originalStart": 468.7,
+          "originalEnd": 483.46,
+          "turnIds": [
+            "t37",
+            "t38",
+            "t39"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p17",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Ehm, avevo accantonato il progetto di approfondire questo elemento linguistico perché era una ricerca infinita e solamente di recente mi è scattata una scintilla, perché senza di questa io non faccio niente perché sono ricerche anche molto impegnative. Ho trovato l'edizione, in libro elettronico, del Dizionario dei proverbi italiani13 di Carlo Lapucci, che è probabilmente la raccolta più completa, perché ne contiene la bellezza di più di venticinquemila. Ora, capite anche voi che andare a cercare una singola parola – per la precisione sono poco più",
+          "en": "Um, I had set aside the project of digging into this linguistic element because it was endless research and only recently a spark went off, because without that I don't do anything—these are also very demanding researches. I found the edition, as an ebook, of the Dizionario dei proverbi italiani13 by Carlo Lapucci, which is probably the most complete collection, because it contains a whopping more than twenty-five thousand. Now, you also understand that going to search for a single word—to be precise there are a little more",
+          "cleanStart": 483.46,
+          "cleanEnd": 521.79,
+          "originalStart": 483.46,
+          "originalEnd": 521.79,
+          "turnIds": [
+            "t40"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p18",
+          "speaker": "Vito / Paolo",
+          "speakers": [
+            "Vito",
+            "Paolo"
+          ],
+          "it": "Vito: di 300 le parolacce presenti nel vocabolario italiano – comunque cercare 300 parole all'interno di più di 25.000 proverbi diventa impegnativo farlo su carta; su formato elettronico invece la ricerca diventa fattibile e così ho fatto, e sono andato a cercarmi innanzitutto quali fossero le parolacce più frequenti, ma ho voluto cercare di metterle in un contesto più ampio, cioè capire quali sono le parole più frequentemente citate nei proverbi, quindi ho fatto diciamo queste due ricerche parallele che mi hanno impegnato...\nPaolo: Eh, be’!",
+          "en": "Vito: than 300 swear words present in the Italian vocabulary—anyway searching for 300 words inside more than 25,000 proverbs becomes hard to do on paper; in electronic format instead the search becomes doable and so I did, and I went looking first of all for which were the most frequent swear words, but I wanted to try to put them in a broader context, that is understand which are the words most frequently cited in proverbs, so I did let's say these two parallel researches that kept me busy…\nPaolo: Eh, well!",
+          "cleanStart": 521.79,
+          "cleanEnd": 561.79,
+          "originalStart": 521.79,
+          "originalEnd": 561.79,
+          "turnIds": [
+            "t40",
+            "t41"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p19",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "Vito: ... per diversi giorni. Però diciamo il risultato è stato interessante perché quello che ho scoperto, detto proprio in estrema sintesi, è che su 25.000 proverbi sono presenti 37 diverse parolacce che sono presenti in quasi 900 proverbi. Vuol dire che, facendo una percentuale, così per un ordine di grandezza, il 3,5% dei proverbi contiene parolacce.\nCubo: Allora, hai detto la scintilla prima, faccio io un piccolo excursus: io mi trovavo a",
+          "en": "Vito: …for several days. But let's say the result was interesting because what I discovered, put very briefly, is that out of 25,000 proverbs there are 37 different swear words present in almost 900 proverbs. That means, doing a percentage, just for an order of magnitude, 3.5% of proverbs contain swear words.\nCubo: So, you mentioned the spark earlier—I'll make a little digression: I was in",
+          "cleanStart": 561.79,
+          "cleanEnd": 601.53,
+          "originalStart": 561.79,
+          "originalEnd": 601.53,
+          "turnIds": [
+            "t42",
+            "t43"
+          ],
+          "turnCount": 2
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "10:02–14:55",
+      "cleanStart": 601.53,
+      "cleanEnd": 895.43,
+      "phrases": [
+        {
+          "id": "p20",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Vienna, ok, a fare un… come posso dirti, un… un tour guidato e si è parlato molto di Mozart e subito lì mi hanno detto che Mozart diceva un sacco di parolacce, lì mi è venuta un po' la scintilla di ricontattarti, ci eravamo già sentiti qualche anno fa.",
+          "en": "Vienna, okay, doing a… how can I tell you, a… a guided tour and there was a lot of talk about Mozart and right there they told me Mozart said a ton of swear words—there I got a bit of a spark to contact you again, we'd already been in touch a few years ago.",
+          "cleanStart": 601.53,
+          "cleanEnd": 618.22,
+          "originalStart": 601.53,
+          "originalEnd": 618.22,
+          "turnIds": [
+            "t43"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p21",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Quello che citi è un aspetto molto interessante a cui ho dedicato un approfondimento proprio sul blog. Mozart non solo diceva le parolacce, ma le scriveva, ne sono rimaste traccia perché è chiaro che non è che abbiamo le registrazioni di quando Mozart parlava. Abbiamo le lettere che lui scriveva, soprattutto alla sorella, che sono infarcite14 di queste espressioni, usate in maniera molto, molto giocosa, come i giochi di parole liberatori, tant'è vero che poi ha fatto anche addirittura dei… delle composizioni con dei cori che intonano quello che poi viene fuori come una parolaccia. Poi le ho",
+          "en": "What you cite is a very interesting aspect I dedicated a deep dive to right on the blog. Mozart not only said swear words, he wrote them—traces remain because clearly we don't have recordings of when Mozart spoke. We have the letters he wrote, especially to his sister, which are stuffed14 with these expressions, used in a very, very playful way, like liberating wordplay, so much so that he even made some… some compositions with choruses that intone what then comes out as a swear word. Then I",
+          "cleanStart": 618.22,
+          "cleanEnd": 657.83,
+          "originalStart": 618.22,
+          "originalEnd": 657.83,
+          "turnIds": [
+            "t44"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p22",
+          "speaker": "Vito / Cubo / Paolo",
+          "speakers": [
+            "Vito",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Vito: trovate in Mozart, ma le ho trovate in Dante Alighieri nella Divina Commedia, le ho trovate in Shakespeare, negli scritti di Leonardo da Vinci.\nCubo: Eh, sì! Vito, tra l'altro io volevo dire, dire sia a te che a Paolo, ma soprattutto a Paolo, che io quando… se mi sente dire molte parolacce, Paolo, soprattutto così, magari se sono con te, è perché mi sto concentrando, giusto, Vito?\nPaolo: Ah, sì? Bah!\nCubo: Perché, no, io l'ho… l'ho letto...",
+          "en": "Vito: found them in Mozart, but I found them in Dante Alighieri in the Divine Comedy, I found them in Shakespeare, in Leonardo da Vinci's writings.\nCubo: Eh, yes! Vito, by the way I wanted to say, say both to you and to Paolo, but especially to Paolo, that I when… if he hears me say many swear words, Paolo, especially like that, maybe if I'm with you, it's because I'm concentrating, right, Vito?\nPaolo: Ah, yes? Bah!\nCubo: Because, no, I… I read it…",
+          "cleanStart": 657.83,
+          "cleanEnd": 686.86,
+          "originalStart": 657.83,
+          "originalEnd": 686.86,
+          "turnIds": [
+            "t44",
+            "t45",
+            "t46",
+            "t47"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p23",
+          "speaker": "Vito / Paolo / Cubo",
+          "speakers": [
+            "Vito",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Vito: Diciamo, più che nella concentrazione, le parolacce intese come imprecazioni, cioè esclamazioni tipo “cazzo”, “porca puttana”, poi mettete i bip15 se volete...\nPaolo: Certo!\nVito: ... ehm, aiutano a sopportare i momenti di intenso sforzo fisico, hanno fatto diversi esperimenti scientifici.\nCubo: Ah, ecco, vedi! Quello volevo dire a Paolo, mi sto allenando quando gliele dico, ecco! Vedi sì, Paolo, l'ho letto su Focus, mi sono documentato.\nPaolo: Veramente bellissima questa cosa qua.\nCubo: Quindi, Paolo, sappi che mi sto allenando e mi sto concentrando...\nPaolo: Va bene!\nCubo: ... se ti dico parolacce...\nPaolo: Va bene!\nCubo: ... è quello.",
+          "en": "Vito: Let's say, more than for concentration, swear words meant as imprecations, that is exclamations like “cazzo,” “porca puttana,” then put in the bleeps15 if you want…\nPaolo: Of course!\nVito: …um, help you endure moments of intense physical effort—they've done several scientific experiments.\nCubo: Ah, there, see! That's what I wanted to tell Paolo—I'm training when I say them to him, there! See yes, Paolo, I read it in Focus, I did my homework.\nPaolo: Really beautiful this thing here.\nCubo: So, Paolo, know that I'm training and concentrating…\nPaolo: Okay!\nCubo: …if I say swear words to you…\nPaolo: Okay!\nCubo: …that's it.",
+          "cleanStart": 686.86,
+          "cleanEnd": 722.54,
+          "originalStart": 686.86,
+          "originalEnd": 722.54,
+          "turnIds": [
+            "t48",
+            "t49",
+            "t50",
+            "t51",
+            "t52",
+            "t53",
+            "t54",
+            "t55",
+            "t56",
+            "t57"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p24",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Ma volevo tornare a quello che ho scoperto cercando quali fossero le voci16 più frequenti nei proverbi, no. La parola e quindi il tema più frequente dei proverbi è la donna, seguito da mangiare, amore, morire, il vino, il tempo, a pari merito pane e cane, uomo, vecchio e, udite, udite, culo. Quindi una parolaccia, scopriremo a breve perché, è fra le dieci parole più frequenti nei proverbi.",
+          "en": "But I wanted to go back to what I discovered searching for which were the most frequent entries16 in proverbs, right. The word and therefore the most frequent theme of proverbs is woman, followed by eating, love, dying, wine, time, tied for bread and dog, man, old man and—hear ye, hear ye—culo. So a swear word, we'll discover shortly why, is among the ten most frequent words in proverbs.",
+          "cleanStart": 722.54,
+          "cleanEnd": 759.3,
+          "originalStart": 722.54,
+          "originalEnd": 759.3,
+          "turnIds": [
+            "t58"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p25",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Ora il primato della donna si spiega con diverse motivazioni: la prima e più banale è che gli autori dei proverbi per secoli sono stati per lo più gli uomini e siamo noi che facciamo più fatica a capire le donne di quanto loro magari facciano al contrario… viceversa. Ma al di là di questo, la donna è stata per secoli la regina della casa, quindi aveva",
+          "en": "Now the primacy of woman is explained by several reasons: the first and most banal is that the authors of proverbs for centuries were mostly men and it's we who have a harder time understanding women than they maybe do the other way… vice versa. But beyond that, woman was for centuries the queen of the house, so she had",
+          "cleanStart": 759.3,
+          "cleanEnd": 784.12,
+          "originalStart": 759.3,
+          "originalEnd": 784.12,
+          "turnIds": [
+            "t58"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p26",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "un ruolo centrale nella economia domestica e quindi, diciamo, la lingua batte dove il dente duole17, i proverbi raccontano in realtà luci e ombre, no, vere o presunte della donna, criticandola aspramente ma al tempo stesso altrettanto fortemente lodandone le innegabili qualità18. E questo è un po' il motivo. In realtà Lapucci fa un'osservazione molto acuta dicendo: “sì, ma attenzione, nei proverbi la",
+          "en": "a central role in the domestic economy and so, let's say, the tongue goes where the tooth hurts17—proverbs actually tell lights and shadows, right, true or presumed, of woman, criticizing her harshly but at the same time just as strongly praising her undeniable qualities18. And that's a bit the reason. Actually Lapucci makes a very sharp observation saying: “yes, but careful—in proverbs",
+          "cleanStart": 784.12,
+          "cleanEnd": 816.96,
+          "originalStart": 784.12,
+          "originalEnd": 816.96,
+          "turnIds": [
+            "t58"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p27",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "donna è molto bersagliata, ma sono bersagliati anche i ladri, i malfattori e le prostitute”, anche loro\nVito: comunque, in altri proverbi, vengono, diciamo così, descritti anche nei loro aspetti positivi.\nCubo: Eh, questo mi è piaciuto molto sull'articolo, che alcuni, appunto, un po' si riscattano19 nei proverbi, giusto?\nVito: Sì, sì, sì! Perfino i ladri, i malfattori, le prostitute, ma quelli che non hanno alcun riscatto, sapete chi sono? Sono i parenti...\nCubo: Eh, Paolo!\nVito: Parenti serpenti!\nCubo: Abbiamo fatto un episodio20, Vito, che si chiamava proprio \"Parenti serpenti\".\nVito: Ecco, fratelli coltelli, cugini",
+          "en": "woman is much targeted, but thieves, wrongdoers and prostitutes are targeted too”—they too\nVito: anyway, in other proverbs, are, let's say, described also in their positive aspects.\nCubo: Eh, I really liked that in the article—that some, precisely, get a bit of redemption19 in the proverbs, right?\nVito: Yes, yes, yes! Even thieves, wrongdoers, prostitutes—but those who have no redemption at all, you know who they are? They're relatives…\nCubo: Eh, Paolo!\nVito: Parenti serpenti—relatives are snakes!\nCubo: We did an episode20, Vito, that was called exactly \"Parenti serpenti.\"\nVito: There—fratelli coltelli, cousins",
+          "cleanStart": 816.96,
+          "cleanEnd": 856.03,
+          "originalStart": 816.96,
+          "originalEnd": 856.03,
+          "turnIds": [
+            "t58",
+            "t59",
+            "t60",
+            "t61",
+            "t62",
+            "t63",
+            "t64",
+            "t65",
+            "t66"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p28",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "assassini e via di questo qua. Cubo: Ah, ok! Vito: E anche questo è\nun elemento di riflessione che lasciamo anche ai nostri ascoltatori. Ma, da studioso del turpiloquio, ovviamente, vedere il culo nel decimo posto in classifica mi ha dato molta soddisfazione; non mi ha sorpreso perché culo è una parola che in italiano, anche in inglese e in altre lingue, in verità, è polisemica, cioè ha molti significati21. Può significare fortuna, no? Avere culo, no? Può significare forza indomabile,",
+          "en": "assassins and so on. Cubo: Ah, okay! Vito: And this too is\nan element of reflection we also leave to our listeners. But, as a scholar of foul language, obviously seeing culo in tenth place in the ranking gave me a lot of satisfaction; it didn't surprise me because culo is a word that in Italian, also in English and in other languages actually, is polysemous—that is it has many meanings21. It can mean luck, right? Avere culo, right? It can mean unstoppable strength,",
+          "cleanStart": 856.03,
+          "cleanEnd": 895.43,
+          "originalStart": 856.03,
+          "originalEnd": 959.63,
+          "turnIds": [
+            "t66"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "14:55–20:01",
+      "cleanStart": 895.43,
+      "cleanEnd": 1200.68,
+      "phrases": [
+        {
+          "id": "p29",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "\"Culo e bocca non si tappano a nessuno\", può significare zona vulnerabile e intima, \"Chi",
+          "en": "\"Culo e bocca non si tappano a nessuno,\" it can mean a vulnerable and intimate zone, \"Chi",
+          "cleanStart": 895.43,
+          "cleanEnd": 902.03,
+          "originalStart": 959.63,
+          "originalEnd": 966.23,
+          "turnIds": [
+            "t66"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p30",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "troppo si inchina, si guardi il culo\", può significare una parte degradante, \"A chi mi parla dietro, gli rispondo col culo\", può significare dignità, \"Chi vende il culo non trova sedia adatta\", può significare salute e prosperità, \"Tromba di culo, sanità e conforto\". Ora, è una ricchezza linguistica che sta alla base, diciamo, del successo, be’, successo e culo sono in italiano sinonimi, no, di questa parola, non è l'unica",
+          "en": "troppo si inchina, si guardi il culo,\" it can mean a degrading part, \"A chi mi parla dietro, gli rispondo col culo,\" it can mean dignity, \"Chi vende il culo non trova sedia adatta,\" it can mean health and prosperity, \"Tromba di culo, sanità e conforto.\" Now, it's a linguistic richness that underlies, let's say, the success—well, successo and culo are synonyms in Italian, right—of this word; it's not the only",
+          "cleanStart": 902.03,
+          "cleanEnd": 937.62,
+          "originalStart": 966.23,
+          "originalEnd": 1001.82,
+          "turnIds": [
+            "t66"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p31",
+          "speaker": "Vito / Paolo",
+          "speakers": [
+            "Vito",
+            "Paolo"
+          ],
+          "it": "parola polisemica, perché, mentre nei proverbi svetta il culo, nel linguaggio parlato svetta il cazzo, che\nVito: è la espressione, che in un'altra ricerca che ho fatto qualche tempo fa, la più pronunciata nel linguaggio orale degli italiani, perché? Perché spesso usata come imprecazione, quando sbattiamo il mignolo del… del piede sul comodino22, non diciamo un sonetto di Shakespeare e neanche una preghiera, ma sfoghiamo il dolore in quel modo, come dicevamo prima.\nPaolo: Vito, so che fai anche un workshop sull'argomento, dove lo tieni e a chi è rivolto?",
+          "en": "polysemous word, because while in proverbs culo tops the list, in spoken language cazzo tops it, which\nVito: is the expression that, in another study I did some time ago, is the most uttered in Italians' oral language—why? Because often used as an imprecation, when we bang our little toe… of the foot on the nightstand22, we don't recite a Shakespeare sonnet and not a prayer either, but we vent the pain that way, as we were saying earlier.\nPaolo: Vito, I know you also do a workshop on the topic—where do you hold it and who is it for?",
+          "cleanStart": 937.62,
+          "cleanEnd": 975.68,
+          "originalStart": 1001.82,
+          "originalEnd": 1039.88,
+          "turnIds": [
+            "t66",
+            "t67"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p32",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Il workshop è un ciclo di incontri che tengo all'Università IULM da due anni a questa parte, in aprile inizia il terzo ciclo, se così lo possiamo definire, ed è rivolto agli studenti delle tre facoltà dello IULM di Milano che sono fra comunicazione, interpretariato e arti, moda e turismo, e questo workshop permette agli studenti, be’, innanzitutto, be’, non certo di imparare le parolacce perché probabilmente ne sanno anche più",
+          "en": "The workshop is a series of meetings I've been holding at IULM University for two years now—in April the third cycle starts, if we can call it that—and it's aimed at students of IULM Milan's three faculties which are among communication, interpreting and arts, fashion and tourism, and this workshop lets students, well, first of all, well, not exactly learn swear words because they probably know even more",
+          "cleanStart": 975.68,
+          "cleanEnd": 1011.95,
+          "originalStart": 1039.88,
+          "originalEnd": 1076.15,
+          "turnIds": [
+            "t68"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p33",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "di me, ma di imparare che cos'è una parolaccia e anche a sfatare tutta una serie di… di miti23, e a dare il peso corretto nella comunicazione, che non è una cosa semplice perché le diciamo ma raramente ci riflettiamo sopra, e quindi racconterò la loro storia, la loro stratificazione culturale, il loro uso nel… nella comunicazione24, perfino nella pubblicità e quelle che son finite nei tribunali, l'uso in politica.",
+          "en": "than I do, but learn what a swear word is and also debunk a whole series of… of myths23, and give the correct weight in communication, which isn't a simple thing because we say them but rarely reflect on them, and so I'll tell their history, their cultural layering, their use in… in communication24, even in advertising and those that ended up in court, use in politics.",
+          "cleanStart": 1011.95,
+          "cleanEnd": 1047.37,
+          "originalStart": 1076.15,
+          "originalEnd": 1111.57,
+          "turnIds": [
+            "t68"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p34",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "E, una curiosità, Vito, ma non ti sembra allora che a volte la parolaccia perda il suo significato? Cioè, tu hai utilizzato prima la parolaccia con due zeta, ma nel momento in cui noi la pronunciamo di fatto non… non pensiamo a quella cosa lì. Cioè si stacca completamente da quella che era il suo riferimento.",
+          "en": "And, a curiosity, Vito—but doesn't it seem to you then that sometimes the swear word loses its meaning? That is, you used earlier the swear word with two z's, but the moment we pronounce it we don't… we don't actually think of that thing. That is it completely detaches from what was its reference.",
+          "cleanStart": 1047.37,
+          "cleanEnd": 1069.0,
+          "originalStart": 1111.57,
+          "originalEnd": 1133.2,
+          "turnIds": [
+            "t69"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p35",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Certo, assolutamente sì, perché il… la parolaccia è il linguaggio delle emozioni. A cosa serve la parolaccia? A esprimere le emozioni più forti, ira, dolore, gioia, sorpresa, eccetera, eccetera, che diversamente non troverebbero un modo semplice e immediato di essere espresse. E tu fai riferimento sicuramente alla sensazione che negli ultimi anni le parolacce sono dette molto più spesso che nei decenni precedenti. È vero, viviamo in un'epoca di inflazione della parolaccia, no, ma delle",
+          "en": "Of course, absolutely yes, because the… the swear word is the language of emotions. What is a swear word for? To express the strongest emotions—anger, pain, joy, surprise, et cetera, et cetera—which otherwise wouldn't find a simple and immediate way to be expressed. And you're surely referring to the sense that in recent years swear words are said much more often than in previous decades. It's true—we live in an era of swear-word inflation, right, but of",
+          "cleanStart": 1069.0,
+          "cleanEnd": 1108.53,
+          "originalStart": 1133.2,
+          "originalEnd": 1172.73,
+          "turnIds": [
+            "t70"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p36",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "parole in generale. Italo Calvino già negli anni ‘70-‘80 diceva: “Be’, bisognerebbe mettere la parola “cazzo” sotto una campana di vetro per difenderla dall'abuso insensato”, essendo invece una parolaccia con una potenza espressiva che non ha rivali anche nelle altre lingue. Cosa interessante e sicuramente un peccato che vengano, diciamo così, abusate, perché si rischia di perdere la loro eccezionalità e la loro espressività. E tornando ai proverbi, io non mi sono limitato a",
+          "en": "words in general. Italo Calvino already in the '70s–'80s said: “Well, one ought to put the word “cazzo” under a glass bell to defend it from senseless abuse,” it being instead a swear word with expressive power that has no rivals even in other languages. An interesting thing and certainly a pity that they are, let's say, abused, because you risk losing their exceptionality and their expressiveness. And going back to proverbs, I didn't limit myself to",
+          "cleanStart": 1108.53,
+          "cleanEnd": 1145.73,
+          "originalStart": 1172.73,
+          "originalEnd": 1209.93,
+          "turnIds": [
+            "t70"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p37",
+          "speaker": "Vito / Paolo / Cubo",
+          "speakers": [
+            "Vito",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "registrare che culo fosse la più\nVito: pronunciata nelle top ten, ma ho cercato anche tutte le altre e se volete vi dico quali altre ho trovato.\nPaolo: Dai! Facci qualche esempio ancora.\nVito: Be’, allora secondo in classifica è “coglione25”, \"Di coglioni ne nasce in tutte le stagioni26\", la terza è “cacare”, \"Cacare e sposarsi se non si fa subito passa la voglia\".\nCubo: Ah però!\nVito: Eh...\nCubo: Qua c'è un riferimento, Paolo, eh!",
+          "en": "recording that culo was the most\nVito: uttered in the top ten, but I also looked for all the others and if you want I'll tell you which others I found.\nPaolo: Come on! Give us a few more examples.\nVito: Well, then second in the ranking is “coglione25,” \"Di coglioni ne nasce in tutte le stagioni26,\" third is “cacare,” \"Cacare e sposarsi se non si fa subito passa la voglia.\"\nCubo: Ah though!\nVito: Eh…\nCubo: There's a reference here, Paolo, eh!",
+          "cleanStart": 1145.73,
+          "cleanEnd": 1177.38,
+          "originalStart": 1209.93,
+          "originalEnd": 1241.58,
+          "turnIds": [
+            "t70",
+            "t71",
+            "t72",
+            "t73",
+            "t74",
+            "t75"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p38",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "È al quarto posto, c'è “puttana”, \"L'occasione fa il ladro e la puttana\", al quinto posto c'è “pisciare”, \"Chi non piscia in compagnia o fa il ladro o fa la spia\", al sesto posto “merda”, \"Nessuno sente il puzzo della merda\", al settimo posto si va su, in maniera un po' più pesante, ma molto",
+          "en": "In fourth place there's “puttana,” \"L'occasione fa il ladro e la puttana,\" in fifth place there's “pisciare,” \"Chi non piscia in compagnia o fa il ladro o fa la spia,\" in sixth place “merda,” \"Nessuno sente il puzzo della merda,\" in seventh place it goes up, in a bit heavier way, but very",
+          "cleanStart": 1177.38,
+          "cleanEnd": 1200.68,
+          "originalStart": 1241.58,
+          "originalEnd": 1264.88,
+          "turnIds": [
+            "t76"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "20:01–25:01",
+      "cleanStart": 1200.68,
+      "cleanEnd": 1501.29,
+      "phrases": [
+        {
+          "id": "p39",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "Vito: popolare, “fica27”, \"Tira più un pelo di fica che 100 paia di buoi. Ok?\nCubo: Eh, che era quella iniziale. Tra l'altro no, Vito mi hai fatto venire in mente che poi ce ne sono varie versioni28, no, di questa ce n'è una bella in dialetto bergamasco che ti dice \"Tira di più un pel de pota\" e quindi anche lì abbiamo un significato del famoso “pota” dei bergamaschi.\nVito: Certo.\nCubo: “Sent caai chel trota\" e quindi questa magari un po' più...\nVito: Che trottano.\nCubo: Più tenue, esatto, e quindi tira di più... che 100 cavalli che trottano, sì!",
+          "en": "Vito: popular, “fica27,” \"Tira più un pelo di fica che 100 paia di buoi. Okay?\nCubo: Eh, that was the one at the start. By the way no, Vito you made me think that then there are various versions28, right, of this—there's a nice one in Bergamasque dialect that tells you \"Tira di più un pel de pota\" and so there too we have a meaning of the famous Bergamasque “pota.”\nVito: Of course.\nCubo: “Sent caai chel trota\" and so this one maybe a bit more…\nVito: That trot.\nCubo: Milder, exactly, and so it pulls more… than 100 horses that trot, yes!",
+          "cleanStart": 1200.68,
+          "cleanEnd": 1234.16,
+          "originalStart": 1264.88,
+          "originalEnd": 1298.36,
+          "turnIds": [
+            "t76",
+            "t77",
+            "t78",
+            "t79",
+            "t80",
+            "t81"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p40",
+          "speaker": "Vito / Cubo / Paolo",
+          "speakers": [
+            "Vito",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Vito: A ulteriore riprova, in qualche modo no, che gli autori dei proverbi sono più maschi che femmine, “cazzo” è una posizione sotto, “Al cazzo non si comanda” o “Il cazzo non vuole pensieri”.\nCubo: Questo lo dicono i napoletani.\nVito: Ehm, poi al nono posto cornuto29, \"Uomo sospettoso, cornuto nato\" e all'ultimo “asino”, inteso come stupido e ignorante, \"Meglio un asino vivo che un dottore morto\". E poi ce ne sono molte altre perché, dicevo...\nPaolo: Mamma mia!\nVito: Dicevo che ce ne sono 37, quindi, insomma.\nPaolo: Interessantissimo.",
+          "en": "Vito: As further proof, somehow right, that the authors of proverbs are more male than female, “cazzo” is a position below—“Al cazzo non si comanda” or “Il cazzo non vuole pensieri.”\nCubo: That's what the Neapolitans say.\nVito: Um, then in ninth place cornuto29, \"Uomo sospettoso, cornuto nato\" and last “asino,” meaning stupid and ignorant, \"Meglio un asino vivo che un dottore morto.\" And then there are many others because, I was saying…\nPaolo: Mamma mia!\nVito: I was saying there are 37, so, well.\nPaolo: Very interesting.",
+          "cleanStart": 1234.16,
+          "cleanEnd": 1269.86,
+          "originalStart": 1298.36,
+          "originalEnd": 1334.06,
+          "turnIds": [
+            "t82",
+            "t83",
+            "t84",
+            "t85",
+            "t86",
+            "t87"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p41",
+          "speaker": "Cubo / Vito",
+          "speakers": [
+            "Cubo",
+            "Vito"
+          ],
+          "it": "Cubo: Sì, io devo dire che dal tuo blog ho visto che con culo, c'è proprio un articolo giusto solo su culo, veramente ci sono dei modi di dire dei proverbi che… che diciamo tutti i giorni, cioè, io almeno...\nVito: In realtà sul blog ci ho fatto una… una serie, una mini serie sul culo. perché avendo così tanta ricchezza di significati...\nCubo: Davvero, incredibile.",
+          "en": "Cubo: Yes, I have to say that from your blog I saw that with culo, there's actually an article just on culo alone—there really are sayings and proverbs that… that we say every day, that is, I at least…\nVito: Actually on the blog I made a… a series, a mini-series on culo, because having such richness of meanings…\nCubo: Really, incredible.",
+          "cleanStart": 1269.86,
+          "cleanEnd": 1292.74,
+          "originalStart": 1334.06,
+          "originalEnd": 1356.94,
+          "turnIds": [
+            "t88",
+            "t89",
+            "t90"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p42",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "... non si esauriva, anche in paragone con altre lingue. Per esempio, uno dei misteri della linguistica è perché culo, no, sia sinonimo di fortuna. La mia ipotesi è che, diciamo così, siccome il culo, come dettaglio anatomico femminile, è uno degli, diciamo così, degli aspetti della fertilità, no, rimandano l'attrattiva erotica alla fertilità, probabilmente nell'antichità essere fertile o essere eroticamente attrattiva, giustamente, era considerato",
+          "en": "…it didn't run out, also compared with other languages. For example, one of the mysteries of linguistics is why culo, right, is a synonym for luck. My hypothesis is that, let's say, since the culo, as a female anatomical detail, is one of the, let's say, aspects of fertility, right—they link erotic attractiveness to fertility—probably in antiquity being fertile or being erotically attractive, rightly, was considered",
+          "cleanStart": 1292.74,
+          "cleanEnd": 1331.82,
+          "originalStart": 1356.94,
+          "originalEnd": 1396.02,
+          "turnIds": [
+            "t91"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p43",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "una fortuna, no? Una benedizione. Ed è il motivo per cui probabilmente questa parola ha assunto anche questa connotazione, no, questo significato aggiuntivo, ma non è l'unico. Pensiamo all'inglese take your ass out of here, \"porta il tuo culo fuori di qui\", che viene nei telefilm tradotto letteralmente, quindi culo è una sineddoche, cioè si prende",
+          "en": "good luck, right? A blessing. And that's why this word probably also took on this connotation, right, this additional meaning, but it's not the only one. Think of the English take your ass out of here, \"porta il tuo culo fuori di qui,\" which in TV shows gets translated literally, so culo is a synecdoche—that is you take",
+          "cleanStart": 1331.82,
+          "cleanEnd": 1365.33,
+          "originalStart": 1396.02,
+          "originalEnd": 1429.53,
+          "turnIds": [
+            "t91"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p44",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "una parte di una persona per il tutto. In italiano, però, l'equivalente\nVito: non è porta il tuo culo fuori di qui, che prima dei film in inglese nessuno aveva mai detto, ma è \"Vai fuori dalle balle30\".\nCubo: Ah, ok!\nVito: ...il significato esatto è quello lì. Oppure, sempre in inglese, asshole, “buco di culo” è l'equivalente del nostro “stronzo31”, “bastardo”, una persona che si comporta in modo ignobile. E ce n'è, ce n'è, ce n'è, ce n'è!",
+          "en": "a part of a person for the whole. In Italian, though, the equivalent\nVito: isn't porta il tuo culo fuori di qui, which before English films nobody had ever said, but it's \"Vai fuori dalle balle30.\"\nCubo: Ah, okay!\nVito: …the exact meaning is that one. Or, still in English, asshole, “buco di culo” is the equivalent of our “stronzo31,” “bastardo,” a person who behaves ignobly. And there are, there are, there are, there are!",
+          "cleanStart": 1365.33,
+          "cleanEnd": 1402.96,
+          "originalStart": 1429.53,
+          "originalEnd": 1467.16,
+          "turnIds": [
+            "t91",
+            "t92",
+            "t93"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p45",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Ce ne sono, ce n'è veramente tanto. Ci hai aperto un mondo che conoscevamo veramente in maniera troppo superficiale...\nCubo: Sì, sì, no.\nPaolo: ... e che adesso metteremo… Max, almeno da parte mia, tutte le volte che dirò… tirerò fuori un turpiloquio cercherò di utilizzarlo, cioè, sapendo consapevolmente che da dove arriva, insomma.",
+          "en": "Paolo: There are, there's really a lot. You've opened a world we knew really too superficially…\nCubo: Yes, yes, no.\nPaolo: …and that now we'll put… Max, at least on my part, every time I say… I pull out a bit of foul language I'll try to use it, that is, knowingly where it comes from, basically.",
+          "cleanStart": 1402.96,
+          "cleanEnd": 1423.4,
+          "originalStart": 1467.16,
+          "originalEnd": 1487.6,
+          "turnIds": [
+            "t94",
+            "t95",
+            "t96"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p46",
+          "speaker": "Vito / Cubo",
+          "speakers": [
+            "Vito",
+            "Cubo"
+          ],
+          "it": "Vito: Ecco, Paolo, hai detto una bella parola. L'uso consapevole che è un po', diciamo così, il proponimento che io mi faccio nel… allora, io mi occupo di questo tema perché mi diverto un sacco e perché mi fa imparare tante cose. Ma il terzo motivo è anche un po' per aumentare la consapevolezza di queste parole, perché sono comunque un patrimonio che ha una lunghissima storia e merita di essere letta in qualche modo, no, di essere saputa.\nCubo: Assolutamente.",
+          "en": "Vito: There, Paolo, you said a nice word. Conscious use which is a bit, let's say, the resolution I make in… so, I deal with this topic because I have a ton of fun and because it makes me learn so many things. But the third reason is also a bit to increase awareness of these words, because they're still a heritage that has a very long history and deserves to be read somehow, right—to be known.\nCubo: Absolutely.",
+          "cleanStart": 1423.4,
+          "cleanEnd": 1456.27,
+          "originalStart": 1487.6,
+          "originalEnd": 1520.47,
+          "turnIds": [
+            "t97",
+            "t98"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p47",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "Il motivo per cui si usano tante parolacce nei proverbi? Be’, qui viene fuori una… un aspetto importante delle parolacce: spesso le parolacce sono il linguaggio della confidenza e della verità. Le parolacce le dico con i miei amici, non le dico nei contesti formali; ma anche della verità, perché chiami le cose col loro nome senza giri di parole, pane al pane, vino al vino32, e sono il linguaggio della verità brutale, la verità nuda e cruda. Il secondo motivo grande per cui si usano le parolacce",
+          "en": "The reason so many swear words are used in proverbs? Well, here an… an important aspect of swear words comes out: often swear words are the language of intimacy and of truth. I say swear words with my friends, I don't say them in formal contexts; but also of truth, because you call things by their name without beating around the bush—pane al pane, vino al vino32—and they're the language of brutal truth, the naked raw truth. The second big reason swear words are used",
+          "cleanStart": 1456.27,
+          "cleanEnd": 1496.27,
+          "originalStart": 1520.47,
+          "originalEnd": 1560.47,
+          "turnIds": [
+            "t99"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p48",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "è perché le parolacce hanno una forza abbassante, cioè riducono",
+          "en": "is because swear words have a lowering force—that is they reduce",
+          "cleanStart": 1496.27,
+          "cleanEnd": 1501.29,
+          "originalStart": 1560.47,
+          "originalEnd": 1565.49,
+          "turnIds": [
+            "t99"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "25:01–27:59",
+      "cleanStart": 1501.29,
+      "cleanEnd": 1678.55,
+      "phrases": [
+        {
+          "id": "p49",
+          "speaker": "Vito",
+          "speakers": [
+            "Vito"
+          ],
+          "it": "la nostra vita – di noi che ci riteniamo al vertice del creato, no, l'essere intelligente – alle nostre funzioni corporee, no, sessuali, aggressive, escretorie e via di questo passo, no, per cui ci fanno ridere, ma al tempo stesso ci tirano giù dal piedistallo e ci dicono le cose per quello che sono. E l'ultimissimo motivo per cui i proverbi usano le parolacce è che sono una forma di cultura popolare e quando noi diciamo la parolaccia, diciamo",
+          "en": "our life—of us who consider ourselves at the summit of creation, right, the intelligent being—to our bodily functions, right, sexual, aggressive, excretory and so on, right, so they make us laugh, but at the same time they pull us down from the pedestal and tell us things for what they are. And the very last reason proverbs use swear words is that they're a form of popular culture and when we say the swear word, we also say",
+          "cleanStart": 1501.29,
+          "cleanEnd": 1535.85,
+          "originalStart": 1565.49,
+          "originalEnd": 1600.05,
+          "turnIds": [
+            "t99"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p50",
+          "speaker": "Vito / Cubo / Paolo",
+          "speakers": [
+            "Vito",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Vito: anche il linguaggio volgare, il vulgus per i latini chi era? Il popolo, quindi il linguaggio volgare è il linguaggio popolare, no, nella cultura popolare, anche se poi abbiamo parlato di Mozart, Shakespeare, Leonardo da Vinci, non è che solo la cultura fra virgolette \"bassa\" usa le parolacce33.\nCubo: Eh, va bene.\nPaolo: Grazie, Vito, per la lezione, davvero.",
+          "en": "Vito: also vulgar language—the vulgus for the Latins who was that? The people, so vulgar language is popular language, right, in popular culture, even though then we talked about Mozart, Shakespeare, Leonardo da Vinci—it's not that only so-called \"low\" culture uses swear words33.\nCubo: Eh, okay.\nPaolo: Thank you, Vito, for the lesson, really.",
+          "cleanStart": 1535.85,
+          "cleanEnd": 1562.18,
+          "originalStart": 1600.05,
+          "originalEnd": 1626.38,
+          "turnIds": [
+            "t99",
+            "t100",
+            "t101"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p51",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Grazie, Vito. E mi vengono in mente ancora due cose, mi riattacco a… al nostro inizio, Vito, quando ho detto che devo ripagare adesso Paolo o sua figlia di quella cena mancata quindi ringrazio i patron, ok, sono i nostri...\nPaolo: Certo.",
+          "en": "Cubo: Thank you, Vito. And two more things come to mind—I reconnect to… to our opening, Vito, when I said I now have to repay Paolo or his daughter for that missed dinner so I thank the patrons, okay, they're our…\nPaolo: Of course.",
+          "cleanStart": 1562.18,
+          "cleanEnd": 1577.33,
+          "originalStart": 1626.38,
+          "originalEnd": 1641.53,
+          "turnIds": [
+            "t102",
+            "t103"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p52",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: ... sostenitori e utilizzerò la parte di Paolo che questi cari patron ci danno, ok, per ripagarlo. E quindi, Paolo, salutiamoli, e sono, inizio io, dai, Giuditta, una nostra patron storica, in copertina sull'episodio sulla patente34, da Amsterdam, che passa dal cappuccino alla pizza Margherita; Danielseba, che ci offre anche lui una pizza. Poi?\nPaolo: Judit, dell'Ungheria, che torna con un bel cappuccino, e Tom, con un caffè per un anno.",
+          "en": "Cubo: …supporters and I'll use Paolo's share that these dear patrons give us, okay, to repay him. And so, Paolo, let's greet them, and they are—I'll start, come on—Giuditta, a historic patron of ours, on the cover of the driver's-license episode34, from Amsterdam, who goes from cappuccino to pizza Margherita; Danielseba, who also treats us to a pizza. Then?\nPaolo: Judit, from Hungary, who returns with a nice cappuccino, and Tom, with a coffee for a year.",
+          "cleanStart": 1577.33,
+          "cleanEnd": 1608.35,
+          "originalStart": 1641.53,
+          "originalEnd": 1672.55,
+          "turnIds": [
+            "t104",
+            "t105"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p53",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Cubo: E, e bene, e quindi, all'inizio avevo detto quella frase famosa, che non sono l'unico a dirlo, che come dice poi… ci ha detto anche Vito, lo possiamo sentire anche in… in alcuni film quella frase lì, Paolo, cioè è tanto famosa. E quindi vi faccio ascoltare un pezzettino tratto dal film Quo vado35 di Checco Zalone, dove proprio lui alla fine la dice anche lui. Ascoltiamolo. Film: \"Tira di più il sorriso di una donna che un rinoceronte.\" \"Anche noi diciamo così, Dogon, solo che",
+          "en": "Cubo: And, and good, and so, at the start I'd said that famous phrase, that I'm not the only one who says it, which as then… Vito also told us, we can also hear it in… in some films that phrase, Paolo—that is it's so famous. And so I'll let you hear a little piece from the film Quo vado35 by Checco Zalone, where right at the end he says it too. Let's listen. Film: \"A woman's smile pulls more than a rhinoceros.\" \"We say that too, Dogon, only that",
+          "cleanStart": 1608.35,
+          "cleanEnd": 1638.82,
+          "originalStart": 1672.55,
+          "originalEnd": 1703.02,
+          "turnIds": [
+            "t106",
+            "t107"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p54",
+          "speaker": "Paolo / Cubo / Vito",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Vito"
+          ],
+          "it": "invece che il rinoceronte noi mettiamo il carro dei buoi36 e invece del sorriso mettiamo il... siete più romantici.\" Cubo: Va bene, dai, grazie, e...\nPaolo: Grazie.\nCubo: ... Vito, davvero.\nPaolo: Grazie, Vito!\nCubo: Un onore averti qui, hai aperto un mondo. Mi sa che puoi...\nVito: Grazie a voi.\nCubo: ... fare un podcast sulle parolacce! E grazie ancora e ciao.\nVito: Lo farò, lo farò sicuramente.\nCubo: Ah, ecco! Se ti serve una mano ci siamo. Ciao! Grazie a tutti, ciao, Paolo, ciao, Vito, ancora.\nVito: Grazie a voi.\nPaolo: Ciao, ciao, Vito, grazie mille.\nCubo: E nella vita voglio vivere almeno un giorno da leone perché je so' pazzo e non ce scassate...",
+          "en": "instead of the rhinoceros we put the ox cart36 and instead of the smile we put the… you're more romantic.\" Cubo: Okay, come on, thanks, and…\nPaolo: Thanks.\nCubo: …Vito, really.\nPaolo: Thanks, Vito!\nCubo: An honor to have you here—you've opened a world. I think you could…\nVito: Thanks to you.\nCubo: …do a podcast on swear words! And thanks again and bye.\nVito: I will, I definitely will.\nCubo: Ah, there! If you need a hand we're here. Bye! Thanks everyone, bye Paolo, bye Vito, again.\nVito: Thanks to you.\nPaolo: Bye, bye Vito, thanks a lot.\nCubo: And in life I want to live at least one day as a lion because je so' pazzo e non ce scassate…",
+          "cleanStart": 1638.82,
+          "cleanEnd": 1678.55,
+          "originalStart": 1703.02,
+          "originalEnd": 1742.75,
+          "turnIds": [
+            "t108",
+            "t109",
+            "t110",
+            "t111",
+            "t112",
+            "t113",
+            "t114",
+            "t115",
+            "t116",
+            "t117",
+            "t118"
+          ],
+          "turnCount": 11
+        }
+      ]
+    }
+  ]
+}

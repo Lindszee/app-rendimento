@@ -1,0 +1,1520 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "l-italiano-vero",
+  "showTitle": "L'italiano vero",
+  "episodeId": "136",
+  "title": "Napoli vera con Achille Centro",
+  "audioOriginal": "ep136.mp3",
+  "audioClean": "ep136_clean.ogg",
+  "durationOriginal": 2292.245,
+  "durationClean": 2226.939,
+  "adSkip": {
+    "start": 1026.2,
+    "end": 1091.5
+  },
+  "cardMaxSeconds": 40.0,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:27–4:59",
+      "cleanStart": 27.4,
+      "cleanEnd": 299.19,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: “Napule è nu sole amaro, Napule è addore e' mare, Napule è na' carta sporca e nisciuno se ne importa e ognuno aspetta a' ciorta”1. Ciao, Paolo, buon anno, benvenuto all'Italiano vero.\nPaolo: Ciao, Massimo, grazie, benvenuto anche a te e benvenuto a tutti, insomma.",
+          "en": "Cubo: “Napule è nu sole amaro, Napule è addore e' mare, Napule è na' carta sporca e nisciuno se ne importa e ognuno aspetta a' ciorta”1. Hi Paolo, happy New Year, welcome to Italiano vero.\nPaolo: Hi Massimo, thanks, welcome to you too and welcome everyone, basically.",
+          "cleanStart": 27.4,
+          "cleanEnd": 57.17,
+          "originalStart": 27.4,
+          "originalEnd": 57.17,
+          "turnIds": [
+            "t0",
+            "t1"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p2",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Eh certo, a tutti i nostri italiani veri. Ascolta, Paolo, ho subito una cosa da dirti, perché qua… allora l'altra sera siamo andati a cena, Italiano vero, abbiamo fatto una bella cena, lo diciamo a tutti i nostri ascoltatori, ai nostri patron, abbiamo usato i soldini che i nostri patron ci danno, e a un certo punto Sara è venuta fuori e fa': \"Ma tu, Massimo, sei tanto sportivo, ma alla fine il più sportivo dei due è Paolo, eh, lui ha fatto una maratona\".\nPaolo: Eh sì, eh sì!",
+          "en": "Cubo: Oh of course, to all our real Italians. Listen, Paolo, I've got something to tell you right away, because here… so the other night we went out to dinner, Italiano vero, we had a nice dinner—we're telling all our listeners, our patrons—we used the little money our patrons give us, and at a certain point Sara came out and goes: \"But you, Massimo, you're so athletic, but in the end the more athletic of the two is Paolo, huh—he ran a marathon.\"\nPaolo: Oh yes, oh yes!",
+          "cleanStart": 57.17,
+          "cleanEnd": 81.11,
+          "originalStart": 57.17,
+          "originalEnd": 81.11,
+          "turnIds": [
+            "t2",
+            "t3"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p3",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Allora, Paolo qua, qua ascolta eh, ne va del mio onore qua, cioè, dai, dillo che hai tagliato2, per piacere, dillo che hai tagliato e il tempo lì dai, sei andato... dai, hai, preso il taxi… E se no, veramente...\nPaolo: Massimo, il problema è che gli americani quando fanno le cose, le fanno veramente seriamente. E avevo un chip.\nCubo: Ah, un chip, addirittura?\nPaolo: Eh, sì! C'era un chip nel… nel pettorale e ogni tot questo chip veniva evidentemente, come dicono quelli non italiani veri, badgiato...\nCubo: Ah, badgiato,",
+          "en": "Cubo: So Paolo, listen here, my honor is at stake here, I mean, come on, say you cut corners2, please, say you cut and that time of yours—you went… come on, you took a taxi… And if not, really…\nPaolo: Massimo, the problem is that when Americans do things, they do them really seriously. And I had a chip.\nCubo: Ah, a chip, even?\nPaolo: Oh yes! There was a chip in… in the race bib and every so often this chip was clearly, as non-real-Italians say, badged...\nCubo: Ah, badged,",
+          "cleanStart": 81.11,
+          "cleanEnd": 115.6,
+          "originalStart": 81.11,
+          "originalEnd": 115.6,
+          "turnIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p4",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "il badgia… mamma mia, badgiare3… non l'hai hackerato? L'hai dato a qualcun altro, vabbè Paolo.\nPaolo: Ho le foto.\nCubo: Vabbè, ma ti è piaciuta la canzone?\nPaolo: Sì, moltissimo, naturalmente, perché sei sempre molto intonato, così… Però la domanda è: ma perché Napoli?\nCubo: Va be’, ma perché il passo è breve, come si suol dire, no...\nPaolo: Eh?\nCubo: Da maratona a Maradona4. Se c'è una città che ricorda Mara... Maradona è proprio Napoli, giusto?\nPaolo: Mamma mia, un salto pindarico5 quasi veramente...\nCubo: No, ok!\nPaolo: ... quantico.\nCubo: Ok Paolo eh, ma tu a Napoli ci sei stato?\nPaolo: Assolutamente sì.\nCubo:",
+          "en": "the badge… oh my, to badge3… you didn't hack it? You gave it to someone else, oh well Paolo.\nPaolo: I have the photos.\nCubo: Fine, but did you like the song?\nPaolo: Yes, a lot, of course, because you're always very in tune, and all… But the question is: why Naples?\nCubo: Well, because it's a short step, as they say, right...\nPaolo: Huh?\nCubo: From marathon to Maradona4. If there's a city that remembers Mara… Maradona, it's Naples, right?\nPaolo: Oh my, a Pindaric leap5 almost for real...\nCubo: No, okay!\nPaolo: ...a quantum one.\nCubo: Okay Paolo, but have you been to Naples?\nPaolo: Absolutely yes.\nCubo:",
+          "cleanStart": 115.6,
+          "cleanEnd": 152.86,
+          "originalStart": 115.6,
+          "originalEnd": 152.86,
+          "turnIds": [
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13",
+            "t14",
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19",
+            "t20",
+            "t21",
+            "t22"
+          ],
+          "turnCount": 14
+        },
+        {
+          "id": "p5",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Ah, ok! Paolo: Diverse volte e sempre, tutte le volte con grandissimo piacere. Ci sono andato sia per lavoro... Cubo: Ah, ok!\nPaolo: ... ehm, tanti, tanti, tanti anni fa, sia soprattutto per piacevolezza, per passare del tempo, per... per perdermi anche proprio nella città.\nCubo: Bello, bello perdersi nella città, secondo me.\nPaolo: Assolutamente.\nCubo: Proprio bello. Ma ascolta, ma mia madre mi consigliava sempre: “Se vai a Napoli stai attento, togliti l'orologio perché ti tagliano pure il braccio. Ok?”\nPaolo: Mamma mia, addirittura, diceva queste cose qua? Ma dai!\nCubo: Eh sì, la mamma diceva così. Poi le… le… la macchina se la parcheggi male",
+          "en": "Ah, okay! Paolo: Several times and always, every time with enormous pleasure. I've gone both for work... Cubo: Ah, okay!\nPaolo: ...uh, many, many, many years ago, and especially for pleasure, to spend time, to… to get lost in the city itself.\nCubo: Nice, nice getting lost in the city, I think.\nPaolo: Absolutely.\nCubo: Really nice. But listen, my mother always advised me: \"If you go to Naples be careful, take off your watch because they'll cut your arm off too. Okay?\"\nPaolo: Oh my, she even said things like that? Come on!\nCubo: Oh yes, Mom said that. Then the… the… the car if you park it badly",
+          "cleanStart": 152.86,
+          "cleanEnd": 190.97,
+          "originalStart": 152.86,
+          "originalEnd": 190.97,
+          "turnIds": [
+            "t23",
+            "t24",
+            "t25",
+            "t26",
+            "t27",
+            "t28",
+            "t29"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p6",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "la trovi sui mattoni6, quattro gomme subito fregate. Paolo: Devo dirti la verità, per la macchina sono stato incidentato a Napoli, eh, sono stato incidentato.\nCubo: Ah, incidentato! Ok. Eri passato col rosso? Perché lì si può eh!\nPaolo: Probabilmente sì. Non sono passato abbastanza in fretta forse...\nCubo: Ah, ok!\nPaolo: ...non lo so.\nCubo: Eh, sì insomma, a Napoli bisogna saper guidare, ecco.\nPaolo: Quello è vero.\nCubo: E siccome io ti voglio portare le prove che mia mamma e mia nonna ci dicevano così, non come te che “una maratona l'ho vinta, l'ho finita”, scusami, va be’!\nPaolo: Eh, certo, eh, certo!\nCubo: Io ti... io ho invitato oggi, che è un po' che...\nPaolo: Sì.\nCubo: ... non veniva a trovarci7, la",
+          "en": "you find it up on bricks6, four tires stolen right away. Paolo: I have to tell you the truth—for the car I got into an accident in Naples, yeah, I got into an accident.\nCubo: Ah, an accident! Okay. Did you run a red light? Because there you can, huh!\nPaolo: Probably yes. Maybe I didn't go through fast enough...\nCubo: Ah, okay!\nPaolo: ...I don't know.\nCubo: Well, yeah, in Naples you have to know how to drive, that's it.\nPaolo: That's true.\nCubo: And since I want to bring you proof that my mom and my grandma told us that—not like you with \"I won a marathon, I finished it,\" excuse me, oh well!\nPaolo: Oh, sure, oh sure!\nCubo: I… I've invited today, it's been a while since...\nPaolo: Yes.\nCubo: ...she last came to see us7, our",
+          "cleanStart": 190.97,
+          "cleanEnd": 228.94,
+          "originalStart": 190.97,
+          "originalEnd": 228.94,
+          "turnIds": [
+            "t30",
+            "t31",
+            "t32",
+            "t33",
+            "t34",
+            "t35",
+            "t36",
+            "t37",
+            "t38",
+            "t39",
+            "t40",
+            "t41"
+          ],
+          "turnCount": 12
+        },
+        {
+          "id": "p7",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "nostra Sofia Loren, mia cugina Sonia da Montella, Avellino. Ciao, Sonia, benvenuta. Paolo: Benvenuta, benvenuta. Sonia: Ciao, belli, ciao, Paolo, ciao, Massimo.\nPaolo: Ciao, Sonia, benvenuta, ben ritrovata, ben ritornata anche, son contentissimo di sentirti. E… e Massimo, allora, eh?\nCubo: Sonia, allora, ce lo dicevano le nostre mamme di stare attenti quando andavamo a Napoli? Sonia: Sì! Eh! Le nostre mamme, tu hai detto su quattro ruote, ma in realtà non trovavamo manco la macchina, dovevamo stare attenti proprio a tutta la macchina...",
+          "en": "our Sophia Loren, my cousin Sonia from Montella, Avellino. Hi Sonia, welcome. Paolo: Welcome, welcome. Sonia: Hi gorgeous ones, hi Paolo, hi Massimo.\nPaolo: Hi Sonia, welcome, good to have you back, glad to hear you again. And… and Massimo, so?\nCubo: Sonia, so, did our moms tell us to be careful when we went to Naples? Sonia: Yes! Eh! Our moms—you said about the four wheels, but actually we couldn't even find the car; we had to watch out for the whole car...",
+          "cleanStart": 228.94,
+          "cleanEnd": 262.93,
+          "originalStart": 228.94,
+          "originalEnd": 262.93,
+          "turnIds": [
+            "t42",
+            "t43"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p8",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Cubo: A tutta? Sonia: ... non solo alle ruote. E poi, che ci dicevano? “State attenti che vi rubano, vi rubano, non, non vi mettete l'oro, non vi mettete niente addosso, ehm, vedete dove mettete i soldi, ehm”, insomma, ci impaurivano.\nCubo: No, perché la nostra Sara non si è trovata bene a Napoli, no? E allora volevo dire che ha la sua pericolosità, come lo posso dire? Nel senso, come tutte le grandi città, Napoli ha i suoi quartieri pericolosi, ecco, quindi c'è sempre un po' da stare attento. Però a me piace dire che Napoli è un po' come Maradona, genio",
+          "en": "Cubo: The whole thing? Sonia: ...not just the tires. And then, what did they tell us? \"Be careful they'll steal from you, they'll steal, don't wear gold, don't wear anything, uh, watch where you put your money, uh,\" basically they scared us.\nCubo: No, because our Sara didn't have a good time in Naples, right? So I wanted to say it does have its dangers, how can I put it? In the sense that, like all big cities, Naples has its dangerous neighborhoods, so you always have to be a bit careful. But I like to say Naples is a bit like Maradona—genius",
+          "cleanStart": 262.93,
+          "cleanEnd": 299.19,
+          "originalStart": 262.93,
+          "originalEnd": 299.19,
+          "turnIds": [
+            "t44",
+            "t45"
+          ],
+          "turnCount": 2
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "4:59–10:02",
+      "cleanStart": 299.19,
+      "cleanEnd": 601.91,
+      "phrases": [
+        {
+          "id": "p9",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: e sregolatezza8, ok. Ma dimmi una cosa, sono vere o no queste cose? Sonia: Allora per quanto mi riguarda no, perché io...\nPaolo: Esatto! Sonia: ... tutte le volte che vado a Napoli e vado… l'ultima è stata proprio oggi...\nCubo: Ah! Sonia: ... praticamente non mi è mai accaduto niente...\nPaolo: Nulla! Sonia: ... e io ci vado da quando ero ragazza perché andavo già con mio marito, praticamente andavo a piazza Mercato...\nCubo: Ah! Sonia: ... quando ero proprio ragazza.",
+          "en": "Cubo: and recklessness8, okay. But tell me something—are these things true or not? Sonia: Well as far as I'm concerned no, because I...\nPaolo: Exactly! Sonia: ...every time I go to Naples and I go… the last time was actually today...\nCubo: Ah! Sonia: ...basically nothing has ever happened to me...\nPaolo: Nothing! Sonia: ...and I've been going since I was a girl because I already went with my husband, basically I went to Piazza Mercato...\nCubo: Ah! Sonia: ...when I was really a girl.",
+          "cleanStart": 299.19,
+          "cleanEnd": 327.34,
+          "originalStart": 299.19,
+          "originalEnd": 327.34,
+          "turnIds": [
+            "t45",
+            "t46",
+            "t47",
+            "t48",
+            "t49"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p10",
+          "speaker": "Cubo / Achille",
+          "speakers": [
+            "Cubo",
+            "Achille"
+          ],
+          "it": "Cubo: Ah, ok, però io voglio le prove, insomma di qualcuno che Napoli la conosce bene. Ne conosci qualcuno tu, da invitare? Sonia: Da invitare? Eh sì, Achille!\nCubo: Ciao, Achille, benvenuto all'Italiano vero!\nAchille: Ciao, ragazzi, bentrovati all'Italiano vero, vi devo dire una verità, io purtroppo spero di non trovare la mia macchina tutti i giorni, ma, ahimè, la trovo sempre!\nCubo: Ah, ok!\nAchille: ... e la parcheggio proprio a piazza Mercato...\nCubo: Ah, mamma mia!\nAchille: ... mannaggia la trovo sempre, hai capito il fatto?",
+          "en": "Cubo: Ah, okay, but I want proof, basically from someone who knows Naples well. Do you know anyone to invite? Sonia: To invite? Oh yes, Achille!\nCubo: Hi Achille, welcome to Italiano vero!\nAchille: Hi guys, good to be back on Italiano vero—I have to tell you a truth: unfortunately I hope every day not to find my car, but alas, I always find it!\nCubo: Ah, okay!\nAchille: ...and I park it right in Piazza Mercato...\nCubo: Ah, oh my!\nAchille: ...damn it I always find it—you get the point?",
+          "cleanStart": 327.34,
+          "cleanEnd": 360.51,
+          "originalStart": 327.34,
+          "originalEnd": 360.51,
+          "turnIds": [
+            "t50",
+            "t51",
+            "t52",
+            "t53",
+            "t54",
+            "t55",
+            "t56"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p11",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Ah, eh, Achille, bene, allora raccontiamo chi è Achille, ok, un napoletano vero che gestisce la cooperativa Vascitour, con la sua socia Marianna Di Fiore e organizzano dei fantastici tour a Napoli, quindi meglio di lui chi la conosce Napoli?! Vero, Achille?",
+          "en": "Ah, well, Achille, good—so let's tell who Achille is, okay: a real Neapolitan who runs the Vascitour cooperative with his partner Marianna Di Fiore, and they organize fantastic tours in Naples, so who knows Naples better than him?! Right, Achille?",
+          "cleanStart": 360.51,
+          "cleanEnd": 381.89,
+          "originalStart": 360.51,
+          "originalEnd": 381.89,
+          "turnIds": [
+            "t57"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p12",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Esatto, esatto! Io mi occupo proprio di turismo esperienziale a Napoli, quindi quando proponiamo i nostri tour curiamo molto il rapporto di chi accompagniamo con l'abitante locale e lo facciamo soprattutto in questi quartieri di cui si parla sempre un po'… un po' così… tra virgolette9, come Piazza Mercato, piuttosto che i Quartieri Spagnoli, il Rione Sanità che sono quartieri che oggi ancora, anzi, anche di più, sono rifioriti e ci sono delle comunità bellissime.",
+          "en": "Exactly, exactly! I deal with experiential tourism in Naples, so when we propose our tours we carefully tend the relationship between the people we guide and the local resident, and we do it especially in these neighborhoods people always talk about a bit… a bit like that… in quotes9, like Piazza Mercato, or the Spanish Quarters, the Rione Sanità—neighborhoods that today still, or rather even more, have blossomed again and there are beautiful communities.",
+          "cleanStart": 381.89,
+          "cleanEnd": 419.01,
+          "originalStart": 381.89,
+          "originalEnd": 419.01,
+          "turnIds": [
+            "t58"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p13",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "Cubo: Be’, io posso dirvi solo una delle mie prime esperienze a Napoli, ci andavo con Sonia a fare i “servizi”, come si dice al sud, ok, che sono le commissioni, no. Ci andiamo a fare i servizi, io mi ricordo che io, Paolo, anche Sonia lo sa, che io sono un po' avanti di solito, sono precursore dei tempi in tutte le cose, no? Achille, sono sceso dalla macchina, mi hanno guardato la testa e uno m’ha detto, che non conoscevo, un emerito sconosciuto10, \"ti si fatto nu bello melone11! \".\nPaolo: Ma pensa!\nAchille: Esatto.\nCubo: Quindi, Paolo, si riferiva alla mia testa pelata, e io, questo è stato il mio primo impatto e, Paolo, andavamo con Sonia...\nPaolo: Sì.",
+          "en": "Cubo: Well, I can tell you just one of my first experiences in Naples—I'd go with Sonia to do the \"servizi,\" as they say in the South, okay, which are errands, right. We go to run errands, and I remember that I, Paolo—Sonia knows this too—that I'm usually a bit ahead of things, a forerunner of the times in everything, right? Achille, I got out of the car, they looked at my head and someone I didn't know, a complete stranger10, said to me, \"ti si fatto nu bello melone11!\"\nPaolo: Just imagine!\nAchille: Exactly.\nCubo: So, Paolo, he was referring to my bald head, and that was my first impression, and Paolo, we were going with Sonia...\nPaolo: Yes.",
+          "cleanStart": 419.01,
+          "cleanEnd": 458.37,
+          "originalStart": 419.01,
+          "originalEnd": 458.37,
+          "turnIds": [
+            "t59",
+            "t60",
+            "t61",
+            "t62",
+            "t63"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p14",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: ... a fare questi servizi, queste commissioni e una di quelle era andare a comprare le copie degli orologi, gli orologi falsi.\nPaolo: Ah!\nCubo: Si può dire? È vero, Sonia? E dove andavamo, Sonia? Sonia: Andavamo proprio a piazza Mercato, io ricordo che una volta siamo addirittura saliti su… in una casa...\nCubo: Ah, ok! Sonia: ... ma proprio era ‘na fabbrica di… di orologi.\nPaolo: Ma pensa! Ah, li producevano anche, allora, proprio! Sonia: Sì, sì! Ma proprio, mamma mia, però fatti benissimo, benissimo.\nCubo: Sonia, ma, ma stiamo dichiarando insomma che... Sonia: Eh, va be’!\nCubo: ... che acquistavamo il falso, ma Achille ma siamo solo io e Sonia che andiam a fare queste cose o...?",
+          "en": "Cubo: ...to do these servizi, these errands, and one of them was going to buy copies of watches, fake watches.\nPaolo: Ah!\nCubo: Can we say that? Is that true, Sonia? And where did we go, Sonia? Sonia: We went right to Piazza Mercato—I remember once we even went up… into an apartment...\nCubo: Ah, okay! Sonia: ...but it was really a factory of… of watches.\nPaolo: Just imagine! Ah, so they produced them too! Sonia: Yes, yes! But really, oh my, they were made so well, so well.\nCubo: Sonia, but… but we're basically declaring that... Sonia: Oh, well!\nCubo: ...that we bought fakes—but Achille, is it just me and Sonia who go do these things, or...?",
+          "cleanStart": 458.37,
+          "cleanEnd": 496.71,
+          "originalStart": 458.37,
+          "originalEnd": 496.71,
+          "turnIds": [
+            "t64",
+            "t65",
+            "t66",
+            "t67",
+            "t68",
+            "t69",
+            "t70"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p15",
+          "speaker": "Achille / Cubo / Paolo",
+          "speakers": [
+            "Achille",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Achille: No, figurati adesso il mercato del falso, questo della Maddalena, dove vendono tutti i fake, fa tendenza perché...\nCubo: Ah!\nAchille: ... tutti vogliono andarlo a visitare e a Milano, per esempio, se non hai un fake comprato a Napoli non sei nessuno...\nCubo: Ah, ok!\nPaolo: Eh, sì.\nAchille: ... e quindi tutti vogliono comprare 'sti12 fake.\nPaolo: Ho capito.\nCubo: Ah, ok!\nAchille: Ed è proprio vicino al… al… a Piazza Mercato, c'è questo famoso mercato che... Sonia: Sì, ma infatti io quest'estate l'ho visitata la Maddalena, eh!\nCubo: Eh, ma la Maddalena cos'è? Un'isola? No? L'isola quella che c'è... Sonia: No!",
+          "en": "Achille: No, are you kidding—now the fake market, the one at the Maddalena, where they sell all the fakes, is trendy because...\nCubo: Ah!\nAchille: ...everyone wants to go visit it and in Milan, for example, if you don't have a fake bought in Naples you're nobody...\nCubo: Ah, okay!\nPaolo: Oh yes.\nAchille: ...so everyone wants to buy these12 fakes.\nPaolo: I get it.\nCubo: Ah, okay!\nAchille: And it's right near… near… Piazza Mercato, there's this famous market that... Sonia: Yes, in fact this summer I visited the Maddalena, huh!\nCubo: Wait, what's the Maddalena? An island? Right? That island that's... Sonia: No!",
+          "cleanStart": 496.71,
+          "cleanEnd": 531.56,
+          "originalStart": 496.71,
+          "originalEnd": 531.56,
+          "turnIds": [
+            "t71",
+            "t72",
+            "t73",
+            "t74",
+            "t75",
+            "t76",
+            "t77",
+            "t78",
+            "t79",
+            "t80"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p16",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "La zona della Maddalena si trova alla fine di Spaccanapoli. Spaccanapoli, questa lunga strada del centro storico che sfocia13 alle spalle di Piazza Garibaldi. E anche io ho un aneddoto: quando ero bambino ci andavo spesso, io avevo due nonni, il nonno Achille, che era carabiniere, ma il mio nonno Antonio era contrabbandiere14, e quindi mio nonno ci portava con lui a prendere le sigarette di contrabbando e quindi lui diceva \"Se io vado con dei bambini, tutti penseranno che il nonno sta andando a fare la passeggiata con i bambini\". E invece no,",
+          "en": "The Maddalena area is at the end of Spaccanapoli. Spaccanapoli, that long street through the historic center that opens out13 behind Piazza Garibaldi. And I have an anecdote too: when I was a kid I went there often—I had two grandfathers, Grandpa Achille, who was a carabiniere, but my Grandpa Antonio was a smuggler14, so my grandpa would take us with him to get contraband cigarettes and he'd say \"If I go with some kids, everyone will think Grandpa is going for a walk with the children.\" And instead no,",
+          "cleanStart": 531.56,
+          "cleanEnd": 570.8,
+          "originalStart": 531.56,
+          "originalEnd": 570.8,
+          "turnIds": [
+            "t81"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p17",
+          "speaker": "Achille / Paolo / Cubo",
+          "speakers": [
+            "Achille",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Achille: ognuno di noi aveva una... un ruolo.\nPaolo: Certo.\nAchille: Ognuno di noi aveva un ruolo.\nCubo: Paolo, alla fine tutti ce l'hanno questa indole di imbroglioni15, un po' come te, insomma, ecco, alla maratona. E comunque come siamo arrivati ad Achille? È stato semplicissimo, Paolo, perché Susan, una nostra ascoltatrice patron, dalla Guascogna, ci aveva consigliato il libro di Katherine Wilson La moglie americana, che abbiamo avuto anche ospite e allora noi abbiamo contattato Katherine Wilson, è stata",
+          "en": "Achille: each of us had a… a role.\nPaolo: Of course.\nAchille: Each of us had a role.\nCubo: Paolo, in the end everyone has this knack for being a bit of a trickster15, a bit like you, basically, at the marathon. And anyway how did we get to Achille? It was very simple, Paolo, because Susan, a listener-patron of ours from Gascony, had recommended Katherine Wilson's book The American Wife—and we even had her as a guest—so we contacted Katherine Wilson, she was",
+          "cleanStart": 570.8,
+          "cleanEnd": 601.91,
+          "originalStart": 570.8,
+          "originalEnd": 601.91,
+          "turnIds": [
+            "t81",
+            "t82",
+            "t83",
+            "t84"
+          ],
+          "turnCount": 4
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "10:02–15:01",
+      "cleanStart": 601.91,
+      "cleanEnd": 900.88,
+      "phrases": [
+        {
+          "id": "p18",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "Cubo: nostra ospite16, poi abbiamo un'altra ascoltatrice, un'altra cara patron che vado spesso a trovare, viene spesso a trovarmi, di “Bostòn”, come diciamo a sud, “Bostòn”, Deborah, che è una scrittrice anche lei, allora l'ho fatta conoscere con Katherine a Roma, e poi Deborah ha\nCubo: chiesto un consiglio a Katherine per una guida vera e Katherine gli ha consigliato Achille, un attimo arrivare ad Achille. Hai visto?\nPaolo: Ho capito!\nAchille: È stato facile perché io ho accompagnato Katherine.\nCubo: Però, Achille, ti devo chiedere, allora, una cosa, se devo andarlo a scegliere un caffè buono a Napoli, prima di parlare di qualche tour dove me lo vado a bere?",
+          "en": "Cubo: our guest16, then we have another listener, another dear patron I often go see, who often comes to see me, from \"Bostòn,\" as we say in the South, \"Bostòn,\" Deborah, who's also a writer, so I introduced her to Katherine in Rome, and then Deborah\nCubo: asked Katherine for advice on a real guide and Katherine recommended Achille—a moment later we get to Achille. See?\nPaolo: I get it!\nAchille: It was easy because I guided Katherine.\nCubo: But Achille, I have to ask you something—if I want to pick a good coffee in Naples, before talking about some tour, where do I go drink it?",
+          "cleanStart": 601.91,
+          "cleanEnd": 637.44,
+          "originalStart": 601.91,
+          "originalEnd": 637.44,
+          "turnIds": [
+            "t84",
+            "t84",
+            "t85",
+            "t86",
+            "t87"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p19",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Allora un buon caffè si può bere a Spaccanapoli in un bar che si chiama Bar Nilo che è accanto a Piazzetta Nilo. La particolarità di questo bar è che tu entri e trovi un'edicola votiva17 sulla destra con una reliquia importantissima per i napoletani, che è quella di Maradona, c'è un capello di Maradona esposto in una scatoletta che è posta all'interno di un'edicola votiva come se fosse Sant'Antonio, San Gennaro, no! Ci sta il capello di Maradona e noi andiamo a berci il caffè là e ci guardiamo",
+          "en": "Well, you can drink a good coffee on Spaccanapoli in a bar called Bar Nilo next to Piazzetta Nilo. The special thing about this bar is that you walk in and on the right you find a votive shrine17 with a relic that's very important to Neapolitans—Maradona's—there's a hair of Maradona displayed in a little box inside a votive shrine as if it were Saint Anthony, San Gennaro, no! There's Maradona's hair and we go drink coffee there and we look at",
+          "cleanStart": 637.44,
+          "cleanEnd": 675.29,
+          "originalStart": 637.44,
+          "originalEnd": 675.29,
+          "turnIds": [
+            "t88"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p20",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "\"o' capell e’ Maradona che ci piace assai\".",
+          "en": "\"o' capell e' Maradona that we like so much.\"",
+          "cleanStart": 675.29,
+          "cleanEnd": 677.21,
+          "originalStart": 675.29,
+          "originalEnd": 677.21,
+          "turnIds": [
+            "t88"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p21",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Eh, Paolo, Maradona è fondamentale. Non so se lo sapevano, Paolo e Sonia, va be’, Achille no, perché no… no… magari non… non, non mi conosceva ancora, ma anche a Bergamo c'è un bar con un mio capello eh! Il mio capello è un po' come la nebbia del film di Totò, Peppino e la malafemmina, no, Peppino chiede a Totò “Ma dov'è la nebbia?18” E Totò gli dice: \"Quando c'è, la nebbia non si vede\". La nebbia c'è, ma non si vede, come il mio capello: c'è, ma non si vede, giusto, Sonia? Eh Achille? Bravi! Allora, Paolo, abbiamo parlato di caffè. Cosa ne dici di...\nPaolo: Sì!\nCubo: ...",
+          "en": "Cubo: Well, Paolo, Maradona is fundamental. I don't know if Paolo and Sonia knew—well, Achille no, because no… no… maybe he… he didn't know me yet—but even in Bergamo there's a bar with a hair of mine, huh! My hair is a bit like the fog in the Totò, Peppino e la malafemmina film, right—Peppino asks Totò \"But where's the fog?18\" And Totò tells him: \"When it's there, you can't see the fog.\" The fog is there, but you can't see it—like my hair: it's there, but you can't see it, right, Sonia? Eh Achille? Well done! So, Paolo, we've talked about coffee. What do you say about...\nPaolo: Yes!\nCubo: ...",
+          "cleanStart": 677.21,
+          "cleanEnd": 714.96,
+          "originalStart": 677.21,
+          "originalEnd": 714.96,
+          "turnIds": [
+            "t89",
+            "t90",
+            "t91"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p22",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "di salutare i nostri nuovi patron?\nAllora comincio io a salutare Melina, che ci offre un caffè, Timothy, che ci offre un cappuccino, e Douglas che ci offre anche lui un cappuccino, grazie.",
+          "en": "saying hello to our new patrons?\nSo I'll start by greeting Melina, who treats us to a coffee, Timothy, who treats us to a cappuccino, and Douglas who also treats us to a cappuccino—thank you.",
+          "cleanStart": 714.96,
+          "cleanEnd": 728.2,
+          "originalStart": 714.96,
+          "originalEnd": 728.2,
+          "turnIds": [
+            "t92"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p23",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "E vado avanti io con i nostri fantastici patron, linfa vitale, mi piace dirlo, eh, del nostro podcast. E allora saluto Camilo che è passato a 1 ora di lezione con l'Accademia, fantastico! Quindi andrà sotto le grinfie19 del nostro Luca. E poi abbiamo Pier, Paolo, il nostro collega che passa dal caffè al cappuccino, grazie Pier, per un anno, per un anno, e poi abbiamo Carlos, che sono andato anche a trovare a Miami, sappilo Achille, gli ho scroccato vitto, alloggio, lavatura, imbiancatura e",
+          "en": "And I'll go on with our fantastic patrons, the lifeblood, I like to say, huh, of our podcast. So I greet Camilo who's moved up to 1 hour of lessons with the Accademia—fantastic! So he'll fall into the clutches19 of our Luca. And then we have Pier, Paolo, our colleague who's going from coffee to cappuccino—thanks Pier, for a year, for a year—and then we have Carlos, who I even went to visit in Miami—just so you know, Achille—I scrounged food, lodging, laundry, whitewashing and",
+          "cleanStart": 728.2,
+          "cleanEnd": 767.69,
+          "originalStart": 728.2,
+          "originalEnd": 767.69,
+          "turnIds": [
+            "t93"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p24",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "stiratura, come dice Totò, che è tornato e ci offre un aperitivo. Paolo era\nCubo: andato via perché dice “no, voi raccontate un sacco di balle20, Paolo che fa sta maratona in 4 ore e 30”, dice “io non ascolto podcast che dicono bugie”. L'ho dovuto convincere, è tornato, ci crede dai, ci crede, si fida.\nPaolo: Meno male! Grazie, Carlos. Allora, Achille, io so che tu hai un bellissimo claim, no, della tua società?\nCubo: Cos'è il claim? Lo slogan, come lo chiamiamo?\nAchille: Lo slogan, esatto!\nCubo: Ah, ok!",
+          "en": "ironing, as Totò says, who's come back and treats us to an aperitivo. Paolo had\nCubo: left because he says \"no, you tell a bunch of lies20—Paolo running that marathon in 4 hours 30\"—he says \"I don't listen to podcasts that tell lies.\" I had to convince him; he's back, he believes us come on, he believes us, he trusts us.\nPaolo: Thank goodness! Thanks, Carlos. So, Achille, I know you have a beautiful claim for your company, right?\nCubo: What's a claim? The slogan, what do we call it?\nAchille: The slogan, exactly!\nCubo: Ah, okay!",
+          "cleanStart": 767.69,
+          "cleanEnd": 799.14,
+          "originalStart": 767.69,
+          "originalEnd": 799.14,
+          "turnIds": [
+            "t93",
+            "t94",
+            "t95",
+            "t96",
+            "t97"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p25",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: Il mio slogan è \"Vivi un giorno da napoletano\" e quindi, in virtù e in prospettiva del claim, facciamo vivere ai nostri ospiti una giornata, più o meno, tipica napoletana.\nCubo: Ok, bellissimo. E dimmi un po', Achille, quanti tour diversi possiamo fare?",
+          "en": "Achille: My slogan is \"Live a day as a Neapolitan,\" and so, by virtue of and with a view to that claim, we let our guests live a more or less typical Neapolitan day.\nCubo: Okay, beautiful. And tell me, Achille, how many different tours can we do?",
+          "cleanStart": 799.14,
+          "cleanEnd": 819.44,
+          "originalStart": 799.14,
+          "originalEnd": 819.44,
+          "turnIds": [
+            "t98",
+            "t99"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p26",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Noi facciamo tantissimi tour perché ci siamo specializzati, appunto, in questo turismo esperienziale e andiamo a visitare i quartieri della città, quindi ce ne sono circa una ventina e facciamo sempre questo gioco di mettere insieme, semmai in un giorno, un quartiere borghese di Napoli e un quartiere molto popolare. Un tour del genere, per esempio, che si chiama \"Dallo chic allo shock\" è andare prima al Vomero che è quartiere bene di Napoli e poi ai Quartieri Spagnoli e poi",
+          "en": "We do lots of tours because we've specialized, exactly, in this experiential tourism and we go visit the city's neighborhoods—so there are about twenty of them—and we always play this game of putting together, maybe in one day, a bourgeois neighborhood of Naples and a very working-class one. A tour like that, for example, called \"From chic to shock,\" is going first to Vomero, which is a well-to-do neighborhood of Naples, and then to the Spanish Quarters and then",
+          "cleanStart": 819.44,
+          "cleanEnd": 852.4,
+          "originalStart": 819.44,
+          "originalEnd": 852.4,
+          "turnIds": [
+            "t100"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p27",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: andiamo allo shock, quindi dallo chic che siamo al Vomero, allo shock dei Quartieri Spagnoli, per vedere la città da prospettive diverse, ecco, da...\nCubo: Fantastico, fantastico.\nAchille: Da punti di vista diversi.\nCubo: Ah, ok! E quanto durano? Hanno durate diverse, mezza giornata, una giornata intera, non… non ho idea.",
+          "en": "Achille: we go to the shock—so from the chic, where we are in Vomero, to the shock of the Spanish Quarters, to see the city from different perspectives, that's it, from...\nCubo: Fantastic, fantastic.\nAchille: From different points of view.\nCubo: Ah, okay! And how long do they last? They have different lengths—half a day, a full day—I have… I have no idea.",
+          "cleanStart": 852.4,
+          "cleanEnd": 871.15,
+          "originalStart": 852.4,
+          "originalEnd": 871.15,
+          "turnIds": [
+            "t100",
+            "t101",
+            "t102",
+            "t103"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p28",
+          "speaker": "Achille / Paolo",
+          "speakers": [
+            "Achille",
+            "Paolo"
+          ],
+          "it": "Achille: Dipende dalle richieste, i nostri tour possono durare 2 ore e mezzo, 5 ore, possono essere anche più lunghi, possono prevedere anche una pausa pranzo, perché noi ci occupiamo anche di social eating, quindi invece di andare a mangiare al ristorante, portiamo i nostri ospiti a mangiare a casa di una famiglia napoletana...\nPaolo: Bellissimo!\nAchille: ... che si rende disponibile e ti ospita a casa e mangi lì senza stress, perché noi a",
+          "en": "Achille: It depends on the requests—our tours can last 2 and a half hours, 5 hours, they can be longer, they can also include a lunch break, because we also do social eating, so instead of going to eat at a restaurant, we take our guests to eat at a Neapolitan family's home...\nPaolo: Beautiful!\nAchille: ...who makes themselves available and hosts you at home and you eat there without stress, because we in",
+          "cleanStart": 871.15,
+          "cleanEnd": 900.88,
+          "originalStart": 871.15,
+          "originalEnd": 900.88,
+          "turnIds": [
+            "t104",
+            "t105",
+            "t106"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "15:01–20:02",
+      "cleanStart": 900.88,
+      "cleanEnd": 1201.53,
+      "phrases": [
+        {
+          "id": "p29",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Napoli non siamo stressati, ci tengo a21 dirlo, vivi un giorno da napoletano senza stress.",
+          "en": "Naples aren't stressed—I really want to21 say that—live a day as a Neapolitan without stress.",
+          "cleanStart": 900.88,
+          "cleanEnd": 905.0,
+          "originalStart": 900.88,
+          "originalEnd": 905.0,
+          "turnIds": [
+            "t106"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p30",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Senza stress, ma l'ho capito subito che Achille era senza stress, la prima sera che ci siamo trovati a registrare mi ha detto: \"Massimo, scusa, ho fatto un po' tardi perché stavo facendo un tour con una famiglia e il bambino di questa famiglia si è addormentato in chiesa e noi mica l'abbiamo svegliato, l'abbiamo lasciato dormire e ci siamo presi il tempo\", fantastico. Ho detto “questo è un ospite mai visto perfetto”, un napoletano vero, come posso dire, e ci trasmette anche la, come posso dire, il suo modo di vivere, ecco, che è quello che, secondo me, è bello nei… nei tour, ecco, o meglio quando… quando si va in un posto nuovo, ecco. E...",
+          "en": "Without stress—but I understood right away that Achille was without stress: the first evening we met to record he told me: \"Massimo, sorry, I'm a bit late because I was doing a tour with a family and the child in that family fell asleep in church and we certainly didn't wake him—we let him sleep and we took our time\"—fantastic. I said \"this is a perfect guest unlike any I've seen,\" a real Neapolitan, how can I put it, and he also conveys to us, how can I put it, his way of living—which is what, in my view, is beautiful about… about tours, or rather when… when you go somewhere new. And...",
+          "cleanStart": 905.0,
+          "cleanEnd": 942.29,
+          "originalStart": 905.0,
+          "originalEnd": 942.29,
+          "turnIds": [
+            "t107"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p31",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: Poi mi si è addormentato davanti alla statua di San Gennaro, potevo mai io dire \"Andiamocene\"? Evviva San Gennaro! C’amm fatt un quarto d'ora di sonno, e c'amma fa'?22\nCubo: Ah, ok! Bravo Achille. E quindi, e dimmi un po'... costi, quanto vanno, più o meno? Perché ci piace a noi dire le cose un po' come stanno.\nAchille: Be’, i prezzi sono variabili e dipende un po' dalla richiesta, per l'appunto, e partiamo da un prezzo minimo di 150€. Poi siamo flessibili, con le famiglie possiamo fare uno",
+          "en": "Achille: Then he fell asleep in front of the statue of San Gennaro—could I ever say \"Let's go\"? Long live San Gennaro! We took a quarter hour of sleep, and what were we gonna do?22\nCubo: Ah, okay! Well done Achille. And so, tell me a bit... costs, roughly how much? Because we like to say how things stand.\nAchille: Well, prices vary and depend a bit on the request, exactly, and we start from a minimum of €150. Then we're flexible—with families we can do a little",
+          "cleanStart": 942.29,
+          "cleanEnd": 974.72,
+          "originalStart": 942.29,
+          "originalEnd": 974.72,
+          "turnIds": [
+            "t108",
+            "t109",
+            "t110",
+            "t111"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p32",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "sconticino. Cubo: Ma, ma, quindi va a prescindere dal23 numero di persone che ci sono o come funziona?\nAchille: No, la variabilità dipende anche dal numero di persone che ci sono, ecco, perché noi facciamo dal singolo ai gruppi.\nCubo: Ok!",
+          "en": "discount. Cubo: But, but, so it goes regardless of23 how many people there are, or how does it work?\nAchille: No, the variability also depends on how many people there are, because we go from a single person to groups.\nCubo: Okay!",
+          "cleanStart": 974.72,
+          "cleanEnd": 988.1,
+          "originalStart": 974.72,
+          "originalEnd": 988.1,
+          "turnIds": [
+            "t112",
+            "t113"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p33",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "E quindi ci sono costi differenziati. Quando ti muovi con un gruppo di quattro cinque persone sicuramente è molto meglio perché noi abbiamo una relazione diretta tra... tra noi che accompagniamo e le persone ospiti24. È chiaro che poi, quando porti il gruppo, grazie a questi auricolari25 che ci sono adesso, tu puoi raccontare tantissime cose. Quindi io accompagno anche gruppi di 50 persone, quindi contestualmente mi sentono tutti e quindi... sì, va bene. Sonia: Achille, so che hai un curriculum molto ben messo, che studi hai",
+          "en": "And so there are differentiated costs. When you move with a group of four or five people it's definitely much better because we have a direct relationship between… between us who guide and the guest people24. Clearly then, when you take a group, thanks to these earphones25 that exist now, you can narrate so many things. So I also guide groups of 50 people—so at the same time everyone hears me and so… yes, that's fine. Sonia: Achille, I know you have a very solid résumé—what studies have you",
+          "cleanStart": 988.1,
+          "cleanEnd": 1021.1,
+          "originalStart": 988.1,
+          "originalEnd": 1021.1,
+          "turnIds": [
+            "t114"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p34",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Achille: fatto?\nAchille: Allora io sono sociologo della comunicazione. Diciamo il sociologo è quello che fa tante domande e quindi si inciucia26 un poco con le persone, perché io raccolgo molto dalla memoria delle persone che abitano i luoghi, soprattutto dagli anziani, e poi vado a verificare le... come dire, le fonti di quello che mi dicono e faccio tante, tante domande, ecco. E",
+          "en": "Achille: done?\nAchille: Well, I'm a sociologist of communication. Let's say the sociologist is the one who asks lots of questions and so he chats people up a bit26, because I gather a lot from the memory of the people who live in the places, especially the elderly, and then I go verify the… how to put it, the sources of what they tell me, and I ask lots and lots of questions. And",
+          "cleanStart": 1021.1,
+          "cleanEnd": 1058.6,
+          "originalStart": 1021.1,
+          "originalEnd": 1123.9,
+          "turnIds": [
+            "t114",
+            "t115"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p35",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: quindi io racconto il bello e il brutto dei napoletani attraverso anche un'autoironia che mi appartiene. E soprattutto c'è questa ricerca della memoria perché per capire perché nascono dei termini, per esempio, piuttosto che dei fenomeni davvero dangerous, come direbbero i nostri amici americani, devi andare alla fonte e capire perché nasce l'omosessuale, perché si chiama ricchione27, perché nasce la zoccola, perché la chiamano così?\nCubo: La zoccola… perché si chiama zoccola? Voglio saperlo io, la zoccola, diciamo, che per noi cos'è? È la prostituta, giusto, in italiano?",
+          "en": "Achille: so I tell the good and the bad of Neapolitans also through a self-irony that belongs to me. And above all there's this search for memory because to understand why certain terms arise, for example, or phenomena that are really dangerous, as our American friends would say, you have to go to the source and understand why \"omosessuale\" arises, why he's called ricchione27, why \"zoccola\" arises, why they call her that?\nCubo: Zoccola… why is it called zoccola? I want to know—zoccola, let's say, for us what is it? It's the prostitute, right, in Italian?",
+          "cleanStart": 1058.6,
+          "cleanEnd": 1095.07,
+          "originalStart": 1123.9,
+          "originalEnd": 1160.37,
+          "turnIds": [
+            "t115",
+            "t116",
+            "t117",
+            "t118"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p36",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Come lo traduciamo? Achille: Esatto, spieghiamolo a quelli che non sono italiani veri: la zoccola è la prostituta. Cubo: Ok!\nAchille: Allora, a Napoli, nei, insomma, nei secoli passati, c'era l'abitudine da parte delle nobildonne che camminavano lungo via Toledo, di indossare questi abiti lunghi e per non farli sporcare, per stare un poco più in alto, indossavano questi zoccoli28. Ora, come accade anche oggi, le prostitute all'interno dei vicoli dei Quartieri Spagnoli che affacciano su via Toledo, indossavano questi",
+          "en": "How do we translate it? Achille: Exactly—let's explain it to those who aren't real Italians: zoccola is the prostitute. Cubo: Okay!\nAchille: So, in Naples, in, well, past centuries, noblewomen walking along Via Toledo had the habit of wearing these long dresses and so as not to dirty them, to stand a bit higher, they wore these clogs28. Now, as still happens today, the prostitutes in the alleys of the Spanish Quarters that look onto Via Toledo wore these",
+          "cleanStart": 1095.07,
+          "cleanEnd": 1129.67,
+          "originalStart": 1160.37,
+          "originalEnd": 1194.97,
+          "turnIds": [
+            "t119",
+            "t120"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p37",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "zoccoli per darsi un tono29, no, per imitare queste donne chic. Però poi li usavano e li battevano per farsi notare dai passanti e da lì nasce la zoccola30, hai capito? Cubo: Ok. Sonia: E perché poi Vascitour?\nVascitour perché noi ci ispiriamo al \"basso\" napoletano, che è questa casa fronte strada, che più o meno può essere, se sei fortunata, grande 22 metri quadri, dove da sempre hanno vissuto queste famiglie più povere della città. In realtà erano degli... dei vecchi cellai31, delle",
+          "en": "clogs to give themselves airs29, right, to imitate these chic women. But then they used them and stamped them to get noticed by passersby and from that comes zoccola30, you get it? Cubo: Okay. Sonia: And why then Vascitour?\nVascitour because we take inspiration from the Neapolitan \"basso\"—that street-front house that, if you're lucky, can be about 22 square meters, where the city's poorer families have always lived. Actually they were… old cellars31,",
+          "cleanStart": 1129.67,
+          "cleanEnd": 1165.79,
+          "originalStart": 1194.97,
+          "originalEnd": 1231.09,
+          "turnIds": [
+            "t121"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p38",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "cantine sotto a questi palazzi, che poi sono stati abitati, soprattutto dopo la Seconda guerra mondiale, dalle famiglie che hanno cercato ricovero, in qualche maniera, e le hanno trasformate in case. E anche la famiglia di Pino Daniele ne ha avuto uno dove ha abitato, lui così come\nAchille: tanti altri.\nCubo: La canzone era di Pino Daniele, se l'avevi capito, perché magari uno non… non l'avevo cantata benissimo. Quindi ricordiamolo vasci, al singolare vascio, vuol dire basso, proprio perché, appunto, queste",
+          "en": "cellars under these buildings, which were then inhabited, especially after the Second World War, by families who sought shelter somehow, and turned them into homes. And Pino Daniele's family had one where he lived, him as well as\nAchille: many others.\nCubo: The song was by Pino Daniele, if you'd figured that out—because maybe someone… I hadn't sung it that well. So let's remember vasci, singular vascio, means \"low,\" precisely because these",
+          "cleanStart": 1165.79,
+          "cleanEnd": 1201.53,
+          "originalStart": 1231.09,
+          "originalEnd": 1266.83,
+          "turnIds": [
+            "t121",
+            "t122"
+          ],
+          "turnCount": 2
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "20:02–25:01",
+      "cleanStart": 1201.53,
+      "cleanEnd": 1500.98,
+      "phrases": [
+        {
+          "id": "p39",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "case sono al piano terra e quindi si parte proprio dal… dal basso. Quindi, hai parlato di esperienze, che poi anche magari andare a mangiare a casa di… di qualcuno che è proprio… Nel nostro piccolo, nel mio piccolo, a novembre abbiamo organizzato… alla sagra della castagna di Montella ho invitato qualche, qualche ascoltatore, qualche patron e non",
+          "en": "homes are on the ground floor and so you start right from the… from the bottom. So, you talked about experiences—which maybe also means going to eat at someone's home who is really… In our small way, in my small way, in November we organized… at the chestnut festival in Montella I invited a few listeners, a few patrons and I didn't",
+          "cleanStart": 1201.53,
+          "cleanEnd": 1225.11,
+          "originalStart": 1266.83,
+          "originalEnd": 1290.41,
+          "turnIds": [
+            "t122"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p40",
+          "speaker": "Cubo / Achille",
+          "speakers": [
+            "Cubo",
+            "Achille"
+          ],
+          "it": "Cubo: mi sono, come posso dire, più di tanto impegnato nel fargli visitare posti, ma sapevo già che le persone, gli amici che ho lì, Sonia, li avrebbero coinvolti in attività vere e socializzare, diciamo, con noi e vivere proprio l'esperienza dell'Italia, del paese, del sud, piuttosto che camminare per la sagra dove c'erano anche amici che si incontravano, con cui si chiacchierava e quindi la giornata passava assorbendo un po', diciamo, proprio il… la… la cultura.\nAchille: Esatto, anche in maniera non istituzionale...\nCubo: Esatto, esatto.",
+          "en": "Cubo: put myself out too much, how can I put it, making them visit places, but I already knew that the people, the friends I have there, Sonia, would involve them in real activities and socializing, let's say, with us and living the experience of Italy, of the town, of the South, rather than walking the festival where there were also friends meeting, chatting, and so the day went by absorbing a bit, let's say, the… the culture itself.\nAchille: Exactly, also in a non-institutional way...\nCubo: Exactly, exactly.",
+          "cleanStart": 1225.11,
+          "cleanEnd": 1261.7,
+          "originalStart": 1290.41,
+          "originalEnd": 1327.0,
+          "turnIds": [
+            "t122",
+            "t123",
+            "t124"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p41",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: ... questo poi è il bello dell'esperienza, cioè quella di farla in sicurezza, chiaramente, però vivendo anche la realtà, diciamo, locale.\nCubo: E Achille, se devi scegliere un tour dei tuoi che ci vuoi raccontare, in 10 minuti.\nAchille: Se dovessi scegliere un tour, vi proporrei sicuramente i Quartieri Spagnoli, dove vivo attualmente, e io sono in questa casa del Settecento, proprio ai Quartieri Spagnoli dove vivo... Sonia: Quello chic e shock?\nAchille: E ci lavoro chiaramente. Io sto direttamente ind ‘o32 shock. Il mio compagno è del Vomero, è chic.",
+          "en": "Achille: ...and that's the beauty of the experience—doing it safely, of course, but also living the local reality, let's say.\nCubo: And Achille, if you have to choose one of your tours to tell us about, in 10 minutes.\nAchille: If I had to choose a tour, I'd definitely propose the Spanish Quarters, where I live now, and I'm in this eighteenth-century house, right in the Spanish Quarters where I live... Sonia: The chic-and-shock one?\nAchille: And I work there of course. I'm right in the32 shock. My partner is from Vomero—he's chic.",
+          "cleanStart": 1261.7,
+          "cleanEnd": 1301.49,
+          "originalStart": 1327.0,
+          "originalEnd": 1366.79,
+          "turnIds": [
+            "t125",
+            "t126",
+            "t127",
+            "t128"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p42",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Ah, capito! Eh, va be’ è un attimo, dallo chic allo shock è un attimo, l'abbiamo detto. Bene! E, e quindi come si svolge, quanto dura? Più o meno, ecco. Cosa, cosa si fa, dove ci si trova, da dove si parte?",
+          "en": "Ah, got it! Well, it's a moment—from chic to shock is a moment, we said that. Good! And so how does it unfold, how long does it last? Roughly. What do you do, where do you meet, where do you start from?",
+          "cleanStart": 1301.49,
+          "cleanEnd": 1319.56,
+          "originalStart": 1366.79,
+          "originalEnd": 1384.86,
+          "turnIds": [
+            "t129"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p43",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Achille: I Quartieri Spagnoli si possono visitare in un tempo variabile, intorno alle 2 ore e 30, più o meno. Ci si ferma anche a mangiare una pizza fritta, sempre in questi bassi dove li propongono in maniera più veritiera, ecco. Sonia: Anche perché credo che nei Quartieri Spagnoli 'a pizza fritta la senti proprio, proprio più genuina, è proprio bello!\nAchille: È proprio un festival delle trigliceridi33, hai capito? Evviva! Sonia: È la vera pizza fritta.",
+          "en": "Achille: The Spanish Quarters can be visited in a variable time, around 2 hours 30, more or less. You also stop to eat a fried pizza, always in these bassi where they offer it in a more authentic way. Sonia: Also because I believe that in the Spanish Quarters 'a pizza fritta you really taste it, really more genuine—it's really beautiful!\nAchille: It's a real festival of triglycerides33, you get it? Long live! Sonia: It's the real fried pizza.",
+          "cleanStart": 1319.56,
+          "cleanEnd": 1351.14,
+          "originalStart": 1384.86,
+          "originalEnd": 1416.44,
+          "turnIds": [
+            "t130",
+            "t131"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p44",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: Esatto. Una bella pizza unta, ricca di pepe, prosciutto, insomma, ciccioli di maiale34, ricotta. Quella che la devi mangiare... Sonia: Ma così dev'essere.\nAchille: Esatto, la devi mangiare a cosce aperte, un po' come la limonata a cosce aperte, ecco se no ti sbrodoli35. Sonia: Sì, che pure ho bevuto 'sta limonata a cosce aperte!\nAchille: Esatto, è quella che ci facevano bere... Sonia: Quella ho bevuto.\nAchille: ...le nostre mamme, Sonia, quando eravamo bambini la domenica, quando facevamo questi pranzi...\nCubo: Io non la sapevo di questa a cosce aperte... Sonia: Sì, sì, sì.\nCubo: A cosce aperte, devi allargare perché sennò gocciola il… il bicchiere?",
+          "en": "Achille: Exactly. A nice greasy pizza, rich with pepper, ham, basically pork ciccioli34, ricotta. The kind you have to eat... Sonia: But that's how it has to be.\nAchille: Exactly—you have to eat it with your legs apart, a bit like the lemonade with legs apart, otherwise you make a mess35. Sonia: Yes, and I've drunk that lemonade with legs apart too!\nAchille: Exactly, it's the one they used to make us drink... Sonia: That one I drank.\nAchille: ...our moms, Sonia, when we were kids on Sundays, when we had these lunches...\nCubo: I didn't know about this legs-apart thing... Sonia: Yes, yes, yes.\nCubo: Legs apart—you have to spread them because otherwise the… the glass drips?",
+          "cleanStart": 1351.14,
+          "cleanEnd": 1387.21,
+          "originalStart": 1416.44,
+          "originalEnd": 1452.51,
+          "turnIds": [
+            "t132",
+            "t133",
+            "t134",
+            "t135",
+            "t136",
+            "t137"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p45",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Achille: No, è perché questa limonata a cosce aperte, Sonia poi mi darà ragione, si fa con l'acqua e il limone e all'ultimo... Sonia: Sì.\nAchille: ... si aggiunge una punta di bicarbonato e si gira velocemente. Poi queste bolle che escono fuori diciamo ti vengono addosso e quindi tu ti devi sporgere in avanti, piegarti sul sedere, allargare le gambe e berla tutta d'un fiato. E ai Quartieri Spagnoli ci sono anche questi che la fanno, ecco. Sonia: A me mi piacciono troppo 'sti quartieri! Mamma mia!\nAchille: E poi la tappa fissa è al murales di Maradona, quello fatto nel '90.",
+          "en": "Achille: No, it's because this lemonade with legs apart—Sonia will back me up—is made with water and lemon and at the end... Sonia: Yes.\nAchille: ...you add a pinch of baking soda and stir quickly. Then these bubbles that come out, let's say, come at you, so you have to lean forward, bend at the hips, spread your legs and drink it all in one go. And in the Spanish Quarters there are also people who make it. Sonia: I love these neighborhoods so much! Oh my!\nAchille: And then the fixed stop is at the Maradona mural, the one made in '90.",
+          "cleanStart": 1387.21,
+          "cleanEnd": 1422.09,
+          "originalStart": 1452.51,
+          "originalEnd": 1487.39,
+          "turnIds": [
+            "t138",
+            "t139",
+            "t140"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p46",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Ah ecco! Quello dov'è che è? Che lo volevo chiedere io, sai, io sono un po' “ma dov'è lo stadio? E dov'è il murales di Maradona?\"",
+          "en": "Ah there! Where is that? I wanted to ask—you know, I'm a bit \"but where's the stadium? And where's the Maradona mural?\"",
+          "cleanStart": 1422.09,
+          "cleanEnd": 1428.49,
+          "originalStart": 1487.39,
+          "originalEnd": 1493.79,
+          "turnIds": [
+            "t141"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p47",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Esatto! Il murales di Maradona si trova proprio nel cuore dei Quartieri Spagnoli. Adesso questo spazio si chiama Largo Diego Armando Maradona, da quando è morto il… il Comune gli ha intestato questa piazza, ma in realtà prima la chiamavamo, in una maniera quasi interpretabile: “‘n gopp ‘o scarrecaturo36”, cioè era uno spazio più o meno pubblico o privato dove si andava a buttare in maniera, diciamo, un po' illegale, la munnezza, ecco. Sonia: Ma a me, so’ sincera, di Napoli veramente mi piace tutto. Io ricordo che, parlo più di trent'anni",
+          "en": "Exactly! The Maradona mural is right in the heart of the Spanish Quarters. Now this space is called Largo Diego Armando Maradona—since he died the City named this square after him—but before we used to call it, in an almost interpretable way: \"'n gopp 'o scarrecaturo36,\" that is, it was a more or less public or private space where people went to dump trash a bit illegally. Sonia: But honestly, of Naples I really like everything. I remember that, speaking of more than thirty years",
+          "cleanStart": 1428.49,
+          "cleanEnd": 1466.75,
+          "originalStart": 1493.79,
+          "originalEnd": 1532.05,
+          "turnIds": [
+            "t142"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p48",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Achille: fa, era vivo Maradona, andai a vedere una partita allo stadio con Maradona, era la prima che andavo a vedere, che adesso si chiama stadio Maradona. E la cosa che proprio mi stupì è che facemmo gol, no, noi facemmo gol, tutti che m'abbracciavano, mi baciavano e io dico \"Dio mio, ma io questi non li conosco!\".\nAchille: Eh esatto! Sonia: Invece era una cosa, proprio, formidabile, guarda...\nAchille: Si crea una fraternity gigantesca in questa circostanza. Sonia: C'era Careca all'epoca, Careca e Maradona. Infatti c'era la cosa",
+          "en": "Achille: ago, Maradona was alive, I went to see a match at the stadium with Maradona—it was the first I'd gone to see, what's now called Maradona Stadium. And what really amazed me is that we scored, right, we scored, and everyone was hugging me, kissing me and I say \"My God, but I don't know these people!\"\nAchille: Oh exactly! Sonia: Instead it was something really formidable, look...\nAchille: An enormous fraternity forms in that circumstance. Sonia: Careca was there at the time, Careca and Maradona. In fact there was the thing",
+          "cleanStart": 1466.75,
+          "cleanEnd": 1500.98,
+          "originalStart": 1532.05,
+          "originalEnd": 1566.28,
+          "turnIds": [
+            "t142",
+            "t143",
+            "t144"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "25:01–30:00",
+      "cleanStart": 1500.98,
+      "cleanEnd": 1799.91,
+      "phrases": [
+        {
+          "id": "p49",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: che facevano “Care’, Care’, Care’ tira la bomba, tira la bomba”.\nAchille: Tira la bomba. Sì, ne sono andato a vedere qualcuna anch'io.\nCubo: E quindi continuiamo nei Quartieri spagnoli abbiamo detto 2 ore, 2 ore e mezza...\nAchille: Esatto.\nCubo: ... ci troviamo dove?",
+          "en": "Achille: they did \"Care', Care', Care' shoot the bomb, shoot the bomb.\"\nAchille: Shoot the bomb. Yes, I've gone to see a few myself too.\nCubo: And so we continue in the Spanish Quarters—we said 2 hours, 2 and a half...\nAchille: Exactly.\nCubo: ...where do we meet?",
+          "cleanStart": 1500.98,
+          "cleanEnd": 1514.82,
+          "originalStart": 1566.28,
+          "originalEnd": 1580.12,
+          "turnIds": [
+            "t144",
+            "t145",
+            "t146",
+            "t147",
+            "t148"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p50",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Ci troviamo all'uscita della stazione metro Toledo, la metro Art della stazione Toledo, molto bella, insomma è una… è una stazione che ha avuto diversi premi e da lì ci introduciamo nei Quartieri Spagnoli dando delle indicazioni precise anche dal punto di vista geografico e storico, perché questo quartiere in realtà nasce nel 1536 per volontà di Don Pedro de Toledo, che proprio lì realizzò questa caserma a cielo aperto, insomma, lì ci mise a",
+          "en": "We meet at the exit of Toledo metro station—the Art metro station Toledo, very beautiful, basically it's a… a station that's won several awards—and from there we enter the Spanish Quarters giving precise indications also from a geographic and historical point of view, because this neighborhood actually was born in 1536 by the will of Don Pedro de Toledo, who right there built this open-air barracks, basically, there he put to",
+          "cleanStart": 1514.82,
+          "cleanEnd": 1551.18,
+          "originalStart": 1580.12,
+          "originalEnd": 1616.48,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p51",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "vivere i militari spagnoli, perché la zona era adiacente al palazzo reale,\nvicino al mare, e dunque questi militari erano pronti per difendere il vice Re, in quel periodo era lui, o qualche attacco da parte del mare. E quindi questa è una zona che nasce extra moenia37, ecco, proprio nella zona dove terminava la collina del Vomero, che finiva in questo canalone che portava le acque reflue38 verso il mare, queste acque scendevano dal Vomero e da Capodimonte, portavano queste acque verso il mare, i napoletani lo chiamavano il",
+          "en": "live the Spanish soldiers, because the area was next to the royal palace, near the sea, and so these soldiers were ready to defend the viceroy—at that time it was him—or some attack from the sea. And so this is an area that was born extra moenia37, right where the Vomero hill ended, which finished in this big channel that carried wastewater38 toward the sea—these waters came down from Vomero and Capodimonte, carried these waters toward the sea; Neapolitans called it the",
+          "cleanStart": 1551.18,
+          "cleanEnd": 1588.84,
+          "originalStart": 1616.48,
+          "originalEnd": 1654.14,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p52",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Chiavicone, facendo riferimento alla Cloaca Massima romana. E quindi Don Pedro cosa\nfa? Copre questo canalone, quindi per creare questa zona di accesso ai futuri Quartieri Spagnoli, vende tutti i lotti di terreno che avrebbero dato sulla strada principale alle famiglie nobili che vivevano fuori città e che invece erano desiderosi di vivere in questa città capitale. E dunque lungo via Toledo, ancora oggi, troviamo queste case di bell'aspetto che all'epoca si chiamavano \"case palazziate\" e dietro un mondo parallelo fatto di prostitute e di",
+          "en": "Chiavicone, referring to the Roman Cloaca Maxima. And so what does Don Pedro\ndo? He covers this channel, so to create this access zone to the future Spanish Quarters, he sells all the lots of land that would face the main street to noble families who lived outside the city and who instead were eager to live in this capital city. And so along Via Toledo, still today, we find these handsome houses that at the time were called \"case palazziate,\" and behind them a parallel world made of prostitutes and",
+          "cleanStart": 1588.84,
+          "cleanEnd": 1626.07,
+          "originalStart": 1654.14,
+          "originalEnd": 1691.37,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p53",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "zoccole, di mariuoli39, di camorristi, di ristoratori, perché poi questi uomini dovevano magnà,\ne c'era… era diffusa anche la prostituzione maschile, quella fatta con i femmenielli40 ecco. E ancora oggi, io \"parto\" il tour proprio da dove vivono ancora oggi i fimmenielli più anziani e spesso se capita faccio conoscere proprio la Tarantina, che è un famoso personaggio napoletano, una… uno femminiello di quasi 90 anni, amica di Pasolini, ha scritto libri, ha fatto teatro, oltre che fare la zoccola all'occasione, per l'appunto, e che ha un mondo da raccontare, e lei vive in un",
+          "en": "zoccole, of crooks39, of camorristi, of restaurateurs, because then these men had to eat,\nand male prostitution was also widespread—the kind practiced by the femmenielli40. And still today, I \"start\" the tour right from where the older fimmenielli still live, and often if it happens I introduce people to Tarantina herself, a famous Neapolitan character, a… a femminiello of almost 90, friend of Pasolini, who's written books, done theater, besides being a zoccola on occasion, exactly, and who has a world to tell—and she lives in a",
+          "cleanStart": 1626.07,
+          "cleanEnd": 1663.17,
+          "originalStart": 1691.37,
+          "originalEnd": 1728.47,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p54",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "basso, proprio per scelta. E quindi parto proprio da lì e poi li porto a prendere un caffè in questo ex bordello di disabili, dove tu entri e, come si faceva una volta, la signora ti fa accomodare, ti racconta quattro chiacchiere con chi c'è, chi non c'è, tu ti prendi il caffè che fa la signora con la macchinetta napoletana e, e poi magari fai un regalo come facessi al bar, ecco, noi gli mettiamo delle monete per sostenere poi questa associazione che tiene aperto",
+          "en": "basso, by choice. And so I start right from there and then I take them for a coffee in this former brothel for people with disabilities, where you walk in and, as they used to do, the lady seats you, chats a bit about who's there and who isn't, you take the coffee the lady makes with the Neapolitan pot, and then maybe you leave a tip as you would at a bar—we put some coins to support this association that keeps open",
+          "cleanStart": 1663.17,
+          "cleanEnd": 1699.11,
+          "originalStart": 1728.47,
+          "originalEnd": 1764.41,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p55",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: questo… questo basso e dove fa anche le cene, talvolta andiamo a fare le cene e facciamo pure la tombola dei femminielli, questa famosa tombola scostumata che è fatta tutte di brutte… di male parole ecco, non si dicono i numeri.\nCubo: Ah, ok! Abbiamo sempre in lista un… un episodio sulle parolacce, penso che ti chiameremo, Achille.\nAchille: Io ne saccio41 parecchie.\nCubo: Ma tutti le sappiamo dai, tutti le sappiamo.",
+          "en": "Achille: this… this basso and where she also does dinners—sometimes we go do dinners and we even play the femminielli tombola, that famous improper tombola made entirely of dirty… of bad words—they don't say the numbers.\nCubo: Ah, okay! We always have on the list an… an episode on swear words—I think we'll call you, Achille.\nAchille: I know41 quite a few.\nCubo: But we all know them come on, we all know them.",
+          "cleanStart": 1699.11,
+          "cleanEnd": 1725.21,
+          "originalStart": 1764.41,
+          "originalEnd": 1790.51,
+          "turnIds": [
+            "t149",
+            "t150",
+            "t151",
+            "t152"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p56",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: Poi vado a fare anche delle visite, vado dal “barrucchiere”, per esempio, è un locale che davanti è bar e dietro tagliano i capelli, e dove si fa la messa in piega sospesa42, ecco, come si fa… come si faceva con il caffè... Sonia: Con il caffè.\nCubo: Con il caffè.",
+          "en": "Achille: Then I also go do visits—I go to the \"barrucchiere,\" for example, a place that in front is a bar and in back they cut hair, and where they do the suspended blow-dry42, like… like they used to do with coffee... Sonia: With coffee.\nCubo: With coffee.",
+          "cleanStart": 1725.21,
+          "cleanEnd": 1742.57,
+          "originalStart": 1790.51,
+          "originalEnd": 1807.87,
+          "turnIds": [
+            "t153",
+            "t154"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p57",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: ... poi vado a trovare Tina e Angelo, che sono due fruttivendoli che il martedì pomeriggio alle ore 15, in maniera totalmente gratuita e questo lo fanno da più di venti anni, organizzano delle cooking class, per cui chi vuole va, si mette un grembiulino che ti dà questa pazza più di me, e insegna alle persone a cucinare napoletano nel rispetto delle culture degli altri. E poi si mangia insieme ai clienti e a chi vuole passare, passa e se magna tutti insieme.\nCubo: Fantastico, proprio Napoli vera.",
+          "en": "Achille: ...then I go see Tina and Angelo, two greengrocers who on Tuesday afternoons at 3 p.m., completely free—and they've been doing this for more than twenty years—organize cooking classes, so whoever wants goes, puts on a little apron that this woman crazier than me gives you, and she teaches people to cook Neapolitan respecting other cultures. And then you eat together with the customers and whoever wants to stop by, stops by and everyone eats together.\nCubo: Fantastic—real Naples.",
+          "cleanStart": 1742.57,
+          "cleanEnd": 1778.13,
+          "originalStart": 1807.87,
+          "originalEnd": 1843.43,
+          "turnIds": [
+            "t155",
+            "t156"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p58",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "E poi andrei, poi a fare una visita anche a questa famiglia di ombrellai napoletani, alla famiglia Talarico, dove fanno questi ombrelli da più di 100 anni. In una famosissima commedia di De Filippo, Natale in casa Cupiello, ad un certo punto, nel terzo atto De Filippo",
+          "en": "And then I'd go visit this family of Neapolitan umbrella makers too, the Talarico family, who've been making these umbrellas for more than 100 years. In a very famous De Filippo comedy, Natale in casa Cupiello, at a certain point, in the third act De Filippo",
+          "cleanStart": 1778.13,
+          "cleanEnd": 1799.91,
+          "originalStart": 1843.43,
+          "originalEnd": 1865.21,
+          "turnIds": [
+            "t157"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "label": "30:00–34:59",
+      "cleanStart": 1799.91,
+      "cleanEnd": 2099.41,
+      "phrases": [
+        {
+          "id": "p59",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "regala alla moglie un ombrello e dice: \"Questo ombrello l'ha fatt n'amico mio\", questo amico suo è proprio il nonno di queste ragazze. Una cosa molto importante che ci tengo",
+          "en": "gives his wife an umbrella and says: \"Questo ombrello l'ha fatt n'amico mio\"—this friend of his is exactly the grandfather of these girls. One very important thing I want",
+          "cleanStart": 1799.91,
+          "cleanEnd": 1811.05,
+          "originalStart": 1865.21,
+          "originalEnd": 1876.35,
+          "turnIds": [
+            "t157"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p60",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "a dire, perché uno magari racconta che va a trovare il fruttivendolo, piuttosto che l'ombrellaio, noi, poiché veniamo fuori da antiche storie di camorra, noi non accettiamo mai e dico mai le fee43 da chiunque ci voglia ospite con i nostri viaggiatori, ecco. Noi scegliamo le persone dove andare a confrontarci sulla base del… del rispetto che abbiamo tra di noi, no in uno scambio commerciale, questo è fondamentale dirlo perché, quando vado a trovare le persone, che siano",
+          "en": "to say, because someone might recount that you go see the greengrocer, or the umbrella maker—we, since we come out of old camorra stories, we never, and I mean never, accept fees43 from anyone who wants to host us with our travelers. We choose the people to go engage with on the basis of the… the respect we have among ourselves, not in a commercial exchange—this is fundamental to say because when I go see people, whether they are",
+          "cleanStart": 1811.05,
+          "cleanEnd": 1849.16,
+          "originalStart": 1876.35,
+          "originalEnd": 1914.46,
+          "turnIds": [
+            "t157"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p61",
+          "speaker": "Achille / Paolo / Cubo",
+          "speakers": [
+            "Achille",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Achille: commercianti, artigiani o persone qualunque è tutto basato sulla onestà intellettuale, ecco ci tengo, perché...\nPaolo: Certo, certo.\nAchille: ... venendo fuori da un vecchio mondo basato sulle tangenti, ecco per me è una cosa che proprio non potrei mai sopportare, di far comprare un ombrello a una persona piuttosto che a nu finocchio e poi pensare di doverci guadagnare sopra, ecco.\nPaolo: Certo, certo.\nAchille: Ci tengo a dirlo. E poi andiamo in giro per questi palazzi, che sono dei palazzi molto belli, mezzi sgarrupati44 che però...\nCubo: Ah! Sgarrupati è una parola famosa, eh Achille, di un libro...\nAchille: ... hanno la capacità... sgarrupati.\nCubo: Dobbiamo dirlo ai nostri ascoltatori: questo libro Io speriamo che me la cavo. Sonia: Che me la cavo.\nAchille: Esatto!",
+          "en": "Achille: merchants, artisans or ordinary people it's all based on intellectual honesty—I insist, because...\nPaolo: Of course, of course.\nAchille: ...coming out of an old world based on kickbacks, for me it's something I could never stand—having someone buy an umbrella rather than a fennel and then thinking I have to make money on it.\nPaolo: Of course, of course.\nAchille: I insist on saying that. And then we go around these palazzi, which are very beautiful buildings, half sgarrupati44 but that...\nCubo: Ah! Sgarrupati is a famous word, huh Achille, from a book...\nAchille: ...have the capacity... sgarrupati.\nCubo: We have to tell our listeners: that book Io speriamo che me la cavo. Sonia: Che me la cavo.\nAchille: Exactly!",
+          "cleanStart": 1849.16,
+          "cleanEnd": 1888.54,
+          "originalStart": 1914.46,
+          "originalEnd": 1953.84,
+          "turnIds": [
+            "t157",
+            "t158",
+            "t159",
+            "t160",
+            "t161",
+            "t162",
+            "t163",
+            "t164",
+            "t165"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p62",
+          "speaker": "Cubo / Achille",
+          "speakers": [
+            "Cubo",
+            "Achille"
+          ],
+          "it": "Cubo: Che raccoglieva i temi, giusto, di...\nAchille: Esatto.\nCubo: ... dei bambini napoletani e ce n'era uno che diceva “io, aspetta, sono un po' sgarrupato”. Cosa diceva?\nAchille: Beh, tipo, \"la mia casa è mezza sgarrupata\".\nCubo: Sgarrupata, ah ok!\nAchille: O cose di questo tipo.\nCubo: Che è un po' rotta, ecco la casa.",
+          "en": "Cubo: That collected the themes, right, of...\nAchille: Exactly.\nCubo: ...Neapolitan children and there was one who said \"I, wait, I'm a bit sgarrupato.\" What did he say?\nAchille: Well, like, \"my house is half sgarrupata.\"\nCubo: Sgarrupata, ah okay!\nAchille: Or things like that.\nCubo: Which means a bit broken, that's the house.",
+          "cleanStart": 1888.54,
+          "cleanEnd": 1903.99,
+          "originalStart": 1953.84,
+          "originalEnd": 1969.29,
+          "turnIds": [
+            "t166",
+            "t167",
+            "t168",
+            "t169",
+            "t170",
+            "t171",
+            "t172"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p63",
+          "speaker": "Achille / Cubo",
+          "speakers": [
+            "Achille",
+            "Cubo"
+          ],
+          "it": "Achille: Ci sono questi palazzi antichi mal conservati, diciamo dall'esterno, ecco vedi queste pareti diciamo che sono un po' cadenti, che però hanno una capacità narrativa, ecco, ci vuole anche un po' di poesia in tutto questo. Io rileggo, in tutto quello che c'è di fronte a me, la patina45 del tempo che passa e che queste pietre hanno la capacità di raccontarmi; attraverso il tufo che vedo sotto lo stucco, piuttosto che la pietra di piperno o di basalto, ecco, a me piace vederli mezzi sgarrupati. Ci sono dei termini che poi non puoi sostituire...\nCubo: Ah, no!\nAchille: ... perché poi non hanno la stessa… il contenuto cambia...",
+          "en": "Achille: There are these poorly conserved ancient buildings, let's say from the outside—you see these walls that are a bit crumbling—but that have a narrative capacity; you need a bit of poetry in all this too. In everything in front of me I reread the patina45 of time passing and that these stones have the capacity to tell me; through the tuff I see under the stucco, or the piperno or basalt stone—I like seeing them half sgarrupati. There are terms you then can't replace...\nCubo: Ah, no!\nAchille: ...because then they don't have the same… the content changes...",
+          "cleanStart": 1903.99,
+          "cleanEnd": 1942.23,
+          "originalStart": 1969.29,
+          "originalEnd": 2007.53,
+          "turnIds": [
+            "t173",
+            "t174",
+            "t175"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p64",
+          "speaker": "Cubo / Achille",
+          "speakers": [
+            "Cubo",
+            "Achille"
+          ],
+          "it": "Cubo: Certo, certo, certo. Sì, sì, sì.\nAchille: ... e quindi faccio vedere questo.\nCubo: Che questo è anche il bello di imparare più lingue, lo dico sempre Achille, che qualche volta...\nAchille: Esatto.\nCubo: ... dico mi viene più il termine in inglese, magari uno dice: \"Ah vuoi fare quello che sa l'inglese\", no è che magari, come posso dire, ho… ho compreso che quel termine inglese si addice di più a quello che voglio dire, tutto lì, quindi l'ho assorbito.\nAchille: Esatto! È più adatto. Sì, sì, sono d'accordo.\nCubo: Questo è il bello di imparare più lingue, secondo me...\nAchille: Esatto, sì!",
+          "en": "Cubo: Sure, sure, sure. Yes, yes, yes.\nAchille: ...and so I show this.\nCubo: And that's also the beauty of learning more languages—I always say Achille, that sometimes...\nAchille: Exactly.\nCubo: ...I say the English term comes to me more, maybe someone says: \"Ah you want to be the one who knows English\"—no, it's that maybe, how can I put it, I've… I've understood that that English term fits better what I want to say, that's all, so I've absorbed it.\nAchille: Exactly! It's more suitable. Yes, yes, I agree.\nCubo: That's the beauty of learning more languages, in my view...\nAchille: Exactly, yes!",
+          "cleanStart": 1942.23,
+          "cleanEnd": 1969.32,
+          "originalStart": 2007.53,
+          "originalEnd": 2034.62,
+          "turnIds": [
+            "t176",
+            "t177",
+            "t178",
+            "t179",
+            "t180",
+            "t181",
+            "t182",
+            "t183"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p65",
+          "speaker": "Cubo / Achille",
+          "speakers": [
+            "Cubo",
+            "Achille"
+          ],
+          "it": "Cubo: ... e di assorbirle con un viaggio esperienziale come… come il tuo, insomma. E quindi, Achille, il resto del viaggio lo faremo vero! Ok, quindi...\nAchille: Bravo.\nCubo: ... Ok, e ricordaci dove ti possiamo trovare, su internèt, come dicono…",
+          "en": "Cubo: ...and absorbing them with an experiential trip like… like yours. And so, Achille, we'll do the rest of the trip for real! Okay, so...\nAchille: Well done.\nCubo: ...Okay, and remind us where we can find you, on the internèt, as they say…",
+          "cleanStart": 1969.32,
+          "cleanEnd": 1988.83,
+          "originalStart": 2034.62,
+          "originalEnd": 2054.13,
+          "turnIds": [
+            "t184",
+            "t185",
+            "t186"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p66",
+          "speaker": "Achille",
+          "speakers": [
+            "Achille"
+          ],
+          "it": "Su internèt, bravo! Come direbbe mia mamma: \"Ma stai ncoppa a internét?\", dice: \"Stai ncoppa u telefonino?\", senza capire poi tanto, vabbè. Allora Vascitour ha un sito che è vascitour.it e quindi lì sono elencati i nostri tour, poi abbiamo delle pagine sui social, chiaramente su Instagram, sempre con Vascitour, Facebook idem. Oppure talvolta delle informazioni si possono trovare anche sulle mie pagine Facebook, Achille Centro, idem46 su Instagram.",
+          "en": "On the internèt, well done! As my mom would say: \"Ma stai ncoppa a internét?\"—she says: \"Stai ncoppa u telefonino?\" without understanding much, oh well. So Vascitour has a site which is vascitour.it and there our tours are listed, then we have social pages, of course on Instagram, always as Vascitour, Facebook likewise. Or sometimes information can also be found on my Facebook pages, Achille Centro, same46 on Instagram.",
+          "cleanStart": 1988.83,
+          "cleanEnd": 2025.37,
+          "originalStart": 2054.13,
+          "originalEnd": 2090.67,
+          "turnIds": [
+            "t187"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p67",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "Cubo: Fantastico! Quindi, Sonia, dobbiamo andare assolutamente anche tu, Paolo, ma...\nPaolo: Assolutamente, certo!\nCubo: ... a me era venuta una bella idea: la prima settimana di novembre, si spera, non si sanno ancora le date, ci sarà la Sagra della castagna a Montella. L'anno scorso lo abbiamo detto a tutti i nostri ascoltatori e il lunedì, magari, ok, sabato e domenica si sta alla sagra, e lunedì, con tutti quelli che ci vorranno raggiungere a Montella, veniamo a fare un bel tour con Achille, quindi lo lanciamo adesso, quindi tieniti...\nAchille: Eh, potrebbe essere una bella idea.",
+          "en": "Cubo: Fantastic! So, Sonia, we absolutely have to go—you too, Paolo, but...\nPaolo: Absolutely, of course!\nCubo: ...a nice idea came to me: the first week of November, hopefully—dates aren't set yet—there'll be the Chestnut Festival in Montella. Last year we told all our listeners and on Monday, maybe, okay, Saturday and Sunday you're at the festival, and Monday, with everyone who wants to join us in Montella, we come do a nice tour with Achille—so we're launching it now, so keep yourself...\nAchille: Eh, that could be a nice idea.",
+          "cleanStart": 2025.37,
+          "cleanEnd": 2056.22,
+          "originalStart": 2090.67,
+          "originalEnd": 2121.52,
+          "turnIds": [
+            "t188",
+            "t189",
+            "t190",
+            "t191"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p68",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "Cubo: Poi abbiamo anche un'amica, Margherita, che abbiamo avuto ospite47, di cui abbiamo parlato del banchetto nuziale, ok, del mio banchetto nuziale che deve sposare la figlia di Paolo, quindi Margherita ha anche un hotel, potrà ospitare tutti quelli che… che vorranno prenotarsi in anticipo. Paolo non viene mai a Montella, mangia solo le castagne, Achille, gliele porto ormai…\nPaolo: Eh, sì, sì, sì, sì, sì, assolutamente.\nAchille: Montella è carina, eh.\nCubo: Eh sì, dai, ma poi, ripeto, quando… quando siamo là, la viviamo, ecco come, e quindi...\nAchille: Certo.",
+          "en": "Cubo: Then we also have a friend, Margherita, whom we had as a guest47, who we talked about regarding the wedding banquet, okay, my wedding banquet—she's marrying Paolo's daughter—so Margherita also has a hotel, she can host everyone who… who wants to book in advance. Paolo never comes to Montella, he only eats the chestnuts, Achille—I bring them to him by now…\nPaolo: Oh yes, yes, yes, yes, yes, absolutely.\nAchille: Montella is nice, huh.\nCubo: Oh yes, come on—and then, I repeat, when… when we're there, we live it, that's how, and so...\nAchille: Of course.",
+          "cleanStart": 2056.22,
+          "cleanEnd": 2093.89,
+          "originalStart": 2121.52,
+          "originalEnd": 2159.19,
+          "turnIds": [
+            "t192",
+            "t193",
+            "t194",
+            "t195",
+            "t196"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p69",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "... è tutto diverso, non… come posso dire, i monumenti o ad esempio il santuario passa quasi in secondo piano, nel senso o ci",
+          "en": "...it's all different, not… how can I put it, the monuments or for example the sanctuary almost take a back seat, in the sense either we",
+          "cleanStart": 2093.89,
+          "cleanEnd": 2099.41,
+          "originalStart": 2159.19,
+          "originalEnd": 2164.71,
+          "turnIds": [
+            "t197"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "label": "34:59–36:06",
+      "cleanStart": 2099.41,
+      "cleanEnd": 2166.32,
+      "phrases": [
+        {
+          "id": "p70",
+          "speaker": "Cubo / Achille / Paolo",
+          "speakers": [
+            "Cubo",
+            "Achille",
+            "Paolo"
+          ],
+          "it": "Cubo: si va tutti insieme per suonare la campana e magari proprio fare queste… queste belle esperienze.\nAchille: Comunque Montella è bellissima eh, io ci ho fatto il trampoliere48 a Montella e lo sputafuoco49 anche, quando ero più ragazzo.\nCubo: Ah, grande, Achille, ah proprio, benissimo! E va bene, dai, Sonia, ci ha parlato di persone, di leggende, Paolo, che c'è questo...\nPaolo: Eh, sì!",
+          "en": "Cubo: all go together to ring the bell and maybe really do these… these beautiful experiences.\nAchille: Anyway Montella is beautiful huh—I was a stilt-walker48 in Montella and a fire-eater49 too, when I was younger.\nCubo: Ah, great, Achille, ah really, wonderful! And okay, come on, Sonia, he's talked to us about people, about legends, Paolo—there's this...\nPaolo: Oh yes!",
+          "cleanStart": 2099.41,
+          "cleanEnd": 2124.64,
+          "originalStart": 2164.71,
+          "originalEnd": 2189.94,
+          "turnIds": [
+            "t197",
+            "t198",
+            "t199",
+            "t200"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p71",
+          "speaker": "Cubo / Paolo / Achille",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Achille"
+          ],
+          "it": "Cubo: ... uno come te, un milanese, devi sapere che… che va a Napoli e chiede una pizza. A un certo punto gli arriva la pizza, gli dice: \"Ma come, nella mia pizza c'è… c'è un po' di intonaco50\" e il cameriere: \"L'avete chiesta voi la pizza della casa?\". Perché la casa, l'intonaco...\nPaolo: Mamma mia. Sonia: Sgarrupata.\nCubo: Esatto!\nPaolo: Ti preferivo cantante.\nCubo: Va bene! Ciao Achille, ciao, Paolo, ciao, Sonia, grazie.\nPaolo: Grazie, Achille, ciao, Sonia, grazie.\nCubo: Ciao. Sonia: Ciao.\nAchille: Grazie, grazie a tutti voi. Un bacio grande.",
+          "en": "Cubo: ...someone like you, a Milanese, you should know that… that he goes to Naples and orders a pizza. At a certain point the pizza arrives, he says: \"What—in my pizza there's… there's a bit of plaster50\" and the waiter: \"You asked for the house pizza yourselves?\" Because the house, the plaster...\nPaolo: Oh my. Sonia: Sgarrupata.\nCubo: Exactly!\nPaolo: I preferred you as a singer.\nCubo: All right! Bye Achille, bye Paolo, bye Sonia, thanks.\nPaolo: Thanks Achille, bye Sonia, thanks.\nCubo: Bye. Sonia: Bye.\nAchille: Thanks, thanks to all of you. A big kiss.",
+          "cleanStart": 2124.64,
+          "cleanEnd": 2160.41,
+          "originalStart": 2189.94,
+          "originalEnd": 2225.71,
+          "turnIds": [
+            "t201",
+            "t202",
+            "t203",
+            "t204",
+            "t205",
+            "t206",
+            "t207",
+            "t208"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p72",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Ciao, Forza Avellino, sempre! Napule è mille culture, Napule...\nPaolo: Mamma mia.",
+          "en": "Cubo: Bye, Forza Avellino, always! Napule è mille culture, Napule...\nPaolo: Oh my.",
+          "cleanStart": 2160.41,
+          "cleanEnd": 2166.32,
+          "originalStart": 2225.71,
+          "originalEnd": 2231.62,
+          "turnIds": [
+            "t209",
+            "t210"
+          ],
+          "turnCount": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1062 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "l-italiano-vero",
+  "showTitle": "L'italiano vero",
+  "episodeId": "137",
+  "title": "I nomi sovrabbondanti con Paola Gaiani",
+  "audioOriginal": "ep137.mp3",
+  "audioClean": "ep137_clean.m4a",
+  "durationOriginal": 1615.073,
+  "durationClean": 1550.08,
+  "adSkip": {
+    "start": 824.6,
+    "end": 889.6
+  },
+  "cardMaxSeconds": 40.0,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:26–4:59",
+      "cleanStart": 26.43,
+      "cleanEnd": 299.07,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Ciao a tutti! Ciao a tutti gli italiani veri, benvenuti nel vostro podcast! Massimo, Massimo, ci sei? Sei un po' in ritardo ultimamente.\nCubo: “Il gioco si fa duro e non si può dormire e non sappiamo più decidere se ripartire. E batte forte il cuore anche per lo stupore… Quando si chiede? Quanto si dà? Quando si ama davvero? Mistero!1”\nPaolo: Ma sai che è proprio uguale, Paolo, l'ho riconosciuto subito, ma è proprio uguale, uguale, cavoli!",
+          "en": "Paolo: Hi everyone! Hello to all you true Italians, welcome to your podcast! Massimo, Massimo, are you there? You've been a bit late lately.\nCubo: “The game gets tough and you can't sleep and we no longer know whether to start over. And the heart beats hard even with wonder… When do you ask? How much do you give? When do you truly love? Mistero!1”\nPaolo: But you know it's exactly the same, Paolo—I recognized it right away, it's exactly the same, the same, damn!",
+          "cleanStart": 26.43,
+          "cleanEnd": 63.51,
+          "originalStart": 26.43,
+          "originalEnd": 63.51,
+          "turnIds": [
+            "t0",
+            "t1",
+            "t2"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p2",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Bando alle ciance, dai, parliamo… iniziamo l'episodio oggi. Ehm...\nPaolo: Ma perché questa canzone?\nCubo: Ma questa canzone, anche perché è una canzone di Sanremo, l'episodio andrà in onda proprio durante il Festival di Sanremo e vinse il Festival nel 1987, lo vinse, lo vinse Enrico Ruggeri2. E comincio a dirti quello che mi è successo in settimana, o meglio, settimana scorsa...\nPaolo: Eh? Dimmi.",
+          "en": "Cubo: Enough chatter, come on, let's talk… let's start today's episode. Um…\nPaolo: But why this song?\nCubo: Well this song—also because it's a Sanremo song, the episode will air right during the Sanremo Festival, and he won the Festival in 1987, he won it, Enrico Ruggeri won it2. And I'll start telling you what happened to me this week—or rather, last week…\nPaolo: Huh? Tell me.",
+          "cleanStart": 63.51,
+          "cleanEnd": 92.95,
+          "originalStart": 63.51,
+          "originalEnd": 92.95,
+          "turnIds": [
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p3",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: ... ho dato un'occhiata alla trascrizione avanzata di Luca, no, e a un certo punto lui ha messo nelle… nelle note, ehm… ti ricordi che quel napoletano che avevo incontrato...\nPaolo: Sì.\nCubo: ... mi aveva detto: \"Ti si fatto ‘no bello melone\"3, riferendosi...\nPaolo: Sì.\nCubo: ... alla mia testa. Quindi lui ha messo una mia foto, ok, con a fianco un melone e ha scritto, come nella Settimana enigmistica4, “trovate le differenze”. Cosa ridi? Allora, prima di tutto, il melone è tutto rugoso e io non ce le ho le rughe e quindi lo puoi...\nPaolo: Bah!\nCubo: ... lo puoi ben vedere. E...\nPaolo:",
+          "en": "Cubo: …I took a look at Luca's advanced transcript, right, and at some point he put in the… in the notes, um… do you remember that Neapolitan guy I had met…\nPaolo: Yes.\nCubo: …he had said to me: \"Ti si fatto ‘no bello melone\"3, referring…\nPaolo: Yes.\nCubo: …to my head. So he put a photo of me, okay, with a melon next to it and wrote, like in the Settimana enigmistica4, “spot the differences.” What are you laughing at? So first of all, the melon is all wrinkled and I don't have wrinkles, so you can…\nPaolo: Bah!\nCubo: …you can clearly see that. And…\nPaolo:",
+          "cleanStart": 92.95,
+          "cleanEnd": 129.5,
+          "originalStart": 92.95,
+          "originalEnd": 129.5,
+          "turnIds": [
+            "t7",
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13",
+            "t14"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p4",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Meno male che siamo in un podcast, eh. Le rughe mai viste!\nCubo: Esatto, le rughe mai viste, esatto. E non vedrete mai, tra l'altro. E...\nPaolo: Esatto.\nCubo: ... quando l'ho visto ho tirato un urlo che sono tremate le mura di casa! E...\nPaolo: Ah, addirittura?\nCubo: Capito? E sì, un po' tremano anche quando canto. Però poi, anche lì un po' il titolo della canzone, ho detto “ma si dice sono tremate le mura di casa o i muri di casa”? E lì un po' un mistero, no?\nPaolo: Eh, non lo so, Max, non lo so proprio come si possa dire, se mura di casa o muri di casa.\nCubo: E allora,",
+          "en": "Good thing we're on a podcast, huh. Wrinkles never seen!\nCubo: Exactly, wrinkles never seen, exactly. And you never will, by the way. And…\nPaolo: Exactly.\nCubo: …when I saw it I let out a scream that shook the walls of the house! And…\nPaolo: Oh, that much?\nCubo: Got it? And yes, they shake a bit when I sing too. But then, also with the song title a bit, I said “but do you say the walls of the house trembled—le mura di casa—or i muri di casa”? And there's a bit of a mystery there, right?\nPaolo: Eh, I don't know, Max, I really don't know how you say it, whether mura di casa or muri di casa.\nCubo: So then,",
+          "cleanStart": 129.5,
+          "cleanEnd": 167.59,
+          "originalStart": 129.5,
+          "originalEnd": 167.59,
+          "turnIds": [
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19",
+            "t20",
+            "t21"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p5",
+          "speaker": "Paolo / Cubo / Paola",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Paola"
+          ],
+          "it": "cosa facciamo? Invitiamo un ospite mai visto.\nPaolo: Ma io direi, ma io direi di sì, assolutamente. Invitiamo un'ospite mai visto, vai Max.\nCubo: Allora, invitiamo un Ospite mai visto con la O maiuscola, ricordo giusto per dire, che è… che è già stata nostra ospite5, che è Paola Gaiani. Ciao, Paola e benvenuta l'Italiano vero!\nPaola: Ma ciao, Massimo, ciao, Paolo e benvenuti a tutti gli ascoltatori. Che piacere essere di nuovo qui!\nPaolo: Benvenuta, Paola.\nPaola: Grazie.\nCubo: Allora,",
+          "en": "what do we do? We invite a guest never seen before.\nPaolo: Well I'd say, I'd say yes, absolutely. Let's invite a guest never seen before—go Max.\nCubo: So, we invite a Guest never seen before with a capital G, I just mention that, who is… who has already been our guest5, who is Paola Gaiani. Hi Paola, and welcome to L'italiano vero!\nPaola: Well hi Massimo, hi Paolo, and welcome to all the listeners. What a pleasure to be here again!\nPaolo: Welcome, Paola.\nPaola: Thank you.\nCubo: So,",
+          "cleanStart": 167.59,
+          "cleanEnd": 203.08,
+          "originalStart": 167.59,
+          "originalEnd": 203.08,
+          "turnIds": [
+            "t22",
+            "t23",
+            "t24",
+            "t25",
+            "t26",
+            "t27",
+            "t28",
+            "t29",
+            "t30"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p6",
+          "speaker": "Cubo / Paola / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paola",
+            "Paolo"
+          ],
+          "it": "Paolo... Paolo: Eh! Cubo: ... ti ricordo che Paola Gaiani è un editor, un ghost writer... Paolo: Sì.\nCubo: ... una scrittrice di libri per bambini e ragazzi e ha un suo sito, che è scrittieletti.com, e una sua pagina Facebook, Paola Gaiani autrice, e quindi seguiamola6 e impariamo qualcosa anche noi, Paolo. Ma chiediamolo a lei, prima di tutto, Paola è un mistero questa...\nPaola: Ma non esistono misteri che non possano essere sciolti, caro Massimo.\nCubo: Ah, ok!\nPaola: Si dice i",
+          "en": "Paolo… Paolo: Eh! Cubo: …I remind you that Paola Gaiani is an editor, a ghost writer… Paolo: Yes.\nCubo: …a writer of books for children and young people, and she has her own site, which is scrittieletti.com, and her Facebook page, Paola Gaiani autrice, so let's follow her6 and learn something ourselves too, Paolo. But let's ask her first of all—Paola, is this a mystery…\nPaola: But there are no mysteries that can't be solved, dear Massimo.\nCubo: Ah, okay!\nPaola: You say",
+          "cleanStart": 203.08,
+          "cleanEnd": 242.54,
+          "originalStart": 203.08,
+          "originalEnd": 242.54,
+          "turnIds": [
+            "t31",
+            "t32",
+            "t33",
+            "t34",
+            "t35",
+            "t36",
+            "t37"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p7",
+          "speaker": "Paola / Paolo / Cubo",
+          "speakers": [
+            "Paola",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "muri di casa! Cubo: I muri? Ah! Paola: I muri di casa, perché le mura... Paolo: Non le mura, eh!\nPaola: ... che pure esistono, stanno invece ad indicare le fortificazioni più maestose, quelle delle città, hai presente, no? Tu poi vieni da Bergamo. Più di te chi mi... non… dovrebbe sapere queste cose, ehm, quindi eh, occhio a quando si usano le parole al genere7 del loro plurale.\nPaolo: Ah ecco.\nCubo: Ok!\nPaolo: Ecco. Ma sai, forse, Paola, si è illuso un attimo, Massimo,",
+          "en": "i muri di casa! Cubo: I muri? Ah! Paola: I muri di casa, because le mura… Paolo: Not le mura, huh!\nPaola: …which do exist too, instead refer to the more majestic fortifications, those of cities—you know what I mean, right? And you come from Bergamo. Who more than you… shouldn't… know these things, um, so uh, watch out when words change gender7 in the plural.\nPaolo: Ah, there it is.\nCubo: Okay!\nPaolo: Right. But you know, maybe, Paola, Massimo briefly imagined",
+          "cleanStart": 242.54,
+          "cleanEnd": 278.12,
+          "originalStart": 242.54,
+          "originalEnd": 278.12,
+          "turnIds": [
+            "t38",
+            "t39",
+            "t40",
+            "t41"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p8",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "di vivere veramente in una città, non in una casa, probabilmente, no.\nPaola: Ah, be’, se lui ha queste… queste velleità8, allora alzo le mani9. Se la sua casa è una reggia10...\nCubo: Eh, giusto. Eh, vedi Paolo, ma infatti io non faccio mai errori, Paolo, io intendevo quello, perché la mia casa è circondata da mura.\nPaolo: Eh",
+          "en": "he was really living in a city, not in a house, probably, no.\nPaola: Ah, well, if he has these… these pretensions8, then I throw up my hands9. If his house is a palace10…\nCubo: Eh, right. See Paolo, in fact I never make mistakes, Paolo—I meant that, because my house is surrounded by walls—mura.\nPaolo: Eh",
+          "cleanStart": 278.12,
+          "cleanEnd": 299.07,
+          "originalStart": 278.12,
+          "originalEnd": 299.07,
+          "turnIds": [
+            "t42",
+            "t43",
+            "t44"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "4:59–10:00",
+      "cleanStart": 299.07,
+      "cleanEnd": 600.31,
+      "phrases": [
+        {
+          "id": "p9",
+          "speaker": "Cubo / Paola / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paola",
+            "Paolo"
+          ],
+          "it": "Cubo: All'interno delle mura di Bergamo, ecco. E quindi, Paola, allora, ehm, cosa… cosa succede qua? È l'unica parola che può confonderci o...\nPaola: Eh no, ahimè, hai toccato un tasto un po' dolente11, perché l'esempio che hai portato tu rientra nella categoria di quei nomi che in italiano vengono definiti come nomi sovrabbondanti.\nCubo: Mamma mia, è una parola grossa\nPaola: Non è una parolaccia, eh.\nCubo: Eh no, anche perché l'episodio delle parolacce ce l'abbiamo sempre lì, pronto da fare, ma non l'abbiamo ancora fatto, però lo faremo, eh, promesso!\nPaolo: Non abbiamo ancora avuto il coraggio di farlo, Max.",
+          "en": "Cubo: Inside the walls of Bergamo, there. So, Paola, then, um, what… what's going on here? Is that the only word that can confuse us or…\nPaola: Eh no, alas, you've hit a bit of a sore spot11, because the example you brought falls into the category of those nouns that in Italian are called nomi sovrabbondanti—overabundant nouns.\nCubo: Mamma mia, that's a big word\nPaola: It's not a swear word, huh.\nCubo: Eh no—also because the swear-words episode is always sitting there ready to do, but we haven't done it yet, though we will, eh, promised!\nPaolo: We haven't had the courage to do it yet, Max.",
+          "cleanStart": 299.07,
+          "cleanEnd": 338.89,
+          "originalStart": 299.07,
+          "originalEnd": 338.89,
+          "turnIds": [
+            "t45",
+            "t46",
+            "t47",
+            "t48",
+            "t49",
+            "t50"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p10",
+          "speaker": "Cubo / Paola",
+          "speakers": [
+            "Cubo",
+            "Paola"
+          ],
+          "it": "Cubo: Ah, non è una parolaccia, ok?\nPaola: No, assolutamente, una cosa che adesso, poi, una volta che la spiegheremo, sarà alla portata di tutti12. Nel termine sovrabbondanti un po' già c'è la spiegazione, no, di questa… di questo caso grammaticale. Vuol dire che ce n'è troppo, c'è una sovrabbondanza, un'abbondanza eccessiva di qualcosa. E di che cosa c'è eccesso in questo caso? Di plurali.",
+          "en": "Cubo: Ah, it's not a swear word, okay?\nPaola: No, absolutely—something that now, once we explain it, will be within everyone's reach12. In the term sovrabbondanti there's already a bit of the explanation of this… of this grammatical case. It means there's too much of something—an overabundance, an excessive abundance. And what is there an excess of in this case? Of plurals.",
+          "cleanStart": 338.89,
+          "cleanEnd": 370.52,
+          "originalStart": 338.89,
+          "originalEnd": 370.52,
+          "turnIds": [
+            "t51",
+            "t52"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p11",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Cioè il nome, la parola che hai portato come esempio tu, eh, ha un solo singolare, “il muro”, però due\nplurali, “le mura” e “i muri”, e in questo caso i due plurali hanno anche un significato diverso, come abbiamo visto, e quindi devono essere usati in contesti differenti. Non è sempre così, perché ci sono dei nomi sovrabbondanti, un po' più facili, che hanno sì due plurali, ma uguale significato. Quindi lì ci si può sbizzarrire nello scegliere quello",
+          "en": "That is, the noun, the word you brought as an example, eh, has only one singular, “il muro,” but two\nplurals, “le mura” and “i muri,” and in this case the two plurals also have different meanings, as we've seen, so they have to be used in different contexts. It's not always like that, because there are overabundant nouns that are a bit easier, which do have two plurals but the same meaning. So there you can go wild choosing whichever",
+          "cleanStart": 370.52,
+          "cleanEnd": 408.45,
+          "originalStart": 370.52,
+          "originalEnd": 408.45,
+          "turnIds": [
+            "t52"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p12",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "che ci piace di più. Per esempio ginocchio, che fa sia “ginocchia”, che “ginocchi” o orecchio che diventa “orecchi” o “orecchie”,\nPaola: usateli tranquillamente.\nCubo: Hanno lo stesso significato al plurale.\nPaola: Però purtroppo non è sempre così.\nCubo: Ah, ok! Però, Paolo, ieri io con Paola ci siamo trovati prima, eh, per preparare l'episodio...\nPaolo: Certo.\nCubo: ... eh, mica come te che arrivi e trovi già la pappa pronta13 qua, eh!\nPaolo: Eh, sì, sì.",
+          "en": "you like better. For example ginocchio, which becomes both “ginocchia” and “ginocchi,” or orecchio which becomes “orecchi” or “orecchie,”\nPaola: use them freely.\nCubo: They have the same meaning in the plural.\nPaola: But unfortunately it's not always like that.\nCubo: Ah, okay! But Paolo, yesterday Paola and I met beforehand, eh, to prepare the episode…\nPaolo: Sure.\nCubo: …eh, not like you who show up and find the meal already cooked13 here, eh!\nPaolo: Eh, yes, yes.",
+          "cleanStart": 408.45,
+          "cleanEnd": 438.48,
+          "originalStart": 408.45,
+          "originalEnd": 438.48,
+          "turnIds": [
+            "t52",
+            "t53",
+            "t54",
+            "t55",
+            "t56",
+            "t57",
+            "t58"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p13",
+          "speaker": "Cubo / Paola / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paola",
+            "Paolo"
+          ],
+          "it": "Cubo: ... e allora lei mi ha detto che anche in inglese qualche volta capita che hanno due plurali con lo stesso significato, come “ginocchi” e “ginocchia”, giusto Paola? Tra l'altro ha chiesto l'aiuto da casa a sua figlia, che salutiamo, come si chiama sua figlia, la figlia di Paola...\nPaola: Elisa.\nCubo: ... in questo caso?\nPaola: Elisa.\nPaolo: Ciao, Elisa.\nCubo: Elisa, dov'è Elisa? Raccontaci un po' di lei.",
+          "en": "Cubo: …and then she told me that even in English sometimes they have two plurals with the same meaning, like “ginocchi” and “ginocchia,” right Paola? By the way she asked for help from home from her daughter, whom we say hi to—what's her daughter's name, Paola's daughter…\nPaola: Elisa.\nCubo: …in this case?\nPaola: Elisa.\nPaolo: Hi, Elisa.\nCubo: Elisa, where's Elisa? Tell us a bit about her.",
+          "cleanStart": 438.48,
+          "cleanEnd": 463.66,
+          "originalStart": 438.48,
+          "originalEnd": 463.66,
+          "turnIds": [
+            "t59",
+            "t60",
+            "t61",
+            "t62",
+            "t63",
+            "t64"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p14",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Sta studiando la magistrale in Lingue e Letterature straniere, è in Svezia, ha deciso di frequentarla là. E quindi ho chiesto il suo consulto, perché lei mastica piuttosto bene l'inglese, le ho chiesto se questa stranezza del… dei nomi sovrabbondanti è una prerogativa solo della nostra lingua oppure se ha dei gemelli anche in altre lingue. E lei si è ricordata un paio di parole che possono essere",
+          "en": "She's studying for her master's in Foreign Languages and Literatures, she's in Sweden, she decided to do it there. So I asked for her advice, because she speaks English pretty well—I asked her if this oddity of… overabundant nouns is unique to our language or whether it has twins in other languages too. And she remembered a couple of words that can be",
+          "cleanStart": 463.66,
+          "cleanEnd": 497.38,
+          "originalStart": 463.66,
+          "originalEnd": 497.38,
+          "turnIds": [
+            "t65"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p15",
+          "speaker": "Paola / Cubo",
+          "speakers": [
+            "Paola",
+            "Cubo"
+          ],
+          "it": "Paola: definite sovrabbondanti e sono precisamente octopus e cactus, perché queste parole hanno due plurali con lo stesso significato però eh. Io mi scuso per la pronuncia che non mi appartiene, quella inglese, però ce n'è… quello più comune che fa octopuses...\nCubo: Ok!",
+          "en": "Paola: called overabundant, and they are precisely octopus and cactus, because these words have two plurals with the same meaning though, eh. I apologize for the pronunciation which isn't mine, the English one, but there's… the more common one that makes octopuses…\nCubo: Okay!",
+          "cleanStart": 497.38,
+          "cleanEnd": 519.11,
+          "originalStart": 497.38,
+          "originalEnd": 519.11,
+          "turnIds": [
+            "t65",
+            "t66"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p16",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "... ehm, che è l'inglesizzazione del termine, e l'altro che invece fa octopi, che è lo stesso molto diffusa, e poi cactus che si comporta più o meno nello stesso modo, ehm, fa cactuses nella forma anglicizzata, chiamiamola così, oppure cacti, ehm, che richiama un… un'altra lingua dalla quale l'italiano deriva, ed è il latino, sono due termini che hanno pur essendo usati nella lingua inglese, hanno comunque una radice latina ed",
+          "en": "…um, which is the Anglicization of the term, and the other that instead makes octopi, which is also very widespread, and then cactus which behaves more or less the same way, um, makes cactuses in the Anglicized form, let's call it that, or cacti, um, which recalls a… another language Italian comes from, and that's Latin—they're two terms that, even though they're used in English, still have a Latin root and",
+          "cleanStart": 519.11,
+          "cleanEnd": 558.12,
+          "originalStart": 519.11,
+          "originalEnd": 558.12,
+          "turnIds": [
+            "t67"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p17",
+          "speaker": "Paola / Cubo",
+          "speakers": [
+            "Paola",
+            "Cubo"
+          ],
+          "it": "è quella la\nPaola: ragione per cui si sono formati due plurali, perché è un po' la storia anche che è capitata ai nostri plurali sovrabbondanti italiani, eh.\nCubo: Ok, e… e raccontacela allora, questa storia.",
+          "en": "that's the\nPaola: reason why two plurals formed, because it's a bit the same story that happened with our Italian overabundant plurals, eh.\nCubo: Okay, and… and tell us that story then.",
+          "cleanStart": 558.12,
+          "cleanEnd": 574.43,
+          "originalStart": 558.12,
+          "originalEnd": 574.43,
+          "turnIds": [
+            "t67",
+            "t68"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p18",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Questa storia fa capo a un genere che in latino esisteva, ed era il neutro, e che in italiano e nelle lingue moderne non c'è più. Noi abbiamo soltanto il genere maschile o femminile, mentre il latino aveva genere maschile, femminile e neutro. E quasi tutti questi nomi sovrabbondanti",
+          "en": "This story goes back to a gender that existed in Latin, and that was the neuter, which no longer exists in Italian and in modern languages. We only have masculine or feminine gender, while Latin had masculine, feminine, and neuter. And almost all these overabundant nouns",
+          "cleanStart": 574.43,
+          "cleanEnd": 600.31,
+          "originalStart": 574.43,
+          "originalEnd": 600.31,
+          "turnIds": [
+            "t69"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "10:00–15:00",
+      "cleanStart": 600.31,
+      "cleanEnd": 900.19,
+      "phrases": [
+        {
+          "id": "p19",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "derivano da nomi che erano neutri. Al plurale neutro latino, questi nomi uscivano… finivano, con la lettera A. Faccio",
+          "en": "come from nouns that were neuter. In the Latin neuter plural, these nouns came out… ended with the letter A. I'll give",
+          "cleanStart": 600.31,
+          "cleanEnd": 612.89,
+          "originalStart": 600.31,
+          "originalEnd": 612.89,
+          "turnIds": [
+            "t69"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p20",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "un esempio che vale per tutti: proprio il brāchĭum, no, che significa “braccio”. Ecco, il plurale di questo nome in latino faceva brachiă. Ora, l'italiano, quando si è trovato di fronte a questa parola, ha pensato, equivocando, che si trattasse di un termine femminile, perché l'uscita in A… un femminile plurale no, e allora l'ha trasformato, secondo il suo uso, in “braccia”.",
+          "en": "an example that works for all of them: precisely brāchĭum, right, which means “arm.” So, the plural of this noun in Latin was brachiă. Now Italian, when faced with this word, mistakenly thought it was a feminine term, because of the ending in A… a feminine plural, right, and so it transformed it, according to its own usage, into “braccia.”",
+          "cleanStart": 612.89,
+          "cleanEnd": 643.775,
+          "originalStart": 612.89,
+          "originalEnd": 643.775,
+          "turnIds": [
+            "t69"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p21",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Quelli che invece conoscevano bene la grammatica latina e sapevano che non era un nome femminile, ma neutro plurale, gli hanno fatto seguire la storia dei maschili, e quindi hanno introdotto il termine “bracci”, allora hanno cominciato a vivere gli uni e gli altri, hanno cominciato ad avere anche due significati differenti in certi casi e da qui s'è generata la situazione in cui ci troviamo noi oggi.",
+          "en": "Those who instead knew Latin grammar well and knew it wasn't a feminine noun but a neuter plural made it follow the pattern of masculines, and so they introduced the term “bracci”—then both forms started living side by side, they also started having two different meanings in some cases, and from that came the situation we're in today.",
+          "cleanStart": 643.775,
+          "cleanEnd": 677.63,
+          "originalStart": 643.775,
+          "originalEnd": 677.63,
+          "turnIds": [
+            "t69"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p22",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Ok! Quindi, Paolo, nomi sovrabbondanti, un solo singolare, due plurali.\nPaolo: Con significati diversi.\nCubo: Diversi, ok! Tranne per alcuni esempi, come anche quelli dell'inglese, “ginocchi” e “ginocchia” e octopus e cactus che poi invece hanno plurali uguali. Quindi...\nPaolo: Uguali.\nCubo: ... l'esempio che ha fatto Paola è il braccio dove abbiamo...\nPaolo: Singolare.\nCubo: ... il plurale “bracci” e “braccia”.",
+          "en": "Cubo: Okay! So, Paolo, overabundant nouns: one singular, two plurals.\nPaolo: With different meanings.\nCubo: Different, okay! Except for some examples, like also the English ones—“ginocchi” and “ginocchia” and octopus and cactus which instead have matching plurals. So…\nPaolo: Matching.\nCubo: …the example Paola gave is braccio where we have…\nPaolo: Singular.\nCubo: …the plurals “bracci” and “braccia.”",
+          "cleanStart": 677.63,
+          "cleanEnd": 708.2,
+          "originalStart": 677.63,
+          "originalEnd": 708.2,
+          "turnIds": [
+            "t70",
+            "t71",
+            "t72",
+            "t73",
+            "t74",
+            "t75",
+            "t76"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p23",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Allora, il nome singolare è uguale per tutti, “braccio”, da lì non si scappa14. Quando si entra nel campo dei plurali, allora abbiamo la… la versione “braccia”, le braccia, quindi femminile plurale, che indicano quelle del corpo umano. Mentre i “bracci”, maschile plurale, stanno ad indicare qualcos'altro, per esempio i bracci meccanici,",
+          "en": "So, the singular noun is the same for everyone, “braccio”—there's no escaping that14. When you get into the plurals, then we have the… the “braccia” version, le braccia, so feminine plural, which refer to those of the human body. While “bracci,” masculine plural, refer to something else—for example mechanical arms,",
+          "cleanStart": 708.2,
+          "cleanEnd": 741.51,
+          "originalStart": 708.2,
+          "originalEnd": 741.51,
+          "turnIds": [
+            "t77"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p24",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Paola: ehm, in campo industriale oppure i bracci di un fiume, no, le ramificazioni di un fiume o i bracci di mare, i bracci di una croce. Insomma, c'è una differenza tra corpo umano, se vogliamo semplificare, e tutto il resto che umano non è.\nCubo: Non è!\nPaolo: Certo.\nCubo: Mi viene in mente, Paolo, che tra l'altro anche stavolta ha scritto il suo nome con la p minuscola e quindi, secondo me lo fa un po' come senso di ribellione. Paola, sappilo.\nPaolo: Sempre, sempre!",
+          "en": "Paola: um, in the industrial field, or the arms of a river, right—the branches of a river—or arms of the sea, the arms of a cross. In short, there's a difference between the human body, if we want to simplify, and everything else that isn't human.\nCubo: It isn't!\nPaolo: Of course.\nCubo: It occurs to me, Paolo, that by the way this time too he wrote his name with a lowercase p, so I think he does it a bit as a sense of rebellion. Paola, just so you know.\nPaolo: Always, always!",
+          "cleanStart": 741.51,
+          "cleanEnd": 777.71,
+          "originalStart": 741.51,
+          "originalEnd": 777.71,
+          "turnIds": [
+            "t77",
+            "t78",
+            "t79",
+            "t80",
+            "t81"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p25",
+          "speaker": "Cubo / Paola / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paola",
+            "Paolo"
+          ],
+          "it": "Cubo: Ah, ok! Ehm...\nPaola: Sì, perché le regole sono fatte per essere infrante15.\nCubo: Infrante, ah ok, ma quando lo dicevo io a scuola non erano molto d'accordo...\nPaola: Non erano d'accordo.\nCubo: ...no! No, no, non molto. Quindi io prenderei esempio, Paolo, che lui navigando sui bracci del fiume Po16, ok, giusto, quando è arrivato a Venezia aveva le braccia rotte dalla stanchezza. Perché Paolo...\nPaolo: Bella, bella.\nCubo: ... ha fatto questo...\nPaolo: Bravo!\nCubo: Ti è piaciuto? Paolo tutti...\nPaolo: Bravissimo.",
+          "en": "Cubo: Ah, okay! Um…\nPaola: Yes, because rules are made to be broken15.\nCubo: Broken, ah okay—but when I said that at school they didn't really agree…\nPaola: They didn't agree.\nCubo: …no! No, no, not much. So I'd take as an example, Paolo, that he, navigating the arms of the Po river16, okay, right, when he got to Venice his arms were broken with tiredness. Because Paolo…\nPaolo: Nice, nice.\nCubo: …did this…\nPaolo: Well done!\nCubo: Did you like it? Paolo everyone…\nPaolo: Excellent.",
+          "cleanStart": 777.71,
+          "cleanEnd": 815.62,
+          "originalStart": 777.71,
+          "originalEnd": 815.62,
+          "turnIds": [
+            "t82",
+            "t83",
+            "t84",
+            "t85",
+            "t86",
+            "t87",
+            "t88",
+            "t89",
+            "t90",
+            "t91"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p26",
+          "speaker": "Cubo / Paola / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paola",
+            "Paolo"
+          ],
+          "it": "Cubo: ... su di te gli esempi li dovremmo fare. E quindi la differenza, i bracci del fiume… è arrivato e aveva le braccia rotte perché, va be’, poi l'età è quella che è,\nCubo: comunque. E altri esempi?\nPaola: Eh, Paolo, vuoi dirne17 tu?\nPaolo: Ma mi hai talmente solleticato che mi è venuto in mente, per esempio, osso.\nPaola: Giusto! È vero, è vero hai ragione, diventa “ossa”, le ossa al plurale...\nPaolo: Sì.",
+          "en": "Cubo: …we should make the examples about you. And so the difference—the arms of the river… he arrived and his arms were broken because, well, age is what it is,\nCubo: anyway. And other examples?\nPaola: Eh, Paolo, want to give one17?\nPaolo: Well you've tickled me so much that one came to mind—for example, osso.\nPaola: Right! It's true, it's true you're right—it becomes “ossa,” le ossa in the plural…\nPaolo: Yes.",
+          "cleanStart": 815.62,
+          "cleanEnd": 843.71,
+          "originalStart": 815.62,
+          "originalEnd": 908.71,
+          "turnIds": [
+            "t92",
+            "t92",
+            "t93",
+            "t94",
+            "t95",
+            "t96"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p27",
+          "speaker": "Paola / Paolo / Cubo",
+          "speakers": [
+            "Paola",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paola: ... quando sta ad indicare le ossa dello scheletro umano, ok? Però se tu devi lanciare l'osso al cane e gliene devi lanciare due, non puoi lanciare le ossa. Guardatene bene18, eh, gli devi lanciare gli “ossi”.\nPaolo: Gli ossi, ma pensa.\nPaola: Quindi usare la versione maschile plurale...\nPaolo: Certo.\nPaola: ... con davanti l'articolo gli.\nCubo: Mi viene anche qua un esempio ancora sempre su Paolo, no che...\nPaolo: Vai.\nCubo: Che si allena e alla fine, ha questo un po' in senso figurato, ha le ossa rotte.\nPaola: Esatto.",
+          "en": "Paola: …when it refers to the bones of the human skeleton, okay? But if you have to throw the bone to the dog and you have to throw him two, you can't throw le ossa. Watch out carefully18, eh—you have to throw him gli “ossi.”\nPaolo: Gli ossi—just think.\nPaola: So use the masculine plural version…\nPaolo: Of course.\nPaola: …with the article gli in front.\nCubo: Another example about Paolo comes to mind here too, that…\nPaolo: Go on.\nCubo: That he trains and in the end—this is a bit figurative—he has broken bones, ha le ossa rotte.\nPaola: Exactly.",
+          "cleanStart": 843.71,
+          "cleanEnd": 879.82,
+          "originalStart": 908.71,
+          "originalEnd": 944.82,
+          "turnIds": [
+            "t97",
+            "t98",
+            "t99",
+            "t100",
+            "t101",
+            "t102",
+            "t103",
+            "t104",
+            "t105"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p28",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: E poi, va be’, poi mi viene sempre anche il singolare ti romperei l'osso del collo volentieri tutte le volte che arrivi col… col volume del microfono sballato, questo al singolare però, ecco, quindi.\nPaolo: Ce n'è uno solo, Max, in questo caso del collo.\nCubo: Be’ alla fine per i nostri ascoltatori stranieri è",
+          "en": "Cubo: And then, well, then I also always get the singular—I'd break your neck bone gladly every time you arrive with… with the mic volume all wrong—that's the singular though, there.\nPaolo: There's only one, Max, in this case—of the neck.\nCubo: Well in the end for our foreign listeners it's",
+          "cleanStart": 879.82,
+          "cleanEnd": 900.19,
+          "originalStart": 944.82,
+          "originalEnd": 965.19,
+          "turnIds": [
+            "t106",
+            "t107",
+            "t108"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "15:00–20:02",
+      "cleanStart": 900.19,
+      "cleanEnd": 1201.91,
+      "phrases": [
+        {
+          "id": "p29",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: bello sapere, secondo me, se la possono spendere al bar19, dici “io so cosa sono i nomi sovrabbondanti”, anche noi italiani adesso.\nPaolo: Infatti.\nCubo: E va bene, io andrei avanti con un'altra parola, la dico io, tra l'altro ieri...\nPaolo: Vai.\nCubo: ... mentre io e Paola preparavamo l'episodio, per questa parola ci è venuta in mente tua figlia, Paolo, il corno, il corno, perché...\nPaolo: E come mai?\nCubo: Come mai, Paola, spiegaci allora il significato che può avere al plurale “corno”.",
+          "en": "Cubo: nice to know, I think, if they can drop it at the bar19—you say “I know what overabundant nouns are”—even we Italians now.\nPaolo: Indeed.\nCubo: And okay, I'd move on to another word—I'll say it—by the way yesterday…\nPaolo: Go on.\nCubo: …while Paola and I were preparing the episode, for this word we thought of your daughter, Paolo—il corno, the horn, because…\nPaolo: And how come?\nCubo: How come, Paola—explain the meanings “corno” can have in the plural.",
+          "cleanStart": 900.19,
+          "cleanEnd": 928.96,
+          "originalStart": 965.19,
+          "originalEnd": 993.96,
+          "turnIds": [
+            "t108",
+            "t109",
+            "t110",
+            "t111",
+            "t112",
+            "t113",
+            "t114"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p30",
+          "speaker": "Paola / Cubo",
+          "speakers": [
+            "Paola",
+            "Cubo"
+          ],
+          "it": "Paola: Certo, il corno diventa le “corna”, plurale femminile, no, quando sta ad indicare quelle degli animali, le corna del cervo20, per esempio. Mentre i “corni”, maschile plurale, sta ad indicare gli strumenti musicali21, quelli a fiato, gli ottoni, no, che fanno parte del… dell'orchestra. Quindi suonare co... le corna non si può.\nCubo: Ah, ok! Fare le corna però si può...\nPaola: Fare le corna22...\nCubo: ... però quello in figurato, in senso figurato.\nPaola: ...ma questa è un'altra cosa, ha un altro significato ancora poco, poco edificante.",
+          "en": "Paola: Of course—il corno becomes le “corna,” feminine plural, right, when it refers to those of animals—a deer's antlers20, for example. While i “corni,” masculine plural, refers to the musical instruments21, the wind ones, the brass, right, that are part of the… of the orchestra. So you can't play le corna.\nCubo: Ah, okay! But you can fare le corna…\nPaola: Fare le corna22…\nCubo: …but that's figurative, in a figurative sense.\nPaola: …but that's something else—it has yet another meaning that's not very edifying.",
+          "cleanStart": 928.96,
+          "cleanEnd": 967.09,
+          "originalStart": 993.96,
+          "originalEnd": 1032.09,
+          "turnIds": [
+            "t115",
+            "t116",
+            "t117",
+            "t118",
+            "t119"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p31",
+          "speaker": "Cubo / Paola",
+          "speakers": [
+            "Cubo",
+            "Paola"
+          ],
+          "it": "Cubo: Esatto. E quindi ci era venuta in mente la figlia di Paolo perché al nostro matrimonio faremo suonare una banda...\nPaola: I corni!\nCubo: ... che suona, che suona i corni. Giusto? Paolo, ti è piaciuta questa? Che poi non c'è… non bisogna confondersi anche qua tra la figlia di Paolo e la figlia di Paola. Perché son...\nPaola: No, esatto!\nCubo: ... due cose separate, giusto, Paolo? Un attimo lì che sbagli, eh.\nPaola: Eh no, eh no.\nCubo: E bene, quindi abbiamo spiegato, le corna quelle dell'animale e i corni, gli strumenti, a questo punto.\nPaola: Esattamente.",
+          "en": "Cubo: Exactly. And so we'd thought of Paolo's daughter because at our wedding we'll have a band play…\nPaola: I corni!\nCubo: …that plays, that plays i corni. Right? Paolo, did you like that one? And then you mustn't… you mustn't get confused here either between Paolo's daughter and Paola's daughter. Because they're…\nPaola: No, exactly!\nCubo: …two separate things, right, Paolo? One slip there and you mess up, eh.\nPaola: Eh no, eh no.\nCubo: And good—so we've explained: le corna those of the animal and i corni, the instruments, at this point.\nPaola: Exactly.",
+          "cleanStart": 967.09,
+          "cleanEnd": 1000.705,
+          "originalStart": 1032.09,
+          "originalEnd": 1065.705,
+          "turnIds": [
+            "t120",
+            "t121",
+            "t122",
+            "t123",
+            "t124",
+            "t125",
+            "t126",
+            "t127"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p32",
+          "speaker": "Paolo / Paola",
+          "speakers": [
+            "Paolo",
+            "Paola"
+          ],
+          "it": "Paolo: Paola, mi verrebbe in mente anche questo, visto che ogni tanto li facciamo: il “gesto”.\nPaola: Ah, che bello! È vero, il gesto si comporta allo stesso modo. Allora il gesto vabbè che sono le indicazioni, no? Cosa diventa? Diventa i “gesti”22, quando sta ad indicare i movimenti delle mani e delle braccia. Tra l'altro, noi italiani siamo strafamosi...\nPaolo: Molto!\nPaola: ... per farne...\nPaolo: Esatto!",
+          "en": "Paolo: Paola, another one comes to mind, since we do them every so often: il “gesto.”\nPaola: Ah, how nice! It's true—gesto behaves the same way. So gesto, well those are indications, right? What does it become? It becomes i “gesti”22, when it refers to movements of the hands and arms. By the way, we Italians are world-famous…\nPaolo: Very!\nPaola: …for making…\nPaolo: Exactly!",
+          "cleanStart": 1000.705,
+          "cleanEnd": 1029.7,
+          "originalStart": 1065.705,
+          "originalEnd": 1094.7,
+          "turnIds": [
+            "t128",
+            "t129",
+            "t130",
+            "t131",
+            "t132"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p33",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Paola: ... tantissimi, no? Mentre parliamo, voi non ci vedete, ci sentite soltanto, ma io li sto facendo già anche adesso. Invece il plurale femminile diventa le “gesta” e qui entriamo nel campo dell'epica, della mitologia, perché sono le imprese eroiche dei grandi personaggi le gesta, quindi le avventure. Eh...\nCubo: Sì, be’, anche qua ci viene in aiuto il nostro Paolo...\nPaolo: Sì?\nCubo: ... Paola, eh sì, perché lui nel… due episodi fa, abbiamo raccontato le sue gesta alla maratona di New York.\nPaolo: Esatto!",
+          "en": "Paola: …tons of them, right? While we talk you can't see us, you only hear us, but I'm already doing them even now. Instead the feminine plural becomes le “gesta” and here we enter the field of epic, of mythology, because they're the heroic deeds of great figures—le gesta, so the adventures. Eh…\nCubo: Yes, well, here our Paolo comes to the rescue again…\nPaolo: Yes?\nCubo: …Paola, eh yes, because he—two episodes ago we told of his gesta at the New York marathon.\nPaolo: Exactly!",
+          "cleanStart": 1029.7,
+          "cleanEnd": 1065.87,
+          "originalStart": 1094.7,
+          "originalEnd": 1130.87,
+          "turnIds": [
+            "t133",
+            "t134",
+            "t135",
+            "t136",
+            "t137"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p34",
+          "speaker": "Cubo / Paolo / Paola",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Paola"
+          ],
+          "it": "Cubo: E poi quando è arrivato al traguardo era, era morto stecchito e faceva i gesti, avvicinava il pollice alla bocca23, come dire “datemi dell'acqua”, no, e quindi faceva dei gesti perché non riusciva più a parlare. È giusto, Paolo?\nPaolo: Certo, certo, hai… hai... hai centrato, proprio.\nCubo: La prossima parola che avevamo scritto, poi tu Paola comunque avevi fatto un articolo, giusto, su… sui nomi sovrabbondanti.\nPaola: Sì, ho fatto un post, sì, sì, sì.\nCubo: Dov'è che l'avevi fatto? Così poi lo citiamo nelle trascrizioni avanzate.",
+          "en": "Cubo: And then when he reached the finish he was, he was dead tired and he was making gestures—he brought his thumb to his mouth23, as if to say “give me water,” right, and so he was making gesti because he couldn't talk anymore. Is that right, Paolo?\nPaolo: Of course, of course—you… you… you nailed it, exactly.\nCubo: The next word we had written down—and you Paola had also written an article, right, on… on overabundant nouns.\nPaola: Yes, I did a post, yes, yes, yes.\nCubo: Where did you post it? So then we can cite it in the advanced transcripts.",
+          "cleanStart": 1065.87,
+          "cleanEnd": 1098.67,
+          "originalStart": 1130.87,
+          "originalEnd": 1163.67,
+          "turnIds": [
+            "t138",
+            "t139",
+            "t140",
+            "t141",
+            "t142"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p35",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Paola: Sì, ho fatto un post, sia su Instagram, che su Facebook, nella mia rubrica \"Due minuti di grammatica\".\nCubo: Ah bene, benissimo.\nPaola: Sì, ogni tanto, ehm, metto delle pillole24, eh, grammaticali, insomma, che riassumono le nostre, eh, stranezze linguistiche.\nCubo: Bene, bene, benissimo. E anche se avevamo detto che non si parlava di grammatica, però, dai, ogni tanto, ci vuole, Paolo.\nPaolo:",
+          "en": "Paola: Yes, I did a post, both on Instagram and on Facebook, in my column \"Due minuti di grammatica.\"\nCubo: Ah good, excellent.\nPaola: Yes, every so often, um, I put up little grammar pills24, basically, that summarize our, eh, linguistic oddities.\nCubo: Good, good, excellent. And even though we'd said we wouldn't talk about grammar, still, come on, every so often you need it, Paolo.\nPaolo:",
+          "cleanStart": 1098.67,
+          "cleanEnd": 1130.43,
+          "originalStart": 1163.67,
+          "originalEnd": 1195.43,
+          "turnIds": [
+            "t143",
+            "t144",
+            "t145",
+            "t146",
+            "t147"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p36",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Eh, qualche riferimento, ahimè, bisogna comunque farlo, così almeno da essere così… ricordiamoci, no?\nRicordiamoci da dove veniamo. Bene, quindi la prossima parola che andiamo a dire, ricordare, è il “membro”.",
+          "en": "Eh, some reference, alas, you still have to make, so at least to be like that… let's remember, right?\nLet's remember where we come from. Good—so the next word we're going to say, to recall, is il “membro.”",
+          "cleanStart": 1130.43,
+          "cleanEnd": 1146.005,
+          "originalStart": 1195.43,
+          "originalEnd": 1211.005,
+          "turnIds": [
+            "t148"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p37",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Okay, allora qui abbiamo, come negli altri casi, due plurali, i “membri” e le “membra”. I membri sono, diciamo le persone che insieme, collettivamente, costituiscono, per esempio il… il Parlamento, no? Mentre, le membra stanno ad indicare gli arti del… ancora una volta del corpo umano, quindi le braccia, le gambe sono le membra del corpo. È un modo di chiamare, diciamo, braccia e gambe un po' antico,",
+          "en": "Okay, so here we have, as in the other cases, two plurals: i “membri” and le “membra.” I membri are, let's say, the people who together, collectively, make up, for example, Parliament, right? While le membra refer to the limbs of… once again the human body—so arms and legs are le membra of the body. It's a way of calling, let's say, arms and legs that's a bit old-fashioned,",
+          "cleanStart": 1146.005,
+          "cleanEnd": 1185.21,
+          "originalStart": 1211.005,
+          "originalEnd": 1250.21,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p38",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "diciamo… diciamo così: oggigiorno\nnon sono tanti gli italiani che nel loro parlare quotidiano parlano di membra, tendono a parlare di braccia e gambe. Oh, e questo ricorda un registro linguistico",
+          "en": "let's say… let's put it this way: nowadays\nnot many Italians in everyday speech talk about membra—they tend to talk about arms and legs. Oh, and this recalls a linguistic register",
+          "cleanStart": 1185.21,
+          "cleanEnd": 1201.91,
+          "originalStart": 1250.21,
+          "originalEnd": 1266.91,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "20:02–24:56",
+      "cleanStart": 1201.91,
+      "cleanEnd": 1496.21,
+      "phrases": [
+        {
+          "id": "p39",
+          "speaker": "Paola / Cubo",
+          "speakers": [
+            "Paola",
+            "Cubo"
+          ],
+          "it": "Paola: un po' più alto, ecco, che fa pensare alla poesia, alla letteratura. Però è giusto saperlo, perché ci sono anche delle frasi, dei modi di dire, dove invece si usa ancora. Quindi, quando sentite membra, pensate\nPaola: al corpo umano e membri invece quelli del Parlamento, oppure che costituiscono una collettività, un gruppo.\nCubo: Perfetto, sì, sì, un gruppo, i membri del Consiglio di amministrazione, mi viene da dire.\nPaola: Bravissimo, bravissimo!\nCubo: Ehm, e perfetto! E, un modo di dire con le membra, ti viene in mente Paola?",
+          "en": "Paola: that's a bit higher, there—that makes you think of poetry, of literature. But it's good to know it, because there are also phrases, sayings, where it's still used. So when you hear membra, think\nPaola: of the human body, and membri instead those of Parliament, or who make up a collective, a group.\nCubo: Perfect, yes, yes—a group, the members of the board of directors, I'd say.\nPaola: Excellent, excellent!\nCubo: Um, and perfect! And a saying with le membra—does one come to mind, Paola?",
+          "cleanStart": 1201.91,
+          "cleanEnd": 1239.21,
+          "originalStart": 1266.91,
+          "originalEnd": 1304.21,
+          "turnIds": [
+            "t149",
+            "t149",
+            "t150",
+            "t151",
+            "t152"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p40",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Guarda, più che modo di dire, in realtà mi viene in mente un episodio che è il discorso famoso, antico, che l'antico romano Menenio Agrippa aveva fatto ai plebei, raccontando che la società romana doveva considerarsi un corpo unico e i vari ceti sociali, le membra di questo corpo quindi, così, come c'è la testa che erano ovviamente i patrizi, c'erano però anche le membra che erano i plebei e",
+          "en": "Look, more than a saying, what comes to mind is actually an episode—the famous ancient speech that the ancient Roman Menenius Agrippa gave to the plebeians, telling them that Roman society had to consider itself a single body and the various social classes the membra of that body—so, just as there's the head which were of course the patricians, there were also the membra which were the plebeians and",
+          "cleanStart": 1239.21,
+          "cleanEnd": 1271.5,
+          "originalStart": 1304.21,
+          "originalEnd": 1336.5,
+          "turnIds": [
+            "t153"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p41",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Paola: quindi se le membra tipo le braccia o i piedi fanno sciopero, anche la testa non va da nessuna parte, perché il corpo funziona soltanto se tutte le sue parti, cioè le membra, sono in sintonia e fanno la stessa cosa. È un famoso discorso che riportano i libri di storia, ecco, questo.\nCubo: Ebbene, allora, l'ultima che citiamo oggi qual è, Paolo?\nPaolo: Io direi, il “cervello”.\nCubo: Ah, bellissima.",
+          "en": "Paola: so if the membra—like the arms or the feet—go on strike, the head doesn't get anywhere either, because the body only works if all its parts, that is the membra, are in sync and do the same thing. It's a famous speech reported in history books, there, that one.\nCubo: Well then—the last one we cite today, which is it, Paolo?\nPaolo: I'd say il “cervello.”\nCubo: Ah, beautiful.",
+          "cleanStart": 1271.5,
+          "cleanEnd": 1304.06,
+          "originalStart": 1336.5,
+          "originalEnd": 1369.06,
+          "turnIds": [
+            "t153",
+            "t154",
+            "t155",
+            "t156"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p42",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "Ma che bello, ma che bello! Sì, il cervello diventa i “cervelli” quando sta ad indicare in senso lato, in senso generale, le persone che hanno un ingegno particolarmente spiccato, tant'è vero che c'è un modo di dire, qui in Italia, che è la fuga dei cervelli all'estero, quando cioè alcune persone che hanno appunto un… un ingegno particolare o hanno fatto degli studi o sono luminari25",
+          "en": "How nice, how nice! Yes—il cervello becomes i “cervelli” when it refers in a broad sense, in a general sense, to people who have a particularly sharp mind—so much so that there's a saying here in Italy, which is the brain drain abroad, la fuga dei cervelli, when some people who have a… a particular intellect or have studied or are luminaries25",
+          "cleanStart": 1304.06,
+          "cleanEnd": 1343.29,
+          "originalStart": 1369.06,
+          "originalEnd": 1408.29,
+          "turnIds": [
+            "t157"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p43",
+          "speaker": "Paola",
+          "speakers": [
+            "Paola"
+          ],
+          "it": "nel loro campo preferiscono andare a operare e, ehm, eh, lavorare all'estero piuttosto che… che rimanere nel nostro Paese, ecco si parla di fuga dei cervelli. Ma se io lo uso nell'altra versione, cioè parlo di… le “cervella”, ah, sto ad indicare tutt'altra cosa, le cervella indicano proprio la materia grigia26, tant'è vero che, sempre per parlare di Italia, e andare questa volta sul culinario, cioè sui piatti",
+          "en": "in their field prefer to go operate and, um, eh, work abroad rather than… than stay in our country—that's when we talk about fuga dei cervelli. But if I use it in the other version, that is I talk about… le “cervella,” ah, I'm referring to something else entirely—le cervella indicate the gray matter itself26, so much so that, still talking about Italy, and this time going culinary, that is to dishes",
+          "cleanStart": 1343.29,
+          "cleanEnd": 1377.99,
+          "originalStart": 1408.29,
+          "originalEnd": 1442.99,
+          "turnIds": [
+            "t157"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p44",
+          "speaker": "Paola / Cubo / Paolo",
+          "speakers": [
+            "Paola",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Paola: tipici, ci sono parecchie regioni in Italia dove le cervella degli animali vengono cucinati e mangiati27, anzi, sono anche un piatto delle antiche tradizioni, molto prelibato e ricercato.\nCubo: Io ricordo che mia nonna lo cucinava...\nPaola: Ecco!\nCubo: ... con piacere, “oggi mi cucino le cervella”. Paolo tu le hai mai mangiate? “E fanno bene anche”, diceva.\nPaolo: Sì, sì, sì, sì, tantissimo\nCubo: Ah, ok!\nPaola: Mentre se mangi i cervelli sei un cannibale.\nPaolo: Esatto.",
+          "en": "Paola: that are typical, there are quite a few regions in Italy where animal brains—le cervella—are cooked and eaten27; in fact they're also a dish of the old traditions, very prized and sought after.\nCubo: I remember my grandmother used to cook them…\nPaola: There!\nCubo: …with pleasure—“today I'm cooking le cervella.” Paolo have you ever eaten them? “And they're good for you too,” she used to say.\nPaolo: Yes, yes, yes, yes, a lot\nCubo: Ah, okay!\nPaola: Whereas if you eat i cervelli you're a cannibal.\nPaolo: Exactly.",
+          "cleanStart": 1377.99,
+          "cleanEnd": 1413.24,
+          "originalStart": 1442.99,
+          "originalEnd": 1478.24,
+          "turnIds": [
+            "t157",
+            "t158",
+            "t159",
+            "t160",
+            "t161",
+            "t162",
+            "t163",
+            "t164"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p45",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: E quindi ricordiamo che, quando Paolo è andato all'estero a fare la maratona, lì non c'è stata una fuga di cervelli.\nPaolo: Direi di no, direi proprio di no...\nCubo: ... ah ok, ma perché eri da solo.\nPaolo: ... non c'è stata né una fuga né… né niente. Non so neanche se c'era il cervello praticamente quando vai a fare una maratona.\nCubo: Ancora complimenti, Paolo, è tutta invidia la mia, sappilo.\nPaolo: Eh, lo so, lo so, lo so, va be’.\nCubo: Complimenti. Va bene, dai, allora...\nPaolo: Va bene.\nCubo: ... è stato, a me è piaciuto28 questo episodio...\nPaolo: Piacevole, assolutamente, simpatico.\nCubo: ... ho imparato",
+          "en": "Cubo: And so let's remember that when Paolo went abroad to do the marathon, there wasn't a brain drain there.\nPaolo: I'd say no, I'd really say no…\nCubo: …ah okay, but because you were alone.\nPaolo: …there wasn't a fuga nor… nor anything. I don't even know if there was a brain practically when you go run a marathon.\nCubo: More congratulations, Paolo—it's all envy on my part, just so you know.\nPaolo: Eh, I know, I know, I know, oh well.\nCubo: Congratulations. Okay, come on, then…\nPaolo: Okay.\nCubo: …it was—I liked28 this episode…\nPaolo: Pleasant, absolutely, fun.\nCubo: …I learned",
+          "cleanStart": 1413.24,
+          "cleanEnd": 1446.72,
+          "originalStart": 1478.24,
+          "originalEnd": 1511.72,
+          "turnIds": [
+            "t165",
+            "t166",
+            "t167",
+            "t168",
+            "t169",
+            "t170",
+            "t171",
+            "t172",
+            "t173",
+            "t174",
+            "t175"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p46",
+          "speaker": "Paolo / Paola / Cubo",
+          "speakers": [
+            "Paolo",
+            "Paola",
+            "Cubo"
+          ],
+          "it": "tante, tante cose nuove, abbiamo preso in giro Paolo e niente, dai, chiudiamo, ringraziamo Paola. Grazie.\nPaolo: Grazie, Paola, davvero come al solito.\nPaola: È stato un piacere. Grazie a voi.\nCubo: E niente, vi dicevo che arrivo sempre in ritardo, è stata anche colpa vostra, comunque...\nPaolo: E quando e perché?\nCubo: Eh sì eh, eh no, perché ogni volta anche gli amici magari come… come oggi avete detto, eh, “ci vediamo alle sei per registrare l'episodio, ci vediamo alle sei, Massimo sei e quindici29”, e io sono arrivato più tardi. Ecco, va bene.\nPaolo: Mamma mia!\nCubo: Ciao a tutti.\nPaolo: Mamma mia!\nCubo: Ciao, ciao, ciao, ciao.\nPaola: Mamma mia!",
+          "en": "lots and lots of new things, we teased Paolo, and that's it—come on, let's wrap up, let's thank Paola. Thank you.\nPaolo: Thank you, Paola, really as always.\nPaola: It was a pleasure. Thank you both.\nCubo: And that's it—I was saying I always arrive late, it was your fault too, anyway…\nPaolo: And when and why?\nCubo: Eh yes eh, eh no, because every time even friends maybe like… like today you said, eh, “see you at six to record the episode, see you at six, Massimo six fifteen29,” and I arrived later. There, okay.\nPaolo: Mamma mia!\nCubo: Bye everyone.\nPaolo: Mamma mia!\nCubo: Bye, bye, bye, bye.\nPaola: Mamma mia!",
+          "cleanStart": 1446.72,
+          "cleanEnd": 1486.11,
+          "originalStart": 1511.72,
+          "originalEnd": 1551.11,
+          "turnIds": [
+            "t176",
+            "t177",
+            "t178",
+            "t179",
+            "t180",
+            "t181",
+            "t182",
+            "t183",
+            "t184",
+            "t185"
+          ],
+          "turnCount": 10
+        },
+        {
+          "id": "p47",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "“Quando si chiede, quando si dà, come si ama davvero? Mistero.”",
+          "en": "“When do you ask, when do you give, how do you truly love? Mistero.”",
+          "cleanStart": 1486.11,
+          "cleanEnd": 1496.21,
+          "originalStart": 1551.11,
+          "originalEnd": 1561.21,
+          "turnIds": [
+            "t186"
+          ],
+          "turnCount": 1
+        }
+      ]
+    }
+  ]
+}

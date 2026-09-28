@@ -1,0 +1,1666 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "l-italiano-vero",
+  "showTitle": "L'italiano vero",
+  "episodeId": "135",
+  "title": "Un italiano vero a New York con Simona Sacrifizi",
+  "audioOriginal": "ep135.mp3",
+  "audioClean": "ep135_clean.ogg",
+  "durationOriginal": 2529.802,
+  "durationClean": 2462.694,
+  "adSkip": {
+    "start": 899.6,
+    "end": 966.7
+  },
+  "cardMaxSeconds": 40.0,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:00–4:58",
+      "cleanStart": 0.0,
+      "cleanEnd": 298.22,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "“Nun ce ne jammo in America, in America, in America, in Ame... Nun ce ne jammo in America, in America e ce stanno l'‘hot-dog’, comme so bbuone, comme so bbuone! E ce stanno ’e ‘cow-boys’, comme so bbelle, comme so bbelle! E ce stanno ’e",
+          "en": "“Nun ce ne jammo in America, in America, in America, in Ame... Nun ce ne jammo in America, in America and there are the ‘hot-dog’, comme so bbuone, comme so bbuone! And there are ’e ‘cow-boys’, comme so bbelle, comme so bbelle! And there are ’e",
+          "cleanStart": 0.0,
+          "cleanEnd": 39.72,
+          "originalStart": 0.0,
+          "originalEnd": 39.72,
+          "turnIds": [
+            "t0"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p2",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "‘drug-stores’,\nCubo: comme so bbuone, comme so bbuone!”1 Ciao a tutti gli italiani veri e ciao, Paolo.\nPaolo: Ciao, Max. ‘Mmazza2 che pronuncia che hai!\nCubo: Hai visto, i “drug stores”, è bella, hai visto che pronuncia?\nPaolo: Mamma mia!\nCubo: Ma, allora, Paolo, ascolta, sei pronto per le festività natalizie? Finalmente un po' di riposo perché ultimamente sei sempre di corsa.\nPaolo: Eh, io sì, sì, sì, sì, sì, sì. Son stato veramente di corsa, Max.\nCubo: Di corsa, ma lo dici in senso metaforico o nel vero senso della parola? Dimmi un po'!",
+          "en": "‘drug-stores’,\nCubo: comme so bbuone, comme so bbuone!”1 Hello to all the real Italians and hello, Paolo.\nPaolo: Hi, Max. ‘Mmazza2 what a pronunciation you've got!\nCubo: Did you see—the “drug stores”—it's beautiful, did you see that pronunciation?\nPaolo: Oh my!\nCubo: But so, Paolo, listen—are you ready for the Christmas holidays? Finally a bit of rest because lately you've always been rushing around.\nPaolo: Eh, yes, yes, yes, yes, yes, yes. I've really been rushing around, Max.\nCubo: Rushing—but do you mean that metaphorically or in the literal sense of the word? Tell me!",
+          "cleanStart": 39.72,
+          "cleanEnd": 79.47,
+          "originalStart": 39.72,
+          "originalEnd": 79.47,
+          "turnIds": [
+            "t0",
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p3",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: No, no, no, no, proprio in senso fisico.\nCubo: Fisico?!?\nPaolo: Sono sempre... sì, sì, sì, sì.\nCubo: Paolo, cosa hai fatto?\nPaolo: Ho fatto una maratona.\nCubo: Mamma mia, una maratona, mamma mia, Paolo!\nPaolo: Una maratona!\nCubo: Grandissimo, e che maratona hai fatto? Raccontami.\nPaolo: Ho fatto la più prestigiosa maratona del mondo.\nCubo: Cioè?\nPaolo: Max. Sono andato a New York, ho fatto la maratona di New York!\nCubo: Mamma mia, io quanto hai detto la maratona, pensavo una maratona di film... sai quando ti guardi tutte le serie tv? Invece no!\nPaolo: Esatto...\nCubo: Ah, no?\nPaolo: ...Esatto, una cosa del genere, solo che correvo.",
+          "en": "Paolo: No, no, no, no—literally physical.\nCubo: Physical?!?\nPaolo: I've been... yes, yes, yes, yes.\nCubo: Paolo, what did you do?\nPaolo: I ran a marathon.\nCubo: Oh my, a marathon, oh my, Paolo!\nPaolo: A marathon!\nCubo: Amazing—and which marathon did you run? Tell me.\nPaolo: I ran the most prestigious marathon in the world.\nCubo: Meaning?\nPaolo: Max. I went to New York—I ran the New York Marathon!\nCubo: Oh my—when you said marathon I thought a marathon of movies... you know when you binge all the TV series? But no!\nPaolo: Exactly...\nCubo: Ah, no?\nPaolo: ...Exactly, something like that—only I was running.",
+          "cleanStart": 79.47,
+          "cleanEnd": 113.49,
+          "originalStart": 79.47,
+          "originalEnd": 113.49,
+          "turnIds": [
+            "t7",
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13",
+            "t14",
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19",
+            "t20",
+            "t21"
+          ],
+          "turnCount": 15
+        },
+        {
+          "id": "p4",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Ah, che correvo. Allora vogliamo sapere tutto, Paolo. Allora, sicuramente sei andato remando3, no, in America ti sei fermato tipo nelle Azzorre, no?\nPaolo: Mi sarebbe piaciuto tantissimo andare, ma avrei dovuto partire, non so...\nCubo: Eh va be’!\nPaolo: L'anno scorso avrei dovuto partire.\nCubo: Che delusione. Io già mi ero preparato tutto sulle Azzorre.\nPaolo: No!\nCubo: Niente?\nPaolo: No, no, niente, niente.\nCubo: ... avrà fatto una pausa lì...\nPaolo: No, no!\nCubo: ... in mezzo all'oceano… niente!\nPaolo: No, no, no, no, no, no.\nCubo: E quindi di… dimmi una cosa, allora voglio sapere tutti i dettagli della maratona: come l'hai preparata…\nPaolo: Va bene, va bene.\nCubo: ... tutto, ok.\nPaolo: Va bene, va bene.\nCubo: Ma… il tempo! La prima cosa che voglio sapere quanto ci hai messo, dai, ti interessa quello, io che sono uno sportivo, mi… mi piace saperlo.",
+          "en": "Cubo: Ah, that I was running. So we want to know everything, Paolo. So, you definitely went rowing3, right—in America you stopped like in the Azores, right?\nPaolo: I would have loved to go so much, but I would have had to leave, I don't know...\nCubo: Oh well!\nPaolo: Last year I should have left.\nCubo: What a disappointment. I had already prepared everything about the Azores.\nPaolo: No!\nCubo: Nothing?\nPaolo: No, no, nothing, nothing.\nCubo: ...he must have taken a break there...\nPaolo: No, no!\nCubo: ...in the middle of the ocean… nothing!\nPaolo: No, no, no, no, no, no.\nCubo: And so… tell me something—I want to know every detail of the marathon: how you prepared for it…\nPaolo: Okay, okay.\nCubo: ...everything, okay.\nPaolo: Okay, okay.\nCubo: But… the time! The first thing I want to know is how long you took—come on, you care about that, I who am an athlete, I… I like to know.",
+          "cleanStart": 113.49,
+          "cleanEnd": 152.75,
+          "originalStart": 113.49,
+          "originalEnd": 152.75,
+          "turnIds": [
+            "t22",
+            "t23",
+            "t24",
+            "t25",
+            "t26",
+            "t27",
+            "t28",
+            "t29",
+            "t30",
+            "t31",
+            "t32",
+            "t33",
+            "t34",
+            "t35",
+            "t36",
+            "t37",
+            "t38"
+          ],
+          "turnCount": 17
+        },
+        {
+          "id": "p5",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Allora, io te lo dico, Max, il tempo, eh, io te lo dico, ma io ho corso la maratona non per...\nCubo: Eh dicono tutti così!\nPaolo: ... fare un tempo.\nCubo: Ah, ok!\nPaolo: Ma per farla tutta quanta...\nCubo: Tutta.\nPaolo: ... correndo.\nCubo: Ok.\nPaolo: Questo è stato il mio obiettivo.\nCubo: Ok!\nPaolo: E comunque ci ho messo 4 ore e 31 minuti.\nCubo: Mamma mia, fantastico, Paolo, allora ci dirai anche tutti i dettagli di dove hai tagliato4!\nPaolo: Non credo proprio, perché l'organizzazione lì a New York è talmente...\nCubo: Eh, dicono tutti… Lo so.\nPaolo: …ben fatta, che non puoi fare il furbo.",
+          "en": "Paolo: So, I'll tell you, Max, the time, eh, I'll tell you, but I ran the marathon not to...\nCubo: Eh they all say that!\nPaolo: ...post a time.\nCubo: Ah, okay!\nPaolo: But to do the whole thing...\nCubo: The whole thing.\nPaolo: ...running.\nCubo: Okay.\nPaolo: That was my goal.\nCubo: Okay!\nPaolo: And anyway it took me 4 hours and 31 minutes.\nCubo: Oh my, fantastic, Paolo—so you'll also tell us all the details of where you cut corners4!\nPaolo: I really don't think so, because the organization there in New York is so...\nCubo: Eh, they all say… I know.\nPaolo: …well done that you can't pull a fast one.",
+          "cleanStart": 152.75,
+          "cleanEnd": 187.13,
+          "originalStart": 152.75,
+          "originalEnd": 187.13,
+          "turnIds": [
+            "t39",
+            "t40",
+            "t41",
+            "t42",
+            "t43",
+            "t44",
+            "t45",
+            "t46",
+            "t47",
+            "t48",
+            "t49",
+            "t50",
+            "t51",
+            "t52",
+            "t53"
+          ],
+          "turnCount": 15
+        },
+        {
+          "id": "p6",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: Ma noi abbiamo avuto ospite qualche episodio fa una vera esperta di Stati Uniti, ok, di New York sicuramente…\nPaolo: Bene, bene.\nCubo: …e quindi io chiedo subito a lei e le do il benvenuto. Ciao, Simona Sacrifizi. Ciao e benvenuta all'Italiano vero!\nSimona: Ciao, Massimo, ciao, Paolo, ciao a tutti.\nCubo: E quindi, Simona, Paolo ti ha chiesto consigli?\nSimona: Assolutamente no.\nCubo: No, allora, qua, un attimo, Paolo, io no… non mi fido. Lasciatemi indagare, allora, Simona...\nPaolo: Sì.",
+          "en": "Cubo: But we had as a guest a few episodes ago a real expert on the United States, okay, on New York for sure…\nPaolo: Good, good.\nCubo: …and so I ask her right away and I welcome her. Hi, Simona Sacrifizi. Hi and welcome to Italiano vero!\nSimona: Hi Massimo, hi Paolo, hi everyone.\nCubo: And so, Simona, did Paolo ask you for advice?\nSimona: Absolutely not.\nCubo: No—so here, wait a second, Paolo, I don't… I don't trust this. Let me investigate—so, Simona...\nPaolo: Yes.",
+          "cleanStart": 187.13,
+          "cleanEnd": 221.05,
+          "originalStart": 187.13,
+          "originalEnd": 221.05,
+          "turnIds": [
+            "t54",
+            "t55",
+            "t56",
+            "t57",
+            "t58",
+            "t59",
+            "t60",
+            "t61"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p7",
+          "speaker": "Cubo / Simona / Paolo",
+          "speakers": [
+            "Cubo",
+            "Simona",
+            "Paolo"
+          ],
+          "it": "Cubo: ... adesso ti interrogo5. Simona Sacrifizi giuri di dire la verità, tutta la verità, nient'altro che la verità. Alza la mano destra e dica6 “lo giuro”!\nSimona: Assolutamente sì.\nCubo: Ah, ok, quindi...\nPaolo: Ma, Max, è un podcast, come fai?\nCubo: Eh no, adesso le chiedo “dove ti trovavi Simona il 2 novembre 2025?”\nSimona: Ero a New York City.\nCubo: Paolo, cioè, qua, tutto… tutti gli indizi ricadono.\nPaolo: Non ci siamo proprio incrociati, assolutamente.",
+          "en": "Cubo: ...now I'll interrogate you5. Simona Sacrifizi, do you swear to tell the truth, the whole truth, and nothing but the truth. Raise your right hand and say6 “I swear”!\nSimona: Absolutely yes.\nCubo: Ah, okay, so...\nPaolo: But Max, it's a podcast—how do you do that?\nCubo: Oh no—now I ask her “where were you, Simona, on November 2, 2025?”\nSimona: I was in New York City.\nCubo: Paolo, I mean, here, everything… all the clues fall into place.\nPaolo: We didn't cross paths at all, absolutely.",
+          "cleanStart": 221.05,
+          "cleanEnd": 251.32,
+          "originalStart": 221.05,
+          "originalEnd": 251.32,
+          "turnIds": [
+            "t62",
+            "t63",
+            "t64",
+            "t65",
+            "t66",
+            "t67",
+            "t68",
+            "t69"
+          ],
+          "turnCount": 8
+        },
+        {
+          "id": "p8",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Va be’, eh sai il sospetto rimane tutti e due lo stesso giorno a New York, vabbè. Ma dimmi una cosa, prima di tutto, allora, quanto tempo prima l'hai organizzata? Quando hai deciso? Perché questo potrebbe essere un bel proposito per un anno, correre una maratona. Io, ad esempio, non ne ho mai corse.",
+          "en": "Well, you know the suspicion remains—both of you the same day in New York, oh well. But tell me something—first of all, how far in advance did you organize it? When did you decide? Because this could be a nice New Year's resolution—running a marathon. I, for example, have never run one.",
+          "cleanStart": 251.32,
+          "cleanEnd": 271.03,
+          "originalStart": 251.32,
+          "originalEnd": 271.03,
+          "turnIds": [
+            "t70"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p9",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "Infatti, infatti, è stato un proposito: siccome correre una maratona almeno una volta nella vita bisogna farlo, affrontata, lo dico subito, Simona e Massimo, con il massimo del divertimento proprio, eh, cioè doveva essere una qualche cosa di faticoso, perché correre 4 ore e mezza è comunque faticoso, insieme a delle altre",
+          "en": "Indeed, indeed, it was a resolution: since running a marathon at least once in your life is something you have to do—faced, I'll say it right away, Simona and Massimo, with the maximum of fun itself, eh—I mean it had to be something tiring, because running 4 and a half hours is tiring anyway, together with other",
+          "cleanStart": 271.03,
+          "cleanEnd": 298.22,
+          "originalStart": 271.03,
+          "originalEnd": 298.22,
+          "turnIds": [
+            "t71"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "4:58–10:00",
+      "cleanStart": 298.22,
+      "cleanEnd": 600.05,
+      "phrases": [
+        {
+          "id": "p10",
+          "speaker": "Paolo / Cubo / Simona",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Paolo: persone, ma soprattutto cercando di divertirsi.\nCubo: Simona, digli subito qualcosa! Cioè, adesso, un italiano vero che va a fare la maratona di New York, cioè non c'entra proprio niente con7 l'Italia, eh!\nSimona: Ci sta, ci sta, ci sta. Perché voi la conoscete la vera storia della maratona di New York City?\nCubo: E no, non la conosciamo. Te, Paolo?\nPaolo: Guarda, Simona, no, non la so assolutamente.",
+          "en": "Paolo: people, but above all trying to have fun.\nCubo: Simona, tell him something right away! I mean, now, a real Italian who goes to run the New York Marathon—it has nothing to do with7 Italy, huh!\nSimona: It fits, it fits, it fits. Because do you know the real story of the New York City Marathon?\nCubo: No, we don't know it. You, Paolo?\nPaolo: Look, Simona, no, I absolutely don't know it.",
+          "cleanStart": 298.22,
+          "cleanEnd": 323.1,
+          "originalStart": 298.22,
+          "originalEnd": 323.1,
+          "turnIds": [
+            "t71",
+            "t72",
+            "t73",
+            "t74",
+            "t75"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p11",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "La Maratona di New York nasce nel 1970 dall'idea di… del presidente dei New York Road Runners che si chiamava Vincent Chiappetta, italo-americano molto quotato8 nella comunità italo-americana di New York City. Originariamente si correva solo in Central Park, poi, sei anni dopo, nel 1976, in occasione dei 200 anni degli Stati Uniti d'America – apriamo parentesi, 2026 son 250 anni, quindi chissà come sarà la prossima maratona – decise di coinvolgere tutti e cinque i distretti",
+          "en": "The New York Marathon was born in 1970 from the idea of… the president of the New York Road Runners who was called Vincent Chiappetta, an Italian-American highly regarded8 in the Italian-American community of New York City. Originally it was only run in Central Park; then, six years later, in 1976, on the occasion of the 200 years of the United States of America—open parenthesis, 2026 is 250 years, so who knows what the next marathon will be like—he decided to involve all five boroughs",
+          "cleanStart": 323.1,
+          "cleanEnd": 361.97,
+          "originalStart": 323.1,
+          "originalEnd": 361.97,
+          "turnIds": [
+            "t76"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p12",
+          "speaker": "Simona / Cubo / Paolo",
+          "speakers": [
+            "Simona",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "di New York City e quindi l'ampliò,\nSimona: facendola diventare quella che è adesso, che parte a Staten Island passa per Brooklyn, poi Queens, poi Manhattan, poi Bronx e poi Manhattan di nuovo.\nCubo: Ah, ok, bellissimo, ma… Paolo, ti sei salvato in corner9.\nPaolo: Eh, sempre!\nCubo: Ma ascolta me, ma tu… Ti faccio questa domanda perché voglio...\nPaolo: Sì.\nCubo: ... sempre controllare. Hai percorso tutti e cinque i… i quartieri?",
+          "en": "of New York City and so he expanded it,\nSimona: making it become what it is now, which starts on Staten Island, goes through Brooklyn, then Queens, then Manhattan, then the Bronx and then Manhattan again.\nCubo: Ah, okay, beautiful—but… Paolo, you saved yourself in the corner9.\nPaolo: Eh, always!\nCubo: But listen to me—but you… I ask you this because I want to...\nPaolo: Yes.\nCubo: ...always check. Did you cover all five… neighborhoods?",
+          "cleanStart": 361.97,
+          "cleanEnd": 391.29,
+          "originalStart": 361.97,
+          "originalEnd": 391.29,
+          "turnIds": [
+            "t76",
+            "t77",
+            "t78",
+            "t79",
+            "t80",
+            "t81"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p13",
+          "speaker": "Paolo / Simona / Cubo",
+          "speakers": [
+            "Paolo",
+            "Simona",
+            "Cubo"
+          ],
+          "it": "Paolo: Assolutamente sì, Max, e sono andato dove c'era il quartier generale che organizzava questo… questo tipo di evento e c'era un video che ripercorreva idealmente, in pochi minuti, ripercorreva quello che era proprio il… il percorso della maratona e quindi passava proprio nei quartieri di cui parlava prima Simona.\nSimona: Ahi, ahi, ahi, qui, qui, qui Paolo perdonami ma entra...\nPaolo: Eh sì eh!\nSimona: ... la perfettina10 che è in me, ho bisogno di bacchettarti11...\nCubo: Mamma mia Paolo...\nSimona: ... chiedo venia12.\nCubo: ... sei caduto nel tranello13.",
+          "en": "Paolo: Absolutely yes, Max, and I went where there was the headquarters that organized this… this kind of event and there was a video that ideally retraced, in a few minutes, retraced what was exactly the… the marathon course and so it went right through the neighborhoods Simona was talking about earlier.\nSimona: Uh-oh, uh-oh, uh-oh, here, here, here Paolo forgive me but here comes...\nPaolo: Oh yes!\nSimona: ...the little perfectionist10 in me—I need to tap you on the knuckles11...\nCubo: Oh my Paolo...\nSimona: ...I beg pardon12.\nCubo: ...you fell into the trap13.",
+          "cleanStart": 391.29,
+          "cleanEnd": 420.0,
+          "originalStart": 391.29,
+          "originalEnd": 420.0,
+          "turnIds": [
+            "t82",
+            "t83",
+            "t84",
+            "t85",
+            "t86",
+            "t87",
+            "t88"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p14",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "... no! C'è un tranello, però bisogna, bisogna dire che è un errore in cui incorrono molti perché noi parliamo di quartieri, in realtà i… Staten Island, Brooklyn, Bronx, Queens, Manhattan sono borough, ovvero distretti. Sono i cinque distretti di New York City. In italiano la traduzione è differente perché district in inglese americano è quartiere, quindi in realtà la traduzione di distretto è borough, quindi quelli che ha attraversato Paolo sono i cinque boroughs di New York City, che noi traduciamo con distretti. Scusatemi.",
+          "en": "...no! There is a trap, but we have to say it's a mistake many people make because we talk about neighborhoods—actually… Staten Island, Brooklyn, Bronx, Queens, Manhattan are boroughs, that is, districts. They are the five boroughs of New York City. In Italian the translation is different because district in American English is quartiere, so actually the translation of distretto is borough, so what Paolo crossed are the five boroughs of New York City, which we translate as distretti. Sorry.",
+          "cleanStart": 420.0,
+          "cleanEnd": 459.23,
+          "originalStart": 420.0,
+          "originalEnd": 459.23,
+          "turnIds": [
+            "t89"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p15",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: Tra l'altro Paolo, Simona cioè ha una competenza ma… ma davvero...\nPaolo: Ma si vede!\nCubo: ... l'altra volta quando abbiamo fatto diciamo la prova di registrazione, le ho detto che mia cugina, sai che ho due cugini americani...\nPaolo: Certo.\nCubo: ... una vive a Zurigo, una vive ancora in America, e vive in… nello Stato, in Georgia, e le ho detto che vive a Macon, che io non ho mai sentito nominare, lei mi ha almeno tirato fuori almeno dieci, come posso dire, chicche14...\nSimona: Be’, è famosa Macon.\nCubo: ... ah no famosissima, Paolo, Macon, no? E quindi, vabbè, faremo un episodio, magari su Macon, e quindi Paolo subito sei caduto nel tranello del...",
+          "en": "Cubo: By the way Paolo, Simona I mean has expertise but… but really...\nPaolo: You can tell!\nCubo: ...the other time when we did the recording test, let's say, I told her that my cousin—you know I have two American cousins...\nPaolo: Of course.\nCubo: ...one lives in Zurich, one still lives in America, and she lives in… in the State, in Georgia, and I told her she lives in Macon, which I'd never heard of, and she at least pulled out at least ten, how can I put it, tidbits14...\nSimona: Well, Macon is famous.\nCubo: ...ah no famous famous, Paolo, Macon, right? And so, oh well, we'll do an episode maybe on Macon, and so Paolo you immediately fell into the trap of the...",
+          "cleanStart": 459.23,
+          "cleanEnd": 499.03,
+          "originalStart": 459.23,
+          "originalEnd": 499.03,
+          "turnIds": [
+            "t90",
+            "t91",
+            "t92",
+            "t93",
+            "t94",
+            "t95",
+            "t96"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p16",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Eh, sì, sì, sì, è vero, è vero, è...\nCubo: Ma quanti mesi prima ti sei iscritto? Diciamo così.\nPaolo: Allora, quella è stata la cosa più, se vuoi, più facile, per quanto mi riguarda, perché, ehm, ti affidi praticamente a una… a un'agenzia che è...\nCubo: Ok.\nPaolo: ... specializzata in maratone.\nCubo: Ah!",
+          "en": "Paolo: Oh yes, yes, yes, it's true, it's true, it's...\nCubo: But how many months ahead did you register? Let's put it that way.\nPaolo: So, that was the easiest thing, if you will, for me, because, uh, you basically rely on a… an agency that is...\nCubo: Okay.\nPaolo: ...specialized in marathons.\nCubo: Ah!",
+          "cleanStart": 499.03,
+          "cleanEnd": 522.84,
+          "originalStart": 499.03,
+          "originalEnd": 522.84,
+          "turnIds": [
+            "t97",
+            "t98",
+            "t99",
+            "t100",
+            "t101",
+            "t102"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p17",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Già a ottobre del 202415 aveva già i nostri nominativi, pronti, via, per partire con tutti gli aspetti di carattere burocratico, e poi invece per gli aspetti, gli altri aspetti quelli più importanti, se vuoi, cioè quelli fisici, anche lì da gennaio, febbraio si inizia, inizi ad allenarti piano, piano.\nCubo: Ah! Da febbraio hai cominciato, ma quindi...\nPaolo: Eh, sì!\nCubo: ... prima di febbraio quanti chilometri correvi?\nPaolo: Prima di iniziare, io correvo, non so, un paio di g… di volte alla settimana.",
+          "en": "Paolo: Already in October 202415 they already had our names ready to go for all the bureaucratic aspects, and then for the other aspects, the more important ones if you will, that is the physical ones, there too from January, February you start—you start training little by little.\nCubo: Ah! From February you started, so...\nPaolo: Oh yes!\nCubo: ...before February how many kilometers were you running?\nPaolo: Before starting, I was running, I don't know, a couple of t… times a week.",
+          "cleanStart": 522.84,
+          "cleanEnd": 562.77,
+          "originalStart": 522.84,
+          "originalEnd": 562.77,
+          "turnIds": [
+            "t103",
+            "t104",
+            "t105",
+            "t106",
+            "t107"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p18",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: Quanti chilometri faceva ogni volta?\nPaolo: Sono dieci chilometri per ogni uscita...\nCubo: Ah!\nPaolo: ... circa, un'oretta, circa.\nCubo: Ma quindi l'hai preparata in undici mesi, dieci mesi?\nPaolo: Eh, sì! Ci vogliono dieci mesi, dieci mesi tutti quanti. Poi invece seriamente, perché quello che ti premia questa avventura qua è la continuità, tu devi correre praticamente tutti i giorni e ti riposi, non so, corri cinque giorni e ti riposi due giorni.\nCubo: Ok, come ci suggeriva un nostro ospite mai visto, \"senza fretta, ma senza sosta\"16, anche quando si impara una lingua.",
+          "en": "Cubo: How many kilometers each time?\nPaolo: It's ten kilometers per outing...\nCubo: Ah!\nPaolo: ...about, about an hour.\nCubo: So you prepared it in eleven months, ten months?\nPaolo: Oh yes! It takes ten months, a full ten months. Then seriously, because what rewards you in this adventure is continuity—you have to run basically every day and you rest, I don't know, you run five days and rest two days.\nCubo: Okay, as a guest of ours we never met suggested, \"without hurry, but without stopping\"16, also when learning a language.",
+          "cleanStart": 562.77,
+          "cleanEnd": 600.05,
+          "originalStart": 562.77,
+          "originalEnd": 600.05,
+          "turnIds": [
+            "t108",
+            "t109",
+            "t110",
+            "t111",
+            "t112",
+            "t113",
+            "t114"
+          ],
+          "turnCount": 7
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "10:00–15:00",
+      "cleanStart": 600.05,
+      "cleanEnd": 899.73,
+      "phrases": [
+        {
+          "id": "p19",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Quindi non ti devi mai fermare perché il tuo corpo deve rimettersi in sesto, infatti i primi mesi sono duretti perché poi bisogna decidere, no? Perché tu cominci a correre a febbraio, febbraio è ancora... quando vai a correre? Alla mattina o corri alla sera? E io ho preso la decisione di correre tutti i giorni alla mattina e quindi la mattina ci si svegliava alle 05:30 e si andava a correre.\nCubo: Mamma mia, Paolo. E dimmi un po' quanto è costato iscriverti, se posso, il tutto?",
+          "en": "Paolo: So you must never stop because your body has to get back in shape—in fact the first months are pretty tough because then you have to decide, right? Because you start running in February—February is still... when do you go run? In the morning or do you run in the evening? And I made the decision to run every day in the morning and so in the morning we'd wake up at 5:30 and go run.\nCubo: Oh my, Paolo. And tell me a bit how much it cost to register, if I may—the whole thing?",
+          "cleanStart": 600.05,
+          "cleanEnd": 633.98,
+          "originalStart": 600.05,
+          "originalEnd": 633.98,
+          "turnIds": [
+            "t115",
+            "t116"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p20",
+          "speaker": "Paolo / Cubo / Simona",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Paolo: Sì, tutta quanta la… la… la… l'avventura sarà costata sui 2.500€, tutta quanta l'avventura tra il viaggio, la permanenza.\nCubo: Il pettorale17.\nPaolo: L'iscrizione, il pettorale e… e il cibo, ecco.\nSimona: È un ottimo prezzo, posso dire, in base all'esperienza, alla mia personale esperienza.\nPaolo: Esatto! Anche perché New York, Simona, confermami, non è America, innanzitutto...\nSimona: No, esatto!",
+          "en": "Paolo: Yes, the whole… the… the… adventure must have cost around €2,500, the whole adventure between the trip, the stay.\nCubo: The race bib17.\nPaolo: The registration, the bib and… and the food, that's it.\nSimona: That's an excellent price, I can say, based on experience, my personal experience.\nPaolo: Exactly! Also because New York, Simona, confirm for me, is not America, first of all...\nSimona: No, exactly!",
+          "cleanStart": 633.98,
+          "cleanEnd": 663.53,
+          "originalStart": 633.98,
+          "originalEnd": 663.53,
+          "turnIds": [
+            "t117",
+            "t118",
+            "t119",
+            "t120",
+            "t121",
+            "t122"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p21",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "... diciamo così, non è America, ma è veramente, su alcune cose, per esempio, semplicemente il fatto dell'alimentazione, non riesci a mangiare con pochi… con pochi dollari, ecco.",
+          "en": "...let's put it that way, it's not America, but it really is, on some things—for example, simply the matter of food, you can't eat on few… few dollars, that's it.",
+          "cleanStart": 663.53,
+          "cleanEnd": 677.41,
+          "originalStart": 663.53,
+          "originalEnd": 677.41,
+          "turnIds": [
+            "t123"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p22",
+          "speaker": "Simona / Cubo / Paolo",
+          "speakers": [
+            "Simona",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Simona: Sì, New York non è America, è mondo e infatti tutti quelli che dicono “Sono stato negli Stati Uniti, sono stato a New York”, a me vien da dire “Non hai visto molto degli Stati Uniti”. E riguardo ai costi, io ci vado 2 o 3 volte l'anno e posso dire che di volta in volta è un continuo aumentare dei costi: sia dei servizi, che delle esperienze, che del cibo; soprattutto negli ultimi anni abbiamo notato questa cosa.\nCubo: E quindi, Paolo, dimmi un po', tipo un caffè quanto lo pagavi in un posto, in uno Starbucks, non lo so...\nPaolo: In uno Starbucks?\nCubo: ... chiederò a Simona dove bere un buon caffè.\nSimona: No!",
+          "en": "Simona: Yes, New York isn't America, it's the world, and in fact everyone who says “I've been to the United States, I've been to New York”—I feel like saying “You haven't seen much of the United States.” And regarding costs, I go 2 or 3 times a year and I can say that time after time costs keep rising: both services, and experiences, and food; especially in recent years we've noticed this.\nCubo: And so, Paolo, tell me a bit—like a coffee how much did you pay somewhere, at a Starbucks, I don't know...\nPaolo: At a Starbucks?\nCubo: ...I'll ask Simona where to drink a good coffee.\nSimona: No!",
+          "cleanStart": 677.41,
+          "cleanEnd": 717.31,
+          "originalStart": 677.41,
+          "originalEnd": 717.31,
+          "turnIds": [
+            "t124",
+            "t125",
+            "t126",
+            "t127",
+            "t128"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p23",
+          "speaker": "Paolo / Simona / Cubo",
+          "speakers": [
+            "Paolo",
+            "Simona",
+            "Cubo"
+          ],
+          "it": "Paolo: Non è che abbia bevuto12 dei buoni caffè da Starbucks, almeno lì, negli Stati Uniti. Sono migliori gli Starbucks che ci sono qua Milano, devo dire.\nSimona: Allora, sfatiamo il mito di Starbucks negli Stati Uniti: fa tante cose gustose, gradevoli, e… ma non fa… non fa un buon caffè espresso, Starbucks...\nCubo: Un buon caffè.\nSimona: ... e te lo fa pagare tantissimo, tra l'altro.\nPaolo: Esatto.\nCubo: Ah, sì?\nPaolo: Un po' deludente.\nCubo: Quanto costa, Simona?\nSimona: Ah, va… va in una finestra dai 4 ai 6 dollari a seconda...\nCubo: Ah!\nSimona: …perché poi varia, non tutti hanno lo stesso prezzo, varia molto.",
+          "en": "Paolo: It's not that I drank12 any good coffees at Starbucks, at least there, in the United States. The Starbucks here in Milan are better, I have to say.\nSimona: So, let's bust the Starbucks myth in the United States: it does lots of tasty, pleasant things, and… but it doesn't… it doesn't make a good espresso, Starbucks...\nCubo: A good coffee.\nSimona: ...and it charges you a fortune for it, by the way.\nPaolo: Exactly.\nCubo: Ah, yes?\nPaolo: A bit disappointing.\nCubo: How much does it cost, Simona?\nSimona: Ah, it… it falls in a window from 4 to 6 dollars depending...\nCubo: Ah!\nSimona: …because then it varies—not everyone has the same price, it varies a lot.",
+          "cleanStart": 717.31,
+          "cleanEnd": 749.23,
+          "originalStart": 717.31,
+          "originalEnd": 749.23,
+          "turnIds": [
+            "t129",
+            "t130",
+            "t131",
+            "t132",
+            "t133",
+            "t134",
+            "t135",
+            "t136",
+            "t137",
+            "t138",
+            "t139"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p24",
+          "speaker": "Cubo / Simona",
+          "speakers": [
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Cubo: Ah, ok! Paolo, ma, e allora, ma a proposito di caffè, io saluterei i nostri patron. Il nostro caffè costa un po' meno, anzi potrebbe essere un nuovo proposito, dai, la butto lì per una volta, diventare nostri patron, magari per un anno. Dodici caffè e invitiamo, dai, tutti gli ascoltatori quelli che… che… che hanno voglia di offrirci un caffè economico, ecco.\nSimona: Sì, dai!",
+          "en": "Cubo: Ah, okay! Paolo, but, so, speaking of coffee, I'd greet our patrons. Our coffee costs a bit less—in fact it could be a new resolution, come on, I'll throw it out there for once—become our patrons, maybe for a year. Twelve coffees and we invite, come on, all the listeners who… who… who feel like treating us to an affordable coffee, that's it.\nSimona: Yes, come on!",
+          "cleanStart": 749.23,
+          "cleanEnd": 775.06,
+          "originalStart": 749.23,
+          "originalEnd": 775.06,
+          "turnIds": [
+            "t140",
+            "t141"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p25",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: ... il prossimo anno. Quindi, io, Paolo, saluto Edmar, che ci offre un cappuccino, Richard ci offre addirittura una bottiglia di prosecco che a questo punto stappiamo19...\nPaolo: Ma ciao, Richard!\nCubo: ... a fine anno.\nPaolo: Grazie, grazie davvero per il prosecco, assolutamente.\nCubo: E poi Sarah, che ci offre un cappuccino per un anno, e poi, Paolo, vai avanti tu con i caffè.\nPaolo: Jean-Marie, che ci offre un caffè, e poi c'è Richard anche, che ci offre un caffè, entrambi per un anno. Grazie, Jean Marie, grazie, Richard.",
+          "en": "Cubo: ...next year. So, I, Paolo, greet Edmar, who treats us to a cappuccino, Richard even treats us to a bottle of prosecco that at this point we uncork19...\nPaolo: Well hello, Richard!\nCubo: ...at year's end.\nPaolo: Thanks, thanks really for the prosecco, absolutely.\nCubo: And then Sarah, who treats us to a cappuccino for a year, and then, Paolo, you go on with the coffees.\nPaolo: Jean-Marie, who treats us to a coffee, and then there's Richard too, who treats us to a coffee, both for a year. Thanks, Jean Marie, thanks, Richard.",
+          "cleanStart": 775.06,
+          "cleanEnd": 809.16,
+          "originalStart": 775.06,
+          "originalEnd": 809.16,
+          "turnIds": [
+            "t142",
+            "t143",
+            "t144",
+            "t145",
+            "t146",
+            "t147"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p26",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "E grazie davvero, e mi raccomando, alla fine dell'episodio, l'ultimo dell'anno non andate via che ci sono i saluti finali, ecco, questo a cui… a cui teniamo molto20. Allora Paolo, eri agitato la notte prima degli esami21, la notte prima della maratona?",
+          "en": "And thank you so much, and please, at the end of the episode—the last of the year—don't leave, there are the final greetings, that's it, this thing we… we care about a lot20. So Paolo, were you nervous the night before the exams21, the night before the marathon?",
+          "cleanStart": 809.16,
+          "cleanEnd": 826.51,
+          "originalStart": 809.16,
+          "originalEnd": 826.51,
+          "turnIds": [
+            "t148"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p27",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "La notte prima degli esami? Devo dirti la verità, assolutamente no, anche perché è stata fatta con delle altre persone, degli altri amici, che poi sono diventati da amici, fratelli, perché questa esperienza naturalmente ti… ti cementa ulteriormente, per cui, nuovamente, fatta con divertimento, non c'era una ansia da prestazione, assolutamente, l'obiettivo era quello di correre dall'inizio alla fine. Ci avessimo messo un'ora,",
+          "en": "The night before the exams? I have to tell you the truth—absolutely not, also because it was done with other people, other friends, who then went from friends to brothers, because this experience naturally… further cements you, so again, done with fun, there was no performance anxiety at all—the goal was to run from start to finish. Whether we'd taken an hour,",
+          "cleanStart": 826.51,
+          "cleanEnd": 862.78,
+          "originalStart": 826.51,
+          "originalEnd": 862.78,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p28",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "un giorno, un anno non aveva nessuna importanza, l'importante è che tutti quanti portassimo la nostra carcassa22 dall'inizio alla fine della… del… dell'avventura. E siccome questo è avvenuto, più o meno, ogni tanto ci siamo persi perché c'era una quantità di persone infinita, è impossibile stare vicini l'uno agli altri perché… pur essendo le distanze, ma soprattutto gli spazi enormi, ci si perde, poi ci si ritrova, poi ci si riperde. Quindi è anche bellissimo, insomma.",
+          "en": "a day, a year didn't matter at all—the important thing was that all of us bring our carcass22 from the start to the end of the… the… adventure. And since that happened, more or less—every so often we lost each other because there was an infinite number of people, it's impossible to stay close to one another because… even though the distances, but above all the spaces are enormous, you get lost, then you find each other again, then you get lost again. So it's also beautiful, basically.",
+          "cleanStart": 862.78,
+          "cleanEnd": 899.73,
+          "originalStart": 862.78,
+          "originalEnd": 966.83,
+          "turnIds": [
+            "t149"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "15:00–20:00",
+      "cleanStart": 899.73,
+      "cleanEnd": 1200.35,
+      "phrases": [
+        {
+          "id": "p29",
+          "speaker": "Cubo / Paolo",
+          "speakers": [
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "Cubo: E confermo che veramente ci si perde perché, l'avevamo già raccontato, credo, in un almanacco23, ehm, ho fatto il volontario due volte io alla maratona di New York, al 21º miglio, poi chiederò a Simona dove si trova? Mi ricordo che era...\nPaolo: Quasi alla fine, insomma.",
+          "en": "Cubo: And I confirm that you really do get lost because—we'd already told it, I think, in an almanacco23—uh, I volunteered twice myself at the New York Marathon, at mile 21, then I'll ask Simona where that is? I remember it was...\nPaolo: Almost at the end, basically.",
+          "cleanStart": 899.73,
+          "cleanEnd": 917.12,
+          "originalStart": 966.83,
+          "originalEnd": 984.22,
+          "turnIds": [
+            "t150",
+            "t151"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p30",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: ... tra due… esatto! E, perché ero andato a fare il volontario? Perché alcuni parenti del sud la correvano, ok, allora, pensa tu che comunque io li ho aspettati, loro mi messaggiavano, forse anche per sapere dov'erano, ma poi alla fine non son riuscito a dargli il bicchiere d'acqua perché no… non li ho visti, tanta la gente che c'era. Cioè loro sapevano che ero al 21º miglio ma alla fine non mi ha… mi hanno visto nella… nella ressa24 e quindi non son riuscito a salutarli. Gli volevo dare la… la… l'acqua con la bomba… come si dice.\nPaolo: Sì.\nCubo: E…\nPaolo: La bombetta25.\nCubo: E, Simona, volessimo",
+          "en": "Cubo: ...between two… exactly! And why had I gone to volunteer? Because some relatives from the South were running it, okay—so, imagine that anyway I waited for them, they were messaging me, maybe also to know where they were, but in the end I couldn't give them the glass of water because I… I didn't see them, there were so many people. I mean they knew I was at mile 21 but in the end they didn't… didn't see me in the… the crush24 and so I couldn't say hello. I wanted to give them the… the… the water with the bomb… how do you say.\nPaolo: Yes.\nCubo: And…\nPaolo: The little bomb25.\nCubo: And, Simona, if we wanted",
+          "cleanStart": 917.12,
+          "cleanEnd": 955.2,
+          "originalStart": 984.22,
+          "originalEnd": 1022.3,
+          "turnIds": [
+            "t152",
+            "t153",
+            "t154",
+            "t155",
+            "t156",
+            "t157",
+            "t158"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p31",
+          "speaker": "Simona / Cubo",
+          "speakers": [
+            "Simona",
+            "Cubo"
+          ],
+          "it": "rilassarci26 la sera prima dove andiamo, a Times Square, no?! Simona: No! Cubo: La sera prima. dicci un po'.\nSimona: No, secondo me dal pomeriggio prima, cioè un'idea carina, anche per… per... perché in quel periodo a New York è molto frequentata perché è appena finito Halloween e quindi prende anche un po' di… il turismo dell'Halloween, quindi io fuggirei un attimino da Manhattan, prenderei il Path Train che in cinque fermate vi porta a Hoboken, New Jersey.\nCubo: Il Path Train?\nSimona: Il Path Train esatto!\nCubo: Ah, ok!\nSimona: Che sarebbe del New Jersey Transit è un'altra linea che parte da Penn Station, più o meno...\nCubo: Ok!",
+          "en": "to unwind26 the evening before where do we go—to Times Square, right?! Simona: No! Cubo: The evening before. tell us a bit.\nSimona: No, in my view from the afternoon before—I mean a nice idea, also for… for... because in that period New York is very crowded because Halloween has just ended and so it also picks up a bit of… Halloween tourism, so I'd flee Manhattan for a moment, I'd take the Path Train which in five stops takes you to Hoboken, New Jersey.\nCubo: The Path Train?\nSimona: The Path Train exactly!\nCubo: Ah, okay!\nSimona: Which would be New Jersey Transit—it's another line that leaves from Penn Station, more or less...\nCubo: Okay!",
+          "cleanStart": 955.2,
+          "cleanEnd": 990.52,
+          "originalStart": 1022.3,
+          "originalEnd": 1057.62,
+          "turnIds": [
+            "t159",
+            "t160",
+            "t161",
+            "t162",
+            "t163",
+            "t164"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p32",
+          "speaker": "Simona / Cubo",
+          "speakers": [
+            "Simona",
+            "Cubo"
+          ],
+          "it": "Simona: ... e in cinque fermate si arriva a New Jersey, ovvero dall'altra parte dell'Hudson River, Hoboken e c'è una passeggiata meravigliosa fino al Frank Sinatra Park, perché Frank Sinatra è nato lì.\nCubo: Ah!",
+          "en": "Simona: ...and in five stops you arrive in New Jersey, that is on the other side of the Hudson River, Hoboken, and there's a wonderful walk to Frank Sinatra Park, because Frank Sinatra was born there.\nCubo: Ah!",
+          "cleanStart": 990.52,
+          "cleanEnd": 1003.89,
+          "originalStart": 1057.62,
+          "originalEnd": 1070.99,
+          "turnIds": [
+            "t165",
+            "t166"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p33",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "E c'è questa… questa visione dello skyline di Manhattan dall'altra parte che è molto inconsueta, insolita rispetto all'immagine che noi abbiamo dalle fotografie e dai video e ci sono dei locali molto carini, delle librerie indipendenti e… e tra l'altro, per chi fosse appassionato del genere, c'è anche il… lo shop originale del famoso Buddy Valastro, \"il boss delle torte27\". Quindi è un… è un modo per rilassarsi, far due passi e mangiare una slice of pizza, e godersi New York senza la folla dei turisti di New York.",
+          "en": "And there's this… this view of the Manhattan skyline from the other side that's very unusual, uncommon compared to the image we have from photographs and videos, and there are very nice places, independent bookstores and… and by the way, for anyone into that sort of thing, there's also the… the original shop of the famous Buddy Valastro, \"the cake boss27.\" So it's a… a way to relax, take a walk and eat a slice of pizza, and enjoy New York without the New York tourist crowds.",
+          "cleanStart": 1003.89,
+          "cleanEnd": 1042.17,
+          "originalStart": 1070.99,
+          "originalEnd": 1109.27,
+          "turnIds": [
+            "t167"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p34",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: Benissimo, Paolo. Questi sono i consigli che ci piacciono qua, da americana vera, direi, eh.\nPaolo: Eh, sì.\nCubo: Bene! Così la prossima volta, Paolo, evita di andare sempre da McDonald a mangiare, dai, Paolo, cambia un po'!\nPaolo: Ma in realtà non siam… non siamo andati da McDonald.\nCubo: No?\nPaolo: No! Devo dirti la verità, no, assolutamente. Siamo andati da Five Guys...\nCubo: Ah, ok.\nPaolo: ... siamo andati, dove abbiamo scoperto che le patatine non te ne danno un… come dire un sacchettino, ma te ne danno un cofano, praticamente...\nSimona: Eh, sì! Ah, ok!",
+          "en": "Cubo: Perfect, Paolo. These are the tips we like here, from a real American, I'd say, huh.\nPaolo: Oh yes.\nCubo: Good! So next time, Paolo, avoid always going to McDonald's to eat, come on, Paolo, change it up a bit!\nPaolo: But actually we didn't… we didn't go to McDonald's.\nCubo: No?\nPaolo: No! I have to tell you the truth—no, absolutely. We went to Five Guys...\nCubo: Ah, okay.\nPaolo: ...we went, where we discovered that the fries—they don't give you a… how to put it a little bag, they give you a trunk, basically...\nSimona: Oh yes! Ah, okay!",
+          "cleanStart": 1042.17,
+          "cleanEnd": 1081.11,
+          "originalStart": 1109.27,
+          "originalEnd": 1148.21,
+          "turnIds": [
+            "t168",
+            "t169",
+            "t170",
+            "t171",
+            "t172",
+            "t173",
+            "t174",
+            "t175",
+            "t176"
+          ],
+          "turnCount": 9
+        },
+        {
+          "id": "p35",
+          "speaker": "Paolo / Simona",
+          "speakers": [
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Paolo: ... un cofano di patatine28! Cioè una roba… ecco anche qua, Simona, e ti assicuro che c'erano delle porzioni, ci arrivavano delle porzioni che erano veramente difficili anche da consumare delle volte.\nSimona: Eh, lo so! C'è un posto che io consiglio sempre, che questa volta è a Manhattan, però è poco frequentato dai turisti, fortunatamente ancora molti local, che si chiama Chicca, proprio Chicca lo usiamo molto anche da consigliare per gli itinerari, perché per chi vuole fare un'esperienza di vero diner americano è l’Andrews New York City Diner che si trova alle spalle di Macy's e… anni 50 e così è rimasto.",
+          "en": "Paolo: ...a trunk of fries28! I mean something… here too, Simona, and I assure you there were portions—portions that arrived that were really hard even to finish sometimes.\nSimona: Oh, I know! There's a place I always recommend, which this time is in Manhattan, but it's not much frequented by tourists—fortunately still many locals—called Chicca, we use Chicca a lot also when recommending itineraries, because for anyone who wants a real American diner experience it's Andrews New York City Diner behind Macy's and… 1950s and it's stayed that way.",
+          "cleanStart": 1081.11,
+          "cleanEnd": 1114.17,
+          "originalStart": 1148.21,
+          "originalEnd": 1181.27,
+          "turnIds": [
+            "t177",
+            "t178"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p36",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Eh, bene, ma allora, Simona, invece, perché molti italiani, soprattutto i miei cugini del Sud, appena andiamo in terra straniera, diciamo così, cercano il ristorante italiano. Quindi, dove mangiamo italiano a New York, alla Little Italy.",
+          "en": "Well, good—but so, Simona, instead, because many Italians, especially my cousins from the South, as soon as we go to foreign soil, let's say, look for the Italian restaurant. So, where do we eat Italian in New York—at Little Italy.",
+          "cleanStart": 1114.17,
+          "cleanEnd": 1131.57,
+          "originalStart": 1181.27,
+          "originalEnd": 1198.67,
+          "turnIds": [
+            "t179"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p37",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "Addio. Allora eliminiamo Little Italy di Manhattan, che ormai esiste soltanto nelle scritte di alcuni bar e che è stata quasi totalmente inglobata dal Chinatown. Sta diventando popolare anche quella che vi indicherò adesso perché… per ovvie ragioni, ed è la Little Italy del Bronx in Arthur Ave. E c'è una cosa particolare di questo luogo che mi ha colpito la prima volta che ci sono stata, una cosa che non c'è più",
+          "en": "Farewell. So let's eliminate Manhattan's Little Italy, which by now exists only in the signs of a few bars and has been almost totally absorbed by Chinatown. What's becoming popular also is the one I'll point you to now because… for obvious reasons, and it's the Little Italy of the Bronx on Arthur Ave. And there's something particular about this place that struck me the first time I was there, something that no longer exists",
+          "cleanStart": 1131.57,
+          "cleanEnd": 1162.83,
+          "originalStart": 1198.67,
+          "originalEnd": 1229.93,
+          "turnIds": [
+            "t180"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p38",
+          "speaker": "Simona / Cubo",
+          "speakers": [
+            "Simona",
+            "Cubo"
+          ],
+          "it": "neanche in Italia e che ho riscontrato in molte Little Italy più autentiche degli Stati Uniti: quei profumi, quelli della pasticceria, quelli del macellaio che adesso difficilmente\nSimona: trovi anche da noi se non nei centri piccoli, no, e l'atteggiamento delle seconde, terze e quarte generazioni che quando gli parli di Italia, quando gli dici che viene dall'Italia è quasi… cioè scatta la molla, “compaesani”, “salutami la mia bella Italia” e sta crescendo come popolarità adesso, eh. Fino a qualche anno fa era, era veramente per niente turistica...\nCubo: Eh già!\nSimona: ... adesso un pochino di più frequentata.\nCubo: Eh, Simona, quante volte ci vai, ogni tre anni?",
+          "en": "even in Italy and that I've found in many more authentic Little Italys in the United States: those smells—the pastry shop's, the butcher's that now you can hardly\nSimona: find even here unless in small towns, right—and the attitude of the second, third and fourth generations who when you talk to them about Italy, when you say you're from Italy almost… I mean the spring trips, “fellow countrymen,” “say hello to my beautiful Italy,” and it's growing in popularity now, huh. Until a few years ago it was, it was really not touristy at all...\nCubo: Oh yes!\nSimona: ...now a bit more frequented.\nCubo: Eh, Simona, how often do you go—every three years?",
+          "cleanStart": 1162.83,
+          "cleanEnd": 1200.35,
+          "originalStart": 1229.93,
+          "originalEnd": 1267.45,
+          "turnIds": [
+            "t180",
+            "t181",
+            "t182",
+            "t183"
+          ],
+          "turnCount": 4
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "20:00–24:57",
+      "cleanStart": 1200.35,
+      "cleanEnd": 1497.46,
+      "phrases": [
+        {
+          "id": "p39",
+          "speaker": "Simona / Paolo / Cubo",
+          "speakers": [
+            "Simona",
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Simona: Ah, se, diciamo che ci vado una decina di volte l'anno, mettiamola così, va là!\nPaolo: Eh immagino!\nCubo: Ma, Paolo, ascolta me, mettiamoci le… le… le scarpe da ginnastica, le scarpe da running diciamo, anche, noi italiani...\nPaolo: Sì.\nCubo: ...mi sa, e che marca di scarpe usi? Io sono curioso quale usi?\nPaolo: Allora, io uso delle Asics.\nCubo: Ah, delle Asics, bravo, Paolo.\nPaolo: Sì!\nCubo: Bene, bene.\nSimona: Hai anche, hai anche le scarpe di scorta29, poi ovviamente un paio di scorta.\nPaolo: Ne abbiamo fatte fuori tre30.\nSimona: Ah però!\nPaolo: Per preparare la maratona.\nCubo: E via, allora partiamo per questa maratona, Paolo, partiamo da dove? Si parte, dai, lo sappiamo tutti.",
+          "en": "Simona: Ah, if, let's say I go about ten times a year, put it that way, come on!\nPaolo: Oh I can imagine!\nCubo: But, Paolo, listen to me—let's put on the… the… gym shoes, the running shoes let's say, also, we Italians...\nPaolo: Yes.\nCubo: ...I think—and what brand of shoes do you use? I'm curious which you use?\nPaolo: So, I use Asics.\nCubo: Ah, Asics, well done, Paolo.\nPaolo: Yes!\nCubo: Good, good.\nSimona: You also have, you also have spare shoes29, then obviously a spare pair.\nPaolo: We wore out three30.\nSimona: Oh wow!\nPaolo: To prepare for the marathon.\nCubo: And off we go, so let's start this marathon, Paolo—where do we start from? We start, come on, we all know.",
+          "cleanStart": 1200.35,
+          "cleanEnd": 1239.24,
+          "originalStart": 1267.45,
+          "originalEnd": 1306.34,
+          "turnIds": [
+            "t184",
+            "t185",
+            "t186",
+            "t187",
+            "t188",
+            "t189",
+            "t190",
+            "t191",
+            "t192",
+            "t193",
+            "t194",
+            "t195",
+            "t196",
+            "t197"
+          ],
+          "turnCount": 14
+        },
+        {
+          "id": "p40",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Allora, la maratona parte da Staten Island e c'è subito...\nCubo: Eh!\nPaolo: ... un bel ponte che da Staten Island ti porta verso, diciamo così, verso la… la… la… la città che è il ponte di Verrazzano, ponte meraviglioso. Max lo sai perché è meraviglioso? Perché non ci sono automobili.\nCubo: Ah, eh be’, certo, il giorno della maratona, immagino.",
+          "en": "Paolo: So, the marathon starts from Staten Island and right away there's...\nCubo: Eh!\nPaolo: ...a beautiful bridge that from Staten Island takes you toward, let's say, toward the… the… the… the city which is the Verrazzano Bridge, a wonderful bridge. Max do you know why it's wonderful? Because there are no cars.\nCubo: Ah, well, of course, on marathon day, I imagine.",
+          "cleanStart": 1239.24,
+          "cleanEnd": 1266.05,
+          "originalStart": 1306.34,
+          "originalEnd": 1333.15,
+          "turnIds": [
+            "t198",
+            "t199",
+            "t200",
+            "t201"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p41",
+          "speaker": "Paolo / Cubo / Simona",
+          "speakers": [
+            "Paolo",
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Paolo: In quell'occasione lì non ci sono automobili. E quindi tu che cosa vedi? Vedi in lontananza, no, una città blasonatissima, famosissima, dove riconosci praticamente tutto e, niente, senti soltanto il rumore delle scarpe sull'asfalto.\nCubo: Passi, be’ bellissima questa è l'atmosfera che… che sei bravissimo anche a descrivere.\nSimona: È vero! È vero!\nCubo: Il tuo episodio anche sulla vogata da… da Milano a Venezia...\nPaolo: Da Milano a Venezia.",
+          "en": "Paolo: On that occasion there are no cars. And so what do you see? You see in the distance, right, a very prestigious, very famous city, where you recognize basically everything and, well, you only hear the sound of shoes on the asphalt.\nCubo: Footsteps—well this atmosphere is beautiful that… that you're also very good at describing.\nSimona: It's true! It's true!\nCubo: Your episode also on the row from… from Milan to Venice...\nPaolo: From Milan to Venice.",
+          "cleanStart": 1266.05,
+          "cleanEnd": 1298.63,
+          "originalStart": 1333.15,
+          "originalEnd": 1365.73,
+          "turnIds": [
+            "t202",
+            "t203",
+            "t204",
+            "t205",
+            "t206"
+          ],
+          "turnCount": 5
+        },
+        {
+          "id": "p42",
+          "speaker": "Cubo / Simona",
+          "speakers": [
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Cubo: È entrato davvero nella storia del nostro podcast. E ma qui c'abbiamo un'altra connessione con un italiano che era Verrazzano, spiegacelo.\nSimona: Popolo di santi, poeti, navigatori31. Abbiam, abbiamo detto America, l'America no? Hai presente, Massimo, perché l'America si chiama l'America?\nCubo: Ma, allora, adesso mi cogli un attimo impreparato. Diccelo, diccelo, Simona, ricordiamolo a tutti perché si chiama America.",
+          "en": "Cubo: It truly entered the history of our podcast. And but here we have another connection with an Italian who was Verrazzano—explain it to us.\nSimona: A people of saints, poets, navigators31. We said, we said America, America right? Do you know, Massimo, why America is called America?\nCubo: Well, so, now you catch me a bit unprepared. Tell us, tell us, Simona—let's remind everyone why it's called America.",
+          "cleanStart": 1298.63,
+          "cleanEnd": 1323.74,
+          "originalStart": 1365.73,
+          "originalEnd": 1390.84,
+          "turnIds": [
+            "t207",
+            "t208",
+            "t209"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p43",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "Da Verrazzano, associazione navigatori / esploratori italiani, ovviamente Amerigo Vespucci, che è stato il primo a chiamarla \"nuovo mondo\", perché ovviamente Colombo ci era arrivato, però si parlava di Indie, lui in una spedizione fatta intorno al 1500, mi pare, per il Regno del Portogallo, si rese conto che queste terre non eran le Indie e che al di là dell'Oceano Atlantico c'era un nuovo mondo, e in onore a questa sua, come dire, illuminante scoperta, poi queste terre fu dato il nome di",
+          "en": "From Verrazzano, association of Italian navigators / explorers, of course Amerigo Vespucci, who was the first to call it the \"new world,\" because of course Columbus had arrived, but people talked about the Indies—he, on an expedition around 1500, I believe, for the Kingdom of Portugal, realized these lands weren't the Indies and that beyond the Atlantic Ocean there was a new world, and in honor of this, how to put it, illuminating discovery of his, then these lands were given the name",
+          "cleanStart": 1323.74,
+          "cleanEnd": 1361.01,
+          "originalStart": 1390.84,
+          "originalEnd": 1428.11,
+          "turnIds": [
+            "t210"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p44",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "America. Ritornando al nostro Verrazzano, che il periodo più o meno\nè quello, non è stato il primo italiano ad arrivare a New York City, perché anche qui abbiamo un italo americano che ci aspetta, che è Pietro Cesare Alberti, che mise piede nel 1635, se non erro, il 2 giugno, a Manhattan, Lower Manhattan, tant'è che il 2 giugno32 a New York si festeggia il Pietro Cesare Alberti Day. Tutti gli italo-americani fanno la parata, e perché venne con gli olandesi. In realtà Verrazzano venne qualche anno dopo navigando tutta la costa est degli Stati Uniti, Baia di",
+          "en": "America. Going back to our Verrazzano, whose period more or less\nis that one—he wasn't the first Italian to arrive in New York City, because here too we have an Italian-American waiting for us, who is Pietro Cesare Alberti, who set foot in 1635, if I'm not mistaken, on June 2, in Manhattan, Lower Manhattan—so much so that on June 232 in New York they celebrate Pietro Cesare Alberti Day. All the Italian-Americans do the parade, and because he came with the Dutch. Actually Verrazzano came a few years later sailing the whole East Coast of the United States, Bay of",
+          "cleanStart": 1361.01,
+          "cleanEnd": 1397.02,
+          "originalStart": 1428.11,
+          "originalEnd": 1464.12,
+          "turnIds": [
+            "t210"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p45",
+          "speaker": "Simona / Cubo / Paolo",
+          "speakers": [
+            "Simona",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "New York e Canada e quindi fu dato poi il nome di questo\nSimona: ponte che… che quando fu costruito nel 1964 era il ponte sospeso più lungo al mondo e prese il nome di Verrazzano.\nCubo: Bello, fantastico! Mamma mia, Paolo, quante cose che impariamo. Ok, a pa… a parte Vespucci che già lo sapevamo, però ce l'ha spiegato decisamente meglio.\nPaolo: Sì!\nCubo: Ehm, ascolta, Paolo, allora raccontami quando un po' l'arrivo dove… quando hai tagliato il traguardo, era la prima volta che tagliavi il traguardo di una maratona?",
+          "en": "New York and Canada and so then the name was given to this\nSimona: bridge that… that when it was built in 1964 was the longest suspension bridge in the world and took the name Verrazzano.\nCubo: Beautiful, fantastic! Oh my, Paolo, how many things we learn. Okay, a… apart from Vespucci whom we already knew, but she explained it to us decidedly better.\nPaolo: Yes!\nCubo: Uh, listen, Paolo, so tell me a bit about the arrival where… when you crossed the finish line—was it the first time you'd crossed a marathon finish line?",
+          "cleanStart": 1397.02,
+          "cleanEnd": 1434.84,
+          "originalStart": 1464.12,
+          "originalEnd": 1501.94,
+          "turnIds": [
+            "t210",
+            "t211",
+            "t212",
+            "t213"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p46",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: Allora sì, ehm, avevo fatto delle altre, diciamo così, esperienze quando facevo… ho fatto il militare, sempre 42 chilometri e 192 metri però erano esperienze di carattere, ripeto, militare, quindi avevi tutto l'equipaggiamento leggero ma militare, ed erano fatte in alcune località, alcune molto belle a Lucca, per esempio, e un'altra era stata fatta in Friuli Venezia Giulia.\nCubo: Be’, però alla fine hai tagliato il traguardo33 tre volte perché...",
+          "en": "Paolo: So yes, uh, I'd done some other, let's say, experiences when I did… I did military service, always 42 kilometers and 192 meters but they were experiences of a, I repeat, military character, so you had all the light but military gear, and they were done in some localities, some very beautiful ones in Lucca, for example, and another had been done in Friuli Venezia Giulia.\nCubo: Well, but in the end you crossed the finish line33 three times because...",
+          "cleanStart": 1434.84,
+          "cleanEnd": 1470.63,
+          "originalStart": 1501.94,
+          "originalEnd": 1537.73,
+          "turnIds": [
+            "t214",
+            "t215"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p47",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: No ma, è vero eh, assolutamente, e devo dirti quello che mi ricordo, quello che mi ricordo è che agli ultimi metri… sono un po' duretti, devo dire...\nCubo: Ah, eh, be’!\nPaolo: ... sono un pochettino duro, non ma sei proprio freschissimo, e quando vedi il traguardo effettivamente, effettivamente, ti… insomma, un po' ti rianimi perché gli ultimi",
+          "en": "Paolo: No but, it's true huh, absolutely, and I have to tell you what I remember—what I remember is that in the last meters… they're a bit tough, I have to say...\nCubo: Ah, well!\nPaolo: ...they're a little hard—you're not exactly fresh—and when you see the finish line, effectively, effectively, you… basically, you revive a bit because the last",
+          "cleanStart": 1470.63,
+          "cleanEnd": 1497.46,
+          "originalStart": 1537.73,
+          "originalEnd": 1564.56,
+          "turnIds": [
+            "t216",
+            "t217",
+            "t218"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "24:57–30:01",
+      "cleanStart": 1497.46,
+      "cleanEnd": 1800.59,
+      "phrases": [
+        {
+          "id": "p48",
+          "speaker": "Paolo / Cubo",
+          "speakers": [
+            "Paolo",
+            "Cubo"
+          ],
+          "it": "Paolo: chilometri sono davvero impegnativi. Ecco, una cosa, però, vi devo dire veramente con estrema onestà: c'è praticamente un muro di persone che per 42 chilometri ti battono le mani, ti incitano, ti gridano il tuo nome, se hai sul tuo pettorale il tuo\nPaolo: nome, che suonano, che cantano, bambini dovunque.\nCubo: Ti fanno volare.",
+          "en": "Paolo: kilometers are really demanding. Here, one thing, though, I have to tell you with extreme honesty: there's basically a wall of people who for 42 kilometers clap for you, cheer you on, shout your name, if you have on your bib your\nPaolo: name, who play music, who sing, kids everywhere.\nCubo: They make you fly.",
+          "cleanStart": 1497.46,
+          "cleanEnd": 1529.08,
+          "originalStart": 1564.56,
+          "originalEnd": 1596.18,
+          "turnIds": [
+            "t218",
+            "t218",
+            "t219"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p49",
+          "speaker": "Paolo",
+          "speakers": [
+            "Paolo"
+          ],
+          "it": "Esattamente! Hai detto bene, Max, non senti quasi la fatica dalla quantità di persone che ti vogliono anche toccare, quindi che ti danno la mano e a cui tu puoi rispondere, naturalmente. Per cui la maratona passa veramente molto, molto in fretta. E quindi questo mi fa dire a te, Simona, ma anche a te, Massimo, è soltanto questione di preparazione e poi la potete fare anche voi. Chiunque può fare una maratona.",
+          "en": "Exactly! You said it well, Max—you almost don't feel the fatigue from the number of people who also want to touch you, so who give you their hand and to whom you can respond, of course. So the marathon really goes by very, very fast. And so this makes me say to you, Simona, but also to you, Massimo—it's only a matter of preparation and then you can do it too. Anyone can run a marathon.",
+          "cleanStart": 1529.08,
+          "cleanEnd": 1558.99,
+          "originalStart": 1596.18,
+          "originalEnd": 1626.09,
+          "turnIds": [
+            "t220"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p50",
+          "speaker": "Cubo / Simona",
+          "speakers": [
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Cubo: Io non lo so se riesco ad avere questa resistenza, comunque in passato, ti devo dire, tu una volta sola, io ho tagliato il traguardo di una maratona centinaia di volte, penso. Sapete che sta… son stato a Boston spesso, insomma, e andavo sempre alla biblioteca di Boston e davanti lì c'è la riga della… di arrivo della maratona e quindi io la… l'attraversavo, Paolo, avanti e indietro centinaia di volte.\nSimona: Ah, allora, allora posso dirlo che l'ho fatto anch'io, quello.\nCubo: Ah, anche tu, Simona, brava, Simona, vedi, vedi.\nSimona: Io e te Massimo facciamo come… come quelli che dicono che han fatto la Route 66, ma in realtà si fanno la foto sul molo di Santa Monaca… Santa Monica col cartello finale34, no?",
+          "en": "Cubo: I don't know if I can have that endurance—anyway in the past, I have to tell you, you once, I've crossed a marathon finish line hundreds of times, I think. You know that… I've been to Boston often, basically, and I always went to the Boston library and in front there is the… finish line of the marathon and so I… crossed it, Paolo, back and forth hundreds of times.\nSimona: Ah, so, so I can say I did that too.\nCubo: Ah, you too, Simona, well done, Simona, see, see.\nSimona: You and I Massimo do like… like those who say they've done Route 66, but actually they take a photo on the pier in Santa Monaca… Santa Monica with the final sign34, right?",
+          "cleanStart": 1558.99,
+          "cleanEnd": 1596.54,
+          "originalStart": 1626.09,
+          "originalEnd": 1663.64,
+          "turnIds": [
+            "t221",
+            "t222",
+            "t223",
+            "t224"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p51",
+          "speaker": "Cubo / Simona / Paolo",
+          "speakers": [
+            "Cubo",
+            "Simona",
+            "Paolo"
+          ],
+          "it": "Cubo: E, quindi, Simona, arriviamo a Central Park, è autunno, è un buon periodo per andare al Central Park? Qual è il periodo migliore per visitare New York? Dai.\nSimona: Allora, New York è una città che è visitabile tutto l'anno. Il mio periodo preferito in assoluto è ottobre, per tutta una serie di motivazioni storiche, letterarie e anche naturalistiche, perché ovviamente i parchi, se il Fall Foliage35 arriva nel momento giusto, sono spettacolari e devo dire, Paolo sarà d'accordo con me, che eravamo nello stesso...\nPaolo: Sì.\nSimona: ... periodo a New York,",
+          "en": "Cubo: And so, Simona, we arrive at Central Park—it's autumn, is it a good time to go to Central Park? What's the best time to visit New York? Come on.\nSimona: So, New York is a city you can visit all year. My absolute favorite period is October, for a whole series of historical, literary and also naturalistic reasons, because of course the parks, if the Fall Foliage35 arrives at the right moment, are spectacular and I have to say, Paolo will agree with me, that we were in the same...\nPaolo: Yes.\nSimona: ...period in New York,",
+          "cleanStart": 1596.54,
+          "cleanEnd": 1631.37,
+          "originalStart": 1663.64,
+          "originalEnd": 1698.47,
+          "turnIds": [
+            "t225",
+            "t226",
+            "t227",
+            "t228",
+            "t229",
+            "t230"
+          ],
+          "turnCount": 6
+        },
+        {
+          "id": "p52",
+          "speaker": "Paolo / Simona",
+          "speakers": [
+            "Paolo",
+            "Simona"
+          ],
+          "it": "quest'anno i colori erano... Cubo: Che caso, che caso, va be’! Simona: ... erano veramente impressionanti.\nPaolo: Molto belli.\nSimona: Eravamo proprio nel… quasi nel picco, per cui...\nPaolo: Sì. Era veramente molto bello e ho avuto le stesse sensazioni cromatiche che stavi raccontando, Simona, lì sia a Central Park, siamo andati a visitare la High Line, anche, che anche quella...\nSimona: Sì.\nPaolo: ... è piena di alberi. Fortunatamente la… il… sia la temperatura che le giornate erano abbastanza gradevoli, addirittura calde a volte...\nSimona: È vero.\nPaolo: ... quindi c'era dal giallo, al rosso,",
+          "en": "this year the colors were... Cubo: What a coincidence, what a coincidence, oh well! Simona: ...were really impressive.\nPaolo: Very beautiful.\nSimona: We were right in the… almost at the peak, so...\nPaolo: Yes. It was really very beautiful and I had the same chromatic sensations you were describing, Simona—there both at Central Park, we went to visit the High Line too, which also...\nSimona: Yes.\nPaolo: ...is full of trees. Fortunately the… the… both the temperature and the days were fairly pleasant, even warm at times...\nSimona: It's true.\nPaolo: ...so there was from yellow, to red,",
+          "cleanStart": 1631.37,
+          "cleanEnd": 1671.11,
+          "originalStart": 1698.47,
+          "originalEnd": 1738.21,
+          "turnIds": [
+            "t231",
+            "t232",
+            "t233",
+            "t234",
+            "t235",
+            "t236",
+            "t237"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p53",
+          "speaker": "Simona / Paolo",
+          "speakers": [
+            "Simona",
+            "Paolo"
+          ],
+          "it": "questo verde che si stava screziando36 verso il marrone.\nSimona: New York è una città che si presta molto in autunno proprio, è scenografica, sia da un punto di vista...\nPaolo: Sì.",
+          "en": "this green that was mottling36 toward brown.\nSimona: New York is a city that lends itself a lot in autumn exactly—it's scenic, both from a...\nPaolo: Yes.",
+          "cleanStart": 1671.11,
+          "cleanEnd": 1681.18,
+          "originalStart": 1738.21,
+          "originalEnd": 1748.28,
+          "turnIds": [
+            "t238",
+            "t239"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p54",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "... naturalistico, che cinematografico, che letterario, cioè, sicuramente è però uno dei periodi con una maggiore affluenza così come l'estate che io possibilmente sconsiglio se si ha l'opportunità di viaggiare in altri periodi perché l'affluenza a New York è veramente impressionante, il caldo talvolta è… è veramente fastidioso perché non è un caldo secco, è un caldo fortemente umido, per cui i periodi migliori a livello di temperature sono sicuramente la tarda primavera e l'autunno, però c'è un periodo che va dal 7 gennaio a San Valentino in cui i costi scendono tantissimo",
+          "en": "...naturalistic, and cinematic, and literary point of view—I mean, it certainly is though one of the periods with greater crowds just like summer which I possibly advise against if you have the chance to travel in other periods because the crowds in New York are really impressive, the heat sometimes is… is really annoying because it's not a dry heat, it's a strongly humid heat, so the best periods temperature-wise are definitely late spring and autumn, but there's a period from January 7 to Valentine's Day when costs drop a lot",
+          "cleanStart": 1681.18,
+          "cleanEnd": 1719.15,
+          "originalStart": 1748.28,
+          "originalEnd": 1786.25,
+          "turnIds": [
+            "t240"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p55",
+          "speaker": "Simona / Cubo / Paolo",
+          "speakers": [
+            "Simona",
+            "Cubo",
+            "Paolo"
+          ],
+          "it": "a New York, sia dei voli, che degli alberghi, si è a rischio\nSimona: neve, quello sicuramente, e c'è poca affluenza turistica è un caso in cui la città torna ai newyorkesi.\nCubo: Ai newyorkesi.\nPaolo: Ma pensa.\nCubo: Bellissimo. Una New York vera, diciamo così. Be’, Paolo…\nPaolo: Ehi.\nCubo: ... mi ha dato una bella idea New York a San Valentino, ci andrò con tua figlia, ti manderemo delle bellissime foto abbracciati.\nPaolo: Certo, certo, certo.\nCubo: Sul ponte.\nSimona: Ah, non sapevo che ci fosse questa parentela fra di voi.\nCubo: No, eh, no, assolutamente, praticamente…\nPaolo: Ma neanch'io, Simona.",
+          "en": "in New York, both flights and hotels—you're at risk of\nSimona: snow, that for sure, and there's little tourist traffic—it's a case where the city returns to New Yorkers.\nCubo: To New Yorkers.\nPaolo: Just imagine.\nCubo: Beautiful. A real New York, let's say. Well, Paolo…\nPaolo: Hey.\nCubo: ...gave me a nice idea—New York for Valentine's—I'll go with your daughter, we'll send you beautiful photos hugging.\nPaolo: Sure, sure, sure.\nCubo: On the bridge.\nSimona: Ah, I didn't know there was this kinship between you.\nCubo: No, eh, no, absolutely, basically…\nPaolo: But neither did I, Simona.",
+          "cleanStart": 1719.15,
+          "cleanEnd": 1752.69,
+          "originalStart": 1786.25,
+          "originalEnd": 1819.79,
+          "turnIds": [
+            "t240",
+            "t241",
+            "t242",
+            "t243",
+            "t244",
+            "t245",
+            "t246",
+            "t247",
+            "t248",
+            "t249",
+            "t250"
+          ],
+          "turnCount": 11
+        },
+        {
+          "id": "p56",
+          "speaker": "Cubo / Simona",
+          "speakers": [
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Cubo: Ma no, ma sì, ma perché l'abbiam tenuto nascosto all'inizio. Va bene, tra l'altro, dobbiamo un po' chiedere scusa secondo me a tutti i nostri ascoltatori che vivono in America, noi abbiamo usato un po' il sinonimo America, giusto, per dire Stati Uniti. Quindi, dovete sapere...\nSimona: Sì, esatto. È il continente americano.",
+          "en": "Cubo: But no, but yes, but because we kept it hidden at the beginning. Okay, by the way, we should apologize a bit in my view to all our listeners who live in America—we've used America a bit as a synonym, right, to say United States. So, you should know...\nSimona: Yes, exactly. It's the American continent.",
+          "cleanStart": 1752.69,
+          "cleanEnd": 1770.86,
+          "originalStart": 1819.79,
+          "originalEnd": 1837.96,
+          "turnIds": [
+            "t251",
+            "t252"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p57",
+          "speaker": "Cubo / Simona",
+          "speakers": [
+            "Cubo",
+            "Simona"
+          ],
+          "it": "Cubo: Esatto! Me lo… me lo faceva notare la nostra ascoltatrice Clara che è brasiliana e mi diceva “No, eh Massimo, non devi dire America” perché sennò si arrabbia, anzi si arrabbiava, anzi, per dirlo meglio si incazza37, scusate la parola, ma si incazza. Voi non lo sapete perché, ma i nostri ascoltatori sanno38 perché ho usato questo termine un po' più volgare.\nSimona: Ok.\nCubo: Quindi, prima di chiudere volevo sapere se avete propositi per il nuovo anno. Simona, tu viaggiare un",
+          "en": "Cubo: Exactly! Our listener Clara who's Brazilian was… pointing it out to me and she'd say “No, eh Massimo, you mustn't say America” because otherwise she gets angry—or rather she used to get angry—or rather, to put it better she gets pissed37, excuse the word, but she gets pissed. You don't know why, but our listeners know38 why I used this slightly cruder term.\nSimona: Okay.\nCubo: So, before closing I wanted to know if you have resolutions for the new year. Simona, you traveling a",
+          "cleanStart": 1770.86,
+          "cleanEnd": 1800.59,
+          "originalStart": 1837.96,
+          "originalEnd": 1867.69,
+          "turnIds": [
+            "t253",
+            "t254",
+            "t255"
+          ],
+          "turnCount": 3
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "label": "30:01–34:20",
+      "cleanStart": 1800.59,
+      "cleanEnd": 2060.18,
+      "phrases": [
+        {
+          "id": "p58",
+          "speaker": "Cubo / Simona / Paolo",
+          "speakers": [
+            "Cubo",
+            "Simona",
+            "Paolo"
+          ],
+          "it": "Cubo: po' di più in Italia?\nSimona: No, io viaggiare un po' di più, non negli Stati Uniti, sarebbe una... perché fino al covid avevo questa bella abitudine con mio marito, che fa tutt'altro nella vita39, e quindi fino a prima del covid riuscivamo a fare un viaggio all'anno che non fosse Stati Uniti. Quindi la nostra idea è di riuscire finalmente a riprendere le sane vecchie abitudini.\nPaolo: Massimo, un proposito?\nCubo: Allora io spesso mi metto il proposito di non avere troppi propositi, perché un po'… magari un po' mi stressano.\nPaolo: Bella, bella!\nCubo: Però dai, abbiamo parlato di sport, mi piacerebbe fare una gara di triathlon, ancora, diciamo così...\nPaolo: Ooooh!!",
+          "en": "Cubo: bit more in Italy?\nSimona: No, me traveling a bit more, not in the United States, would be a... because until covid I had this nice habit with my husband, who does something completely different in life39, and so until before covid we managed to take one trip a year that wasn't the United States. So our idea is to finally manage to take up the good old habits again.\nPaolo: Massimo, a resolution?\nCubo: So I often set myself the resolution not to have too many resolutions, because a bit… maybe they stress me a bit.\nPaolo: Nice, nice!\nCubo: But come on, we've talked about sports—I'd like to do a triathlon race again, let's say...\nPaolo: Ooooh!!",
+          "cleanStart": 1800.59,
+          "cleanEnd": 1837.19,
+          "originalStart": 1867.69,
+          "originalEnd": 1904.29,
+          "turnIds": [
+            "t255",
+            "t256",
+            "t257",
+            "t258",
+            "t259",
+            "t260",
+            "t261"
+          ],
+          "turnCount": 7
+        },
+        {
+          "id": "p59",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: ... ritornare a fare una gara che... che sembra, come dico sempre, una cosa super, il triathlon, ma in realtà una gara dura molto meno delle tue 4 ore e 30, quindi, ancora, complimenti, Paolo per… per il tuo traguardo. Salutiamo e facciamo gli auguri di buon Natale a chi lo festeggia, di buon anno, di buoni propositi, a tutti gli italiani veri. Li ringraziamo per essere stati con noi anche quest'anno, grazie, Simona. Prima di lasciarci ero indeciso se dirvelo, ok, ho una… come posso dire, una curiosità che voi non avete mai saputo e cioè...\nPaolo: Vai!\nSimona: Vai!",
+          "en": "Cubo: ...go back to doing a race that... that seems, as I always say, something super, the triathlon, but actually a race lasts much less than your 4 hours 30, so, again, congratulations, Paolo for… for your finish. Let's say goodbye and wish merry Christmas to those who celebrate it, happy New Year, good resolutions, to all real Italians. We thank them for being with us this year too—thanks, Simona. Before we leave I was undecided whether to tell you, okay—I have a… how can I put it, a curiosity you've never known and that is...\nPaolo: Go!\nSimona: Go!",
+          "cleanStart": 1837.19,
+          "cleanEnd": 1873.23,
+          "originalStart": 1904.29,
+          "originalEnd": 1940.33,
+          "turnIds": [
+            "t262",
+            "t263",
+            "t264"
+          ],
+          "turnCount": 3
+        },
+        {
+          "id": "p60",
+          "speaker": "Cubo / Paolo / Simona",
+          "speakers": [
+            "Cubo",
+            "Paolo",
+            "Simona"
+          ],
+          "it": "Cubo: No, no, eh, lo so, però vi turberà tutto l'anno perché l'avete usato talmente tante volte in cucina, ok, che dici “cavolo, non lo sapevo”, quindi ci penserete tutto l'anno eh, state attenti, lo volete sapere?\nPaolo: Sì.\nCubo: L'origano, usato un sacco, abbiamo parlato prima di cucina, l'origano nasce liscio, poi lo rigano40!! Va bene, l'avete capita?\nSimona: Oddio, va bene, capita, ce l'ho fatta, ci sono arrivata.",
+          "en": "Cubo: No, no, eh, I know, but it'll bother you all year because you've used it so many times in the kitchen, okay, that you say “damn, I didn't know,” so you'll think about it all year huh—are you careful, do you want to know?\nPaolo: Yes.\nCubo: Oregano, used a ton—we talked about cooking earlier—oregano is born smooth, then we score it40!! Okay, did you get it?\nSimona: Oh God, okay, got it, I made it, I got there.",
+          "cleanStart": 1873.23,
+          "cleanEnd": 1901.85,
+          "originalStart": 1940.33,
+          "originalEnd": 1968.95,
+          "turnIds": [
+            "t265",
+            "t266",
+            "t267",
+            "t268"
+          ],
+          "turnCount": 4
+        },
+        {
+          "id": "p61",
+          "speaker": "Cubo",
+          "speakers": [
+            "Cubo"
+          ],
+          "it": "Tra l'altro, Simona, secondo me gli americani rivendicano di averlo rigato per primo, ma secondo me la prima volta è avvenuto alla Spezia. Ciao a tutti e ce ne jammo in America, in America, in America olé! Non andate via, state per i saluti.",
+          "en": "By the way, Simona, in my view Americans claim to have scored it first, but in my view the first time happened in La Spezia. Bye everyone and ce ne jammo in America, in America, in America olé! Don't leave—stay for the greetings.",
+          "cleanStart": 1901.85,
+          "cleanEnd": 1920.45,
+          "originalStart": 1968.95,
+          "originalEnd": 1987.55,
+          "turnIds": [
+            "t269"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p62",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "Ciao. Eccoci alla fine della trascrizione,",
+          "en": "Bye. Here we are at the end of the transcript,",
+          "cleanStart": 1920.45,
+          "cleanEnd": 1954.76,
+          "originalStart": 1987.55,
+          "originalEnd": 2021.86,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p63",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "vi\ninvito a fare questo E",
+          "en": "I\ninvite you to do this AND",
+          "cleanStart": 1954.76,
+          "cleanEnd": 1990.94,
+          "originalStart": 2021.86,
+          "originalEnd": 2058.04,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p64",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "VOI CHE PROPOSITI\nAVETE PER IL 2026? SCRIVETECELI",
+          "en": "WHAT RESOLUTIONS DO\nYOU HAVE FOR 2026? WRITE THEM TO US",
+          "cleanStart": 1990.94,
+          "cleanEnd": 2028.24,
+          "originalStart": 2058.04,
+          "originalEnd": 2095.34,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p65",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "SU PATREON,\nYOUTUBE, O",
+          "en": "ON PATREON,\nYOUTUBE, OR",
+          "cleanStart": 2028.24,
+          "cleanEnd": 2060.18,
+          "originalStart": 2095.34,
+          "originalEnd": 2127.28,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "label": "34:20–39:53",
+      "cleanStart": 2060.18,
+      "cleanEnd": 2392.74,
+      "phrases": [
+        {
+          "id": "p66",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "Simona: DELL’ITALIANO VERO,\nSimona: O ANCHE DIRETTAMENTE A NOI (QUINDI",
+          "en": "Simona: OF ITALIANO VERO,\nSimona: OR ALSO DIRECTLY TO US (SO",
+          "cleanStart": 2060.18,
+          "cleanEnd": 2100.18,
+          "originalStart": 2127.28,
+          "originalEnd": 2167.28,
+          "turnIds": [
+            "t270",
+            "t270"
+          ],
+          "turnCount": 2
+        },
+        {
+          "id": "p67",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "A MASSIMO!) PROVATE A",
+          "en": "TO MASSIMO!) TRY TO",
+          "cleanStart": 2100.18,
+          "cleanEnd": 2136.4,
+          "originalStart": 2167.28,
+          "originalEnd": 2203.5,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p68",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "USARE IL CONGIUNTIVO. PER\nESEMPIO, POTRESTE",
+          "en": "USE THE SUBJUNCTIVE. FOR\nEXAMPLE, YOU COULD",
+          "cleanStart": 2136.4,
+          "cleanEnd": 2173.56,
+          "originalStart": 2203.5,
+          "originalEnd": 2240.66,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p69",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "INIZIARE DICENDO: Per il prossimo\nanno spero che… È",
+          "en": "START BY SAYING: For next\nyear I hope that… It's",
+          "cleanStart": 2173.56,
+          "cleanEnd": 2208.38,
+          "originalStart": 2240.66,
+          "originalEnd": 2275.48,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p70",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "possibile che a\nNatale… Non",
+          "en": "possible that at\nChristmas… I don't",
+          "cleanStart": 2208.38,
+          "cleanEnd": 2241.74,
+          "originalStart": 2275.48,
+          "originalEnd": 2308.84,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p71",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "credo che nel 2026 io…\nÈ importante che durante le feste… SE",
+          "en": "think that in 2026 I…\nIt's important that during the holidays… IF",
+          "cleanStart": 2241.74,
+          "cleanEnd": 2281.74,
+          "originalStart": 2308.84,
+          "originalEnd": 2348.84,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p72",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "VOI USASTE IL CONGIUNTIVO, SAREBBE UN REGALO",
+          "en": "YOU USED THE SUBJUNCTIVE, IT WOULD BE AN ENORMOUS GIFT",
+          "cleanStart": 2281.74,
+          "cleanEnd": 2315.91,
+          "originalStart": 2348.84,
+          "originalEnd": 2383.01,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p73",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "ENORME PER LA NOSTRA",
+          "en": "FOR OUR",
+          "cleanStart": 2315.91,
+          "cleanEnd": 2352.74,
+          "originalStart": 2383.01,
+          "originalEnd": 2419.84,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p74",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "BELLISSIMA LINGUA! Diventando nostro\nPatron dal livello",
+          "en": "BEAUTIFUL LANGUAGE! Becoming our\nPatron from the",
+          "cleanStart": 2352.74,
+          "cleanEnd": 2392.74,
+          "originalStart": 2419.84,
+          "originalEnd": 2459.84,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        }
+      ]
+    },
+    {
+      "id": "b9",
+      "label": "39:53–40:23",
+      "cleanStart": 2392.74,
+      "cleanEnd": 2423.46,
+      "phrases": [
+        {
+          "id": "p75",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "cappuccino in su avrai le",
+          "en": "cappuccino level up you'll have the",
+          "cleanStart": 2392.74,
+          "cleanEnd": 2422.11,
+          "originalStart": 2459.84,
+          "originalEnd": 2489.21,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        },
+        {
+          "id": "p76",
+          "speaker": "Simona",
+          "speakers": [
+            "Simona"
+          ],
+          "it": "trascrizioni incluse: Grazie!!",
+          "en": "transcripts included: Thank you!!",
+          "cleanStart": 2422.11,
+          "cleanEnd": 2423.46,
+          "originalStart": 2489.21,
+          "originalEnd": 2490.56,
+          "turnIds": [
+            "t270"
+          ],
+          "turnCount": 1
+        }
+      ]
+    }
+  ]
+}

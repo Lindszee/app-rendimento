@@ -1,0 +1,47 @@
+{
+  "appName": "L'app-rendimento",
+  "shows": [
+    {
+      "id": "l-italiano-vero",
+      "title": "L'italiano vero",
+      "icon": "🇮🇹",
+      "episodes": [
+        {
+          "id": "138",
+          "title": "Proverbi e parolacce con Vito Tartamella",
+          "json": "ep138/capisco_episode.json",
+          "audio": "ep138/ep138_clean.m4a",
+          "audioFallback": "ep138/ep138_clean.m4a"
+        },
+        {
+          "id": "137",
+          "title": "I nomi sovrabbondanti con Paola Gaiani",
+          "json": "ep137/capisco_episode.json",
+          "audio": "ep137/ep137_clean.m4a",
+          "audioFallback": "ep137/ep137_clean.m4a"
+        },
+        {
+          "id": "136",
+          "title": "Napoli vera con Achille Centro",
+          "json": "ep136/capisco_episode.json",
+          "audio": "ep136/ep136_clean.m4a",
+          "audioFallback": "ep136/ep136_clean.m4a"
+        },
+        {
+          "id": "135",
+          "title": "Un italiano vero a New York con Simona Sacrifizi",
+          "json": "ep135/capisco_episode.json",
+          "audio": "ep135/ep135_clean.m4a",
+          "audioFallback": "ep135/ep135_clean.m4a"
+        },
+        {
+          "id": "143",
+          "title": "L'edicola italiana con Giovanni Pedroni",
+          "json": "ep143/capisco_episode.json",
+          "audio": "ep143/ep143_clean.m4a",
+          "audioFallback": "ep143/ep143_clean.m4a"
+        }
+      ]
+    }
+  ]
+}
