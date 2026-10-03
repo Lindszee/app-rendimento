@@ -100,6 +100,15 @@
   function studiedCountIn(phrases) {
     return phrases.filter((p) => studied.has(p.id)).length;
   }
+  function resumePhraseIdx(block) {
+    if (!block || !block.phrases || !block.phrases.length) return 0;
+    let last = -1;
+    for (let i = 0; i < block.phrases.length; i++) {
+      if (isStudied(block.phrases[i].id)) last = i;
+    }
+    if (last < 0) return 0;
+    return Math.min(last + 1, block.phrases.length - 1);
+  }
 
   function parseRoute() {
     const h = (location.hash || "#/").replace(/^#/, "") || "/";
@@ -119,7 +128,7 @@
     await ensureEpisodeLoaded();
     if (route.view === "study") {
       state.blockId = route.blockId;
-      state.phraseIdx = 0;
+      state.phraseIdx = resumePhraseIdx(currentBlock());
     }
     render();
   });
@@ -476,8 +485,8 @@
           <div class="controls">
             <button class="ctrl" id="speed-btn" title="Speed">${SPEEDS[state.speedIdx]}x</button>
             <button class="ctrl play" id="play-btn" aria-label="Play">▶</button>
-            <button class="ctrl ${state.looping ? "active" : ""}" id="loop-btn" title="Loop">⟲ Loop</button>
-            <button class="ctrl ${state.playAll ? "active" : ""}" id="playall-btn" title="Play all">Play All</button>
+            <button class="ctrl ${state.looping ? "active" : ""}" id="loop-btn" title="Loop" aria-pressed="${state.looping ? "true" : "false"}">${state.looping ? "⟲ Loop on" : "⟲ Loop"}</button>
+            <button class="ctrl ${state.playAll ? "active" : ""}" id="playall-btn" title="Play all" aria-pressed="${state.playAll ? "true" : "false"}">${state.playAll ? "▶ Play All on" : "Play All"}</button>
           </div>
         </div>
         <div class="tabbar">
@@ -556,8 +565,16 @@
     const playAllBtn = document.getElementById("playall-btn");
     if (playBtn) playBtn.textContent = state.playing && !audio.paused ? "❚❚" : "▶";
     if (speedBtn) speedBtn.textContent = `${SPEEDS[state.speedIdx]}x`;
-    if (loopBtn) loopBtn.classList.toggle("active", state.looping);
-    if (playAllBtn) playAllBtn.classList.toggle("active", state.playAll);
+    if (loopBtn) {
+      loopBtn.classList.toggle("active", state.looping);
+      loopBtn.setAttribute("aria-pressed", state.looping ? "true" : "false");
+      loopBtn.textContent = state.looping ? "⟲ Loop on" : "⟲ Loop";
+    }
+    if (playAllBtn) {
+      playAllBtn.classList.toggle("active", state.playAll);
+      playAllBtn.setAttribute("aria-pressed", state.playAll ? "true" : "false");
+      playAllBtn.textContent = state.playAll ? "▶ Play All on" : "Play All";
+    }
   }
   function bindNav() {
     appEl.querySelectorAll("[data-nav]").forEach((el) => {
@@ -646,7 +663,7 @@
       await ensureEpisodeLoaded();
       if (route.view === "study") {
         state.blockId = route.blockId;
-        state.phraseIdx = 0;
+        state.phraseIdx = resumePhraseIdx(currentBlock());
       }
       render();
     } catch (err) {
