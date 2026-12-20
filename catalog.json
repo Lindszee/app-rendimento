@@ -42,6 +42,20 @@
           "audioFallback": "ep143/ep143_clean.m4a"
         }
       ]
+    },
+    {
+      "id": "giovanni-fois",
+      "title": "Giovanni Fois",
+      "icon": "🍪",
+      "episodes": [
+        {
+          "id": "1",
+          "title": "Merendine (sconosciute) da bendato con i DIEFFE (primi 9 minuti)",
+          "json": "gf1/capisco_episode.json",
+          "audio": "gf1/gf1_clean.m4a",
+          "audioFallback": "gf1/gf1_clean.m4a"
+        }
+      ]
     }
   ]
 }

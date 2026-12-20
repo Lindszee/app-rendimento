@@ -1,0 +1,668 @@
+{
+  "appName": "L'app-rendimento",
+  "showId": "giovanni-fois",
+  "showTitle": "Giovanni Fois",
+  "episodeId": "1",
+  "title": "Merendine (sconosciute) da bendato con i DIEFFE (primi 9 minuti)",
+  "audioOriginal": "gf1.m4a",
+  "audioClean": "gf1_clean.m4a",
+  "durationOriginal": 540.507,
+  "durationClean": 540.507,
+  "adSkip": null,
+  "cardMaxSeconds": 40.0,
+  "blocks": [
+    {
+      "id": "b1",
+      "label": "0:00–4:27",
+      "cleanStart": 0.0,
+      "cleanEnd": 267.31,
+      "phrases": [
+        {
+          "id": "p1",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ciao ragazzi, bentornati in questo nuovo video, siamo con i DIEFFE perché mi hanno invitato. Voi dovete sapere che mi avete... quanto tempo fa è che mi avete detto che dovevo venire qua?\n— Eh, penso due mesi fa.",
+          "en": "Hi guys, welcome back to this new video, I'm here with the DIEFFE because they invited me. You should know that you... how long ago was it that you told me I had to come here?\n— Uh, I think two months ago.",
+          "cleanStart": 0.0,
+          "cleanEnd": 9.62,
+          "originalStart": 0.0,
+          "originalEnd": 9.62,
+          "turnIds": [],
+          "turnCount": 2
+        },
+        {
+          "id": "p2",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Circa due mesi fa mi hanno invitato per il loro nuovo canale, DIEFFE Studios, per un format molto figo. Abbiamo fatto dei giochi, quindi è già uscito il video sul loro canale. Lo recuperate, sta qua sotto in descrizione.",
+          "en": "About two months ago they invited me for their new channel, DIEFFE Studios, for a really cool format. We played some games, so the video is already out on their channel. You can catch up on it, it's down here in the description.",
+          "cleanStart": 9.62,
+          "cleanEnd": 19.28,
+          "originalStart": 9.62,
+          "originalEnd": 19.28,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p3",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ma, cosa ancora più importante, mi hanno detto: \"Scegli un video da fare\". Cioè, facciamo un video... due mesi fa. Non ci ho pensato letteralmente fino a stamattina.",
+          "en": "But, more importantly, they told me: \"Choose a video to make\". I mean, let's make a video... two months ago. I literally didn't think about it until this morning.",
+          "cleanStart": 19.28,
+          "cleanEnd": 27.78,
+          "originalStart": 19.28,
+          "originalEnd": 27.78,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p4",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Stamattina... ieri sera, in realtà, è uscita l'idea: un video che ovviamente conosciamo benissimo, che è \"Riconosci la merendina da bendato\", qualsiasi tipo di merendina, molto stile Space Valley, ma ci volevo mettere qualcosa di mio. Ok? Che scoprirete ora.",
+          "en": "This morning... last night, actually, the idea came out: a video that we obviously know very well, which is \"Guess the snack blindfolded\", any kind of snack, very Space Valley style, but I wanted to add something of my own. Okay? Which you'll find out now.",
+          "cleanStart": 27.78,
+          "cleanEnd": 41.16,
+          "originalStart": 27.78,
+          "originalEnd": 41.16,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p5",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Volete scoprire la prima penitenza? Perché ogni sfida ha una penitenza, diretta proprio. Quindi il video è \"Facciamo penitenze ogni tanto mangiando\", ogni turno. Cosa importante: possono essere biscotti, cose... io non so niente, ha preso tutto Gabri.",
+          "en": "Do you want to find out the first forfeit? Because every challenge has a forfeit, a direct one. So the video is \"We do forfeits now and then while eating\", every turn. Important thing: they can be biscuits, stuff... I don't know anything, Gabri bought everything.",
+          "cleanStart": 41.16,
+          "cleanEnd": 54.58,
+          "originalStart": 41.16,
+          "originalEnd": 54.58,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p6",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ci imboccherà Mattia, ci metterà il cucchiaio davanti, che può essere una merendina spezzata o altro, perché se noi tocchiamo la texture... la capisci subito. E non abbiamo un buzzer, immagino, non abbiamo un buzzer, non ci ho pensato, ma chi batte sul tavolo per primo.",
+          "en": "Mattia will feed us, he'll put the spoon in front of us, and it can be a broken snack or something else, because if we touch the texture... you figure it out right away. And we don't have a buzzer, I guess, we don't have a buzzer, I didn't think of that, but whoever bangs on the table first.",
+          "cleanStart": 54.58,
+          "cleanEnd": 67.62,
+          "originalStart": 54.58,
+          "originalEnd": 67.62,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p7",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Vuoi sapere la penitenza ora o dopo?\n— Tu intanto stai parlando al singolare, stai dicendo \"la penitenza\". Hai detto che ce ne sono molte.\n— No, sono sempre la stessa cosa in tanti modi diversi.\n— La diciamo?\n— Dici te, dici te.",
+          "en": "— Do you want to know the forfeit now or later?\n— Meanwhile, you're speaking in the singular, you're saying \"the forfeit\". You said there are many.\n— No, they're always the same thing in lots of different ways.\n— Shall we say it?\n— You say it, you say it.",
+          "cleanStart": 67.62,
+          "cleanEnd": 80.95,
+          "originalStart": 67.62,
+          "originalEnd": 80.95,
+          "turnIds": [],
+          "turnCount": 5
+        },
+        {
+          "id": "p8",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Allora, sarà: chi indovina ha vinto il round, ok? Chi perde... Mattia sceglierà, perché ha già tutto lui sul cellulare, in base ai due che perdono sceglierà una posizione di yoga, dalle più facili alle più difficili, da farci fare.",
+          "en": "So, it'll be: whoever guesses has won the round, okay? Whoever loses... Mattia will choose, because he already has everything on his phone; based on the two who lose, he'll choose a yoga pose, from the easiest to the hardest, for us to do.",
+          "cleanStart": 80.95,
+          "cleanEnd": 98.58,
+          "originalStart": 80.95,
+          "originalEnd": 98.58,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p9",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "E vi assicuro che alcune non è che sono impossibili, sono impensabili. Io ho pensato: qual è la cosa che farebbe ridere far fare ai DIEFFE? E ho detto: yoga. Cioè, avrei fatto pilates, però pilates era facile.",
+          "en": "And I assure you that some of them aren't exactly impossible, they're unthinkable. I thought: what's the thing that would be funny to make the DIEFFE do? And I said: yoga. I mean, I would have done Pilates, but Pilates was easy.",
+          "cleanStart": 98.58,
+          "cleanEnd": 113.66,
+          "originalStart": 98.58,
+          "originalEnd": 113.66,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p10",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "C'è da dire una cosa: io non so voi quante merendine mangiate, però io penso di non mangiare merendine da tipo dieci anni. Quindi se sono nuove potrei non averle mangiate. Se sono vecchie, ho una memoria che potrebbe essere... c'ho comunque 32 anni. Quanti ne avete adesso?\n— 29.",
+          "en": "One thing to say: I don't know how many snacks you guys eat, but I think I haven't eaten snacks for, like, ten years. So if they're new, I might not have eaten them. If they're old, I have a memory that might be... I'm 32 anyway. How old are you now?\n— 29.",
+          "cleanStart": 113.66,
+          "cleanEnd": 127.2,
+          "originalStart": 113.66,
+          "originalEnd": 127.2,
+          "turnIds": [],
+          "turnCount": 2
+        },
+        {
+          "id": "p11",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Non è vero. Io ho 23 anni.\n— Io ho 22 anni.\n— Ho dieci anni in più di tuo fratello, lo sai? Quindi comunque ci dobbiamo bendare noi.\n— Sì, noi saremo bendati.\n— Non barate, chiudete gli occhi sotto, mi raccomando.",
+          "en": "— That's not true. I'm 23.\n— I'm 22.\n— I'm ten years older than your brother, you know? So anyway, we're the ones who have to be blindfolded.\n— Yes, we'll be blindfolded.\n— Don't cheat, keep your eyes closed underneath, please.",
+          "cleanStart": 127.2,
+          "cleanEnd": 142.17,
+          "originalStart": 127.2,
+          "originalEnd": 142.17,
+          "turnIds": [],
+          "turnCount": 5
+        },
+        {
+          "id": "p12",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "In tutto questo, giusto, volevo specificare una cosa. Sto facendo questo video, in questo format, perché ho sempre voluto partecipare a un loro video e non ci siamo mai riusciti a organizzare, quindi me lo sono fatto da solo.",
+          "en": "In all this, right, I wanted to point out one thing. I'm making this video, in this format, because I've always wanted to take part in one of their videos and we never managed to organize it, so I made it happen myself.",
+          "cleanStart": 142.17,
+          "cleanEnd": 151.3,
+          "originalStart": 142.17,
+          "originalEnd": 151.3,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p13",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Ma vi ricordate che noi abbiamo fatto un video insieme? Tantissimi anni fa. Il vostro senza ricetta, il marshmallow.\n— Sì, da bendati.\n— E noi da bendati, il kebab. Sì.",
+          "en": "— But do you remember that we made a video together? Many years ago. Yours, without a recipe, the marshmallow.\n— Yes, blindfolded.\n— And us, blindfolded, the kebab. Yes.",
+          "cleanStart": 151.3,
+          "cleanEnd": 160.71,
+          "originalStart": 151.3,
+          "originalEnd": 160.71,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p14",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ma in realtà la gente non lo sa, ma le ricette del Tu che Best derivano da quel video.\n— Esatto.\n— Allora, proviamo? Primo round. Dite 3, 2, 1... voi... 3, 2, 1.",
+          "en": "But actually people don't know this, but the recipes of Tu che Best come from that video.\n— Exactly.\n— So, shall we try? First round. Say 3, 2, 1... you guys... 3, 2, 1.",
+          "cleanStart": 160.71,
+          "cleanEnd": 173.46,
+          "originalStart": 160.71,
+          "originalEnd": 173.46,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p15",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— È familiare.\n— È familiare.\n— È sottile quello che mi...\n— Non l'ho capito.\n— Eh, neanche tu hai capito.\n— No, ma facciamo schifo a 'sto gioco, ma cosa vogliamo fare?\n— Nessuno ha indovinato?\n— Beh, non ho idea.\n— Io voglio il bis, voglio il bis.",
+          "en": "— It's familiar.\n— It's familiar.\n— It's thin, the thing that...\n— I didn't get it.\n— Uh, you didn't get it either.\n— No, but we suck at this game, what are we even trying to do?\n— Nobody guessed?\n— Well, I have no idea.\n— I want seconds, I want seconds.",
+          "cleanStart": 178.01,
+          "cleanEnd": 190.06,
+          "originalStart": 178.01,
+          "originalEnd": 190.06,
+          "turnIds": [],
+          "turnCount": 9
+        },
+        {
+          "id": "p16",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Vai, assaggia, assaggia.\n— E dov'è? Ecco.\n— Perché sa un po' di...\n— Mi sa un po' di ripieno dei Ringo.\n— Ce l'ho! Sono gli Oreo arrotolati, la cannuccia di Oreo.\n— È la cannuccia di Oreo.",
+          "en": "— Go on, taste it, taste it.\n— And where is it? Here.\n— Because it tastes a bit like...\n— It tastes a bit like Ringo filling to me.\n— I've got it! They're the rolled-up Oreos, the Oreo straw.\n— It's the Oreo straw.",
+          "cleanStart": 190.06,
+          "cleanEnd": 205.56,
+          "originalStart": 190.06,
+          "originalEnd": 205.56,
+          "turnIds": [],
+          "turnCount": 6
+        },
+        {
+          "id": "p17",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Io non so neanche di cosa sta parlando.\n— Ma io non li ho mai visti.\n— Io l'ho capito leccando in mezzo. Cioè, devi proprio impegnarti.\n— Ma io non li ho mai visti. Cioè, come faccio a indovinare?",
+          "en": "— I don't even know what he's talking about.\n— But I've never seen them.\n— I figured it out by licking the middle. I mean, you really have to put in the effort.\n— But I've never seen them. I mean, how am I supposed to guess?",
+          "cleanStart": 205.56,
+          "cleanEnd": 213.2,
+          "originalStart": 205.56,
+          "originalEnd": 213.2,
+          "turnIds": [],
+          "turnCount": 4
+        },
+        {
+          "id": "p18",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "A me sapeva di Wafer Roll, però non ha la consistenza. Andiamo alla penitenza. Partiamo facili: abbiamo il reverse plank.",
+          "en": "To me it tasted like a Wafer Roll, but it doesn't have the texture. Let's move on to the forfeit. Let's start easy: we have the reverse plank.",
+          "cleanStart": 213.2,
+          "cleanEnd": 225.62,
+          "originalStart": 213.2,
+          "originalEnd": 225.62,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p19",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Allora, dovete stare con i piedi a punta. Oh, guarda là, gambe tese.\n— Eh, ma non riesco con le punte.\n— Eh no, tu no, tu devi tirare su il petto.\n— Eh, guarda che bravo. E quanto devo tenerla, però?\n— Dai, ce l'hai fatta, hai vinto.\n— Dai, c'eri quasi. Vai, tira su l'addome. Ok.",
+          "en": "So, you have to keep your feet pointed. Oh, look there, legs straight.\n— Uh, but I can't do it with pointed toes.\n— Uh no, not you, you have to lift your chest.\n— Uh, look how good he is. And how long do I have to hold it, though?\n— Come on, you did it, you won.\n— Come on, you were close. Go, lift your abs. Okay.",
+          "cleanStart": 225.62,
+          "cleanEnd": 241.36,
+          "originalStart": 225.62,
+          "originalEnd": 241.36,
+          "turnIds": [],
+          "turnCount": 6
+        },
+        {
+          "id": "p20",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Io la darei per buona, ragazzi, io la darei per buona. Questi sono i round. Ok, questo è stato il primo. Dai che abbiamo fame, andiamo al secondo round. Vado?\n— Ma io non so i nomi.\n— E neanche io so i nomi, ci siamo capiti.\n— Alla Bicocca.\n— Giusto.",
+          "en": "I'd count it as good, guys, I'd count it as good. These are the rounds. Okay, that was the first one. Come on, we're hungry, let's go to the second round. Shall I go?\n— But I don't know the names.\n— And I don't know the names either, we get each other.\n— Alla Bicocca.\n— Right.",
+          "cleanStart": 243.57,
+          "cleanEnd": 267.31,
+          "originalStart": 243.57,
+          "originalEnd": 267.31,
+          "turnIds": [],
+          "turnCount": 5
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "4:27–9:00",
+      "cleanStart": 267.31,
+      "cleanEnd": 540.5,
+      "phrases": [
+        {
+          "id": "p21",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Comunque, ragazzi, sono un mostro. Ma com'è possibile? Cioè, proprio esattamente nella mia testa è comparsa... deep yoga squat. Eh, questa è facile. Ok, una preghiera a rana, chiaro.",
+          "en": "Anyway, guys, I'm a monster. But how is that possible? I mean, exactly, right in my head it appeared... deep yoga squat. Uh, this one's easy. Okay, a frog prayer pose, clear.",
+          "cleanStart": 267.31,
+          "cleanEnd": 279.68,
+          "originalStart": 267.31,
+          "originalEnd": 279.68,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p22",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ok, petto fiero. Lui è perfetto. Date un voto da casa. Se c'è qualcuno che fa yoga, prego, datemi un voto. Bravi, bravi. Andiamo? 3, 2, 1.",
+          "en": "Okay, chest proud. He's perfect. Give a score from home. If there's anyone who does yoga, please, give me a score. Well done, well done. Shall we go? 3, 2, 1.",
+          "cleanStart": 281.57,
+          "cleanEnd": 295.14,
+          "originalStart": 281.57,
+          "originalEnd": 295.14,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p23",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Dai, la conosco anche questa, ma non so il nome.\n— Anche io l'ho già mangiata.\n— Tu stai ridendo perché lo sai cos'è.\n— Ma non so i nomi.",
+          "en": "— Come on, I know this one too, but I don't know the name.\n— I've eaten it before too.\n— You're laughing because you know what it is.\n— But I don't know the names.",
+          "cleanStart": 297.33,
+          "cleanEnd": 304.46,
+          "originalStart": 297.33,
+          "originalEnd": 304.46,
+          "turnIds": [],
+          "turnCount": 4
+        },
+        {
+          "id": "p24",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Io so cos'è, cioè, il gusto so cos'è, però la sbaglio sicuro perché non ha la stessa consistenza.\n— I flauti.\n— Nooo, ho sbagliato.",
+          "en": "I know what it is, I mean, I know the flavor, but I'll definitely get it wrong because it doesn't have the same texture.\n— The flauti.\n— Nooo, I got it wrong.",
+          "cleanStart": 304.46,
+          "cleanEnd": 314.5,
+          "originalStart": 304.46,
+          "originalEnd": 314.5,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p25",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Nella merendina c'è un ingrediente particolare, o avete messo voi qualcosa?\n— No, c'è già nella merendina.\n— Ah, ok. È quell'ingrediente che da bambini dici: \"Cazzo, ma perché è qua? Perché in una merendina?\".",
+          "en": "— Is there a special ingredient in the snack, or did you add something yourselves?\n— No, it's already in the snack.\n— Ah, okay. It's that ingredient that, as a kid, makes you say: \"Damn, why is this in here? Why in a snack?\".",
+          "cleanStart": 314.5,
+          "cleanEnd": 326.53,
+          "originalStart": 314.5,
+          "originalEnd": 326.53,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p26",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Lo zafferano!\n— Non è lo zafferano.\n— Lo zafferano!\n— Il nome di questa merendina è un nome di persona.\n— Flavio!\n— Margherita!",
+          "en": "— Saffron!\n— It's not saffron.\n— Saffron!\n— The name of this snack is a person's name.\n— Flavio!\n— Margherita!",
+          "cleanStart": 326.53,
+          "cleanEnd": 335.94,
+          "originalStart": 326.53,
+          "originalEnd": 335.94,
+          "turnIds": [],
+          "turnCount": 6
+        },
+        {
+          "id": "p27",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Basta, andiamo, io mi arrendo.\n— Ci togliamo le bende?\n— Le Camille.\n— Allora, non l'avrei mai indovinato.\n— Carota.\n— Giuro, giuro su qualsiasi cosa che non le ho mai mangiate.",
+          "en": "Enough, let's move on, I give up.\n— Shall we take off the blindfolds?\n— The Camille.\n— Well, I would never have guessed it.\n— Carrot.\n— I swear, I swear on anything that I've never eaten them.",
+          "cleanStart": 336.89,
+          "cleanEnd": 349.9,
+          "originalStart": 336.89,
+          "originalEnd": 349.9,
+          "turnIds": [],
+          "turnCount": 6
+        },
+        {
+          "id": "p28",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Ma sì, ma io non le ho mai sentite.\n— Sì, mi ricordo che le avevamo prese qua per lo studio.\n— Però io ho riconosciuto l'arancia.\n— Bravo! Fammi fare tutto quello che vuoi.",
+          "en": "— Well yes, but I've never heard of them.\n— Yes, I remember we bought them here for the studio.\n— But I recognized the orange.\n— Well done! Make me do whatever you want.",
+          "cleanStart": 349.9,
+          "cleanEnd": 360.1,
+          "originalStart": 349.9,
+          "originalEnd": 360.1,
+          "turnIds": [],
+          "turnCount": 4
+        },
+        {
+          "id": "p29",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Allora, partiamo dall'inizio. Allora, lei si incrocia...\n— È così.\n— No, no, io...\n— L'ha praticamente fatto.\n— No, io sono bloccato.",
+          "en": "So, let's start from the beginning. So, this one crosses...\n— It's like this.\n— No, no, I...\n— He practically did it.\n— No, I'm stuck.",
+          "cleanStart": 360.1,
+          "cleanEnd": 370.08,
+          "originalStart": 360.1,
+          "originalEnd": 370.08,
+          "turnIds": [],
+          "turnCount": 5
+        },
+        {
+          "id": "p30",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Oh, oh, oh!\n— È lui, è lui, è lui! Posso dire, non pensavo arrivassi...\n— No, ma io c'ho un crampo di quelli!\n— No, io ci ho provato.\n— Vabbè, dai, lo prendiamo come buono.",
+          "en": "Oh, oh, oh!\n— It's him, it's him, it's him! I have to say, I didn't think you'd make it...\n— No, but I've got such a cramp!\n— No, I tried.\n— Oh well, come on, let's count it as good.",
+          "cleanStart": 374.15,
+          "cleanEnd": 388.26,
+          "originalStart": 374.15,
+          "originalEnd": 388.26,
+          "turnIds": [],
+          "turnCount": 5
+        },
+        {
+          "id": "p31",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ti devo dire che non dormirò stanotte pensando al fatto che ho sbagliato le Camille. Quanto siamo?\n— Io zero.\n— 3, 2, 1.",
+          "en": "I have to tell you, I won't sleep tonight thinking about the fact that I got the Camille wrong. What's the score?\n— Me, zero.\n— 3, 2, 1.",
+          "cleanStart": 388.26,
+          "cleanEnd": 398.94,
+          "originalStart": 388.26,
+          "originalEnd": 398.94,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p32",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Dai, l'ho già mangiato.\n— No, questi sono famosissimi.\n— Cazzo, che buono!\n— Questi sono della Ferrero.\n— Nutella... c'entra la Nutella qua.\n— Io vorrei un bis, se si può.\n— È arrivato?\n— Sì, si può fare.",
+          "en": "— Come on, I've eaten this before.\n— No, these are very famous.\n— Damn, that's good!\n— These are from Ferrero.\n— Nutella... Nutella has something to do with this.\n— I'd like seconds, if possible.\n— Has it arrived?\n— Yes, that can be done.",
+          "cleanStart": 404.81,
+          "cleanEnd": 417.46,
+          "originalStart": 404.81,
+          "originalEnd": 417.46,
+          "turnIds": [],
+          "turnCount": 8
+        },
+        {
+          "id": "p33",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Mh, mh, mi piace, mi piace. Questa mi sembra una merendina di quelle... Allora, io non so... Io ho già battuto. Aspetta.",
+          "en": "Mhm, mhm, I like it, I like it. This seems to me like one of those snacks... So, I don't know... I've already banged on the table. Wait.",
+          "cleanStart": 422.73,
+          "cleanEnd": 431.72,
+          "originalStart": 422.73,
+          "originalEnd": 431.72,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p34",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "È quello da frigo dove c'è l'ippopotamo, non è l'Ippo ma è l'ippopotamo... che c'è tipo... non so se è un rinoceronte o un ippopotamo, è quello da frigo, credo sia sempre famiglia Kinder: Fetta al Latte, Kinder Pinguì. Quindi si chiama... non è il Kinder Maxi King, è il Kinder...",
+          "en": "It's the one from the fridge with the hippo, it's not the Ippo but it's the hippo... there's like... I don't know if it's a rhino or a hippo, it's the fridge one, I think it's still the Kinder family: Fetta al Latte, Kinder Pingui. So it's called... it's not the Kinder Maxi King, it's the Kinder...",
+          "cleanStart": 431.72,
+          "cleanEnd": 445.3,
+          "originalStart": 431.72,
+          "originalEnd": 445.3,
+          "turnIds": [],
+          "turnCount": 1
+        },
+        {
+          "id": "p35",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Cosa ti sei fumato?\n— Una base di caramello, crema al latte e cioccolata.\n— Caramello, sì.",
+          "en": "— What have you been smoking?\n— A caramel base, milk cream and chocolate.\n— Caramel, yes.",
+          "cleanStart": 445.3,
+          "cleanEnd": 456.14,
+          "originalStart": 445.3,
+          "originalEnd": 456.14,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p36",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Confermate che c'è il caramello?\n— C'è il caramello ed è tutto giusto, manca solo il nome, però è quello.\n— No, vabbè.\n— È un rinoceronte, si chiama... potete togliere le mascherine.\n— No, vabbè. È il Kinder Choco Fresh.",
+          "en": "— Can you confirm there's caramel?\n— There's caramel and it's all correct, only the name is missing, but that's the one.\n— No, come on.\n— It's a rhino, it's called... you can take off the blindfolds.\n— No, come on. It's the Kinder Choco Fresh.",
+          "cleanStart": 457.05,
+          "cleanEnd": 468.42,
+          "originalStart": 457.05,
+          "originalEnd": 468.42,
+          "turnIds": [],
+          "turnCount": 5
+        },
+        {
+          "id": "p37",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Cos'è l'animale?\n— Il Choco Fresh. Era un rinoceronte.\n— Ah...\n— La crema non è caramello, è nocciola.",
+          "en": "— What's the animal?\n— The Choco Fresh. It used to be a rhino.\n— Ah...\n— The cream isn't caramel, it's hazelnut.",
+          "cleanStart": 469.27,
+          "cleanEnd": 478.42,
+          "originalStart": 469.27,
+          "originalEnd": 478.42,
+          "turnIds": [],
+          "turnCount": 4
+        },
+        {
+          "id": "p38",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "— Chi ha perso? È lui.\n— Dai, io gli darei il punto comunque.\n— No, no, no, senza nome non prendo la vittoria. Dovete fare proprio questo.",
+          "en": "— Who lost? It's him.\n— Come on, I'd give him the point anyway.\n— No, no, no, without the name I'm not taking the win. You have to do exactly this.",
+          "cleanStart": 478.42,
+          "cleanEnd": 487.24,
+          "originalStart": 478.42,
+          "originalEnd": 487.24,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p39",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Oh... un altro crampo all'altra spalla, ma non è possibile! Ah, che male!\n— No, raga, ma è in avanti.\n— Vai, vai, guardalo, eccolo, eccolo.\n— Il frame c'era, il frame c'era. No, basta, basta.",
+          "en": "Oh... another cramp in the other shoulder, this can't be! Ah, it hurts!\n— No, guys, but it's forward.\n— Go, go, look at him, there he is, there he is.\n— The frame was there, the frame was there. No, stop, stop.",
+          "cleanStart": 487.24,
+          "cleanEnd": 503.7,
+          "originalStart": 487.24,
+          "originalEnd": 503.7,
+          "turnIds": [],
+          "turnCount": 4
+        },
+        {
+          "id": "p40",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "No, mi sono rotto tutto, raga. Siamo ancora 2-1-1.\n— E 2-1-1, non avete realmente indovinato nulla.\n— Ma io non ho mai... ma io sono negato.",
+          "en": "No, I've wrecked myself completely, guys. We're still at 2-1-1.\n— And 2-1-1, you haven't really guessed anything.\n— But I've never... but I'm hopeless.",
+          "cleanStart": 503.7,
+          "cleanEnd": 513.92,
+          "originalStart": 503.7,
+          "originalEnd": 513.92,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p41",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ma poi tu devi pensare che nostra mamma, quando andavamo a scuola, le merendine che ci prendeva, a parte che erano sempre schiacciate...\n— Erano ungheresi.\n— Sì, ma ungheresi, cioè, tutta roba strana.",
+          "en": "But then you have to think that our mom, when we went to school, the snacks she bought us, apart from always being squashed...\n— They were Hungarian.\n— Yes, but Hungarian, I mean, all weird stuff.",
+          "cleanStart": 513.92,
+          "cleanEnd": 525.88,
+          "originalStart": 513.92,
+          "originalEnd": 525.88,
+          "turnIds": [],
+          "turnCount": 3
+        },
+        {
+          "id": "p42",
+          "speaker": "Giovanni Fois / DIEFFE",
+          "speakers": [
+            "Giovanni Fois / DIEFFE"
+          ],
+          "it": "Ma noi non abbiamo quasi mai mangiato le robe di marca, capito? Sempre sottomarca.\n— Sì, anche io sottomarca, però ogni tanto con gli amici magari dividevamo, capito?\n— Ci siamo?\n— 3, 2, 1.",
+          "en": "But we almost never ate brand-name stuff, you know? Always off-brand.\n— Yes, me too, off-brand, but sometimes with friends maybe we'd share, you know?\n— Ready?\n— 3, 2, 1.",
+          "cleanStart": 525.88,
+          "cleanEnd": 540.5,
+          "originalStart": 525.88,
+          "originalEnd": 540.5,
+          "turnIds": [],
+          "turnCount": 4
+        }
+      ]
+    }
+  ],
+  "source": {
+    "type": "youtube",
+    "url": "https://youtu.be/ufRfW-VWYuU",
+    "channel": "Giovanni Fois",
+    "videoTitle": "MERENDINE (sconosciute) DA BENDATO con i DIEFFE",
+    "trim": "0:00–9:00"
+  }
+}

@@ -2,7 +2,7 @@
  * L'app-rendimento — multi-episode Capisco-style study player
  */
 (() => {
-  const CATALOG_URL = new URL("catalog.json?v=20260928a", document.baseURI).href;
+  const CATALOG_URL = new URL("catalog.json?v=20261219a", document.baseURI).href;
   const assetUrl = (rel) => (rel ? new URL(String(rel).replace(/^\//, ""), document.baseURI).href : "");
   const SPEEDS = [0.75, 1, 1.25, 1.5];
 
@@ -159,7 +159,7 @@
       return;
     }
     episodeMeta = hit.ep;
-    const res = await fetch(assetUrl(hit.ep.json) + (hit.ep.json.includes("?") ? "&" : "?") + "v=20260928a");
+    const res = await fetch(assetUrl(hit.ep.json) + (hit.ep.json.includes("?") ? "&" : "?") + "v=20261219a");
     if (!res.ok) throw new Error(`JSON ${res.status} for ep ${epId}`);
     episode = await res.json();
     studied = loadStudied(episode.episodeId);
